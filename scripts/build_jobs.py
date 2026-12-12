@@ -580,10 +580,10 @@ def write_feeds(jobs):
             body.append(f"<item><title>{esc(j['title'] + ' at ' + j['company'])}</title><link>{esc(j['url'])}</link><guid isPermaLink=\"false\">{esc(j['id'])}</guid><pubDate>{d}</pubDate><description>{esc(desc)}</description></item>")
         (fdir / name).write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{esc(title)}</title><link>{SITE}</link><description>Entry-level jobs in Canada, checked for what the ad hides.</description><lastBuildDate>{now}</lastBuildDate>' + "".join(body) + "</channel></rss>\n")
     order = sorted(jobs, key=lambda j: (j["first_seen"], j["posted"]), reverse=True)
-    rss("Entry North: all new jobs", order, "all.xml")
+    rss("First Role: all new jobs", order, "all.xml")
     roles = sorted({j["role"] for j in jobs})
     for r in roles:
-        rss(f"Entry North: {r}", [j for j in order if j["role"] == r], slug(r) + ".xml")
+        rss(f"First Role: {r}", [j for j in order if j["role"] == r], slug(r) + ".xml")
     for f in fdir.glob("*.xml"):
         if f.name != "all.xml" and f.stem not in {slug(r) for r in roles}:
             f.unlink()
