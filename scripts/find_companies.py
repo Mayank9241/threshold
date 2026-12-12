@@ -17,6 +17,8 @@ sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LISTS = [
+    "https://raw.githubusercontent.com/negarprh/Canadian-Tech-Internships-2027/main/README.md",
+    "https://raw.githubusercontent.com/negarprh/Canadian-Tech-Internships-2026/main/README-2026.md",
     "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json",
     "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/.github/scripts/listings.json",
 ]
@@ -24,7 +26,7 @@ BOARD = re.compile(r"(?:boards|job-boards)\.greenhouse\.io/(?P<greenhouse>[A-Za-
                    r"|(?:jobs|careers)\.smartrecruiters\.com/(?P<smartrecruiters>[A-Za-z0-9_-]+)|(?P<bamboohr>[A-Za-z0-9-]+)\.bamboohr\.com|(?P<recruitee>[A-Za-z0-9-]+)\.recruitee\.com|(?P<breezy>[A-Za-z0-9-]+)\.breezy\.hr")
 CA = re.compile(r"\bcanada\b|ontario|toronto|ottawa|montr[eé]al|vancouver|calgary|edmonton|waterloo|qu[eé]bec|winnipeg|halifax|british columbia|alberta|saskat|manitoba|nova scotia|new brunswick|kitchener|mississauga|burnaby|markham|,\s*(ON|BC|AB|QC|MB|SK|NS)\b", re.I)
 SKIP = {"embed", "jobs", "v1", "www", "app", "api"}
-BLOCK = ("immiland", "welo", "infoways", "info-ways", "collabera", "jobsforhumanity", "lifted", "krgtech", "arthurgrand", "encepta", "avnan", "stemxpert", "prosidian")  # staffing agencies and job aggregators, not employers
+BLOCK = ("jobgether", "immiland", "welo", "infoways", "info-ways", "collabera", "jobsforhumanity", "lifted", "krgtech", "arthurgrand", "encepta", "avnan", "stemxpert", "prosidian")  # staffing agencies and job aggregators, not employers
 
 
 def get(url):
@@ -80,8 +82,18 @@ def main():
     have = {(c["ats"], c["slug"].lower()) for c in companies}
     found = {}
     for url in LISTS:
-        for item in get(url) or []:
-            m = BOARD.search(item.get("url") or "")
+        if url.endswith(".json"):
+            entries = [(item.get("url") or "", item.get("company_name") or "") for item in get(url) or []]
+        else:  # a README or web page: take every job board link in it
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": "ThresholdJobsBot/1.0"})
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    text = r.read().decode("utf-8", "replace")
+            except Exception:
+                text = ""
+            entries = [(m.group(0), "") for m in BOARD.finditer(text)]
+        for link, cname in entries:
+            m = BOARD.search(link)
             if not m:
                 continue
             ats = next(k for k, v in m.groupdict().items() if v)
@@ -89,7 +101,7 @@ def main():
             key = (ats, slug.lower())
             if slug.lower() in SKIP or key in have or any(b in slug.lower() for b in BLOCK):
                 continue
-            found.setdefault(key, (ats, slug, item.get("company_name") or slug))
+            found.setdefault(key, (ats, slug, cname or re.sub(r"[-_.]+", " ", slug).title()))
     print(f"checking {len(found)} new boards")
     added = []
     with cf.ThreadPoolExecutor(12) as ex:

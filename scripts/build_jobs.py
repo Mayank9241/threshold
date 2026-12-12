@@ -12,6 +12,7 @@ import json
 import pathlib
 import re
 import sys
+import urllib.parse
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -86,7 +87,7 @@ def from_lever(c):
         }
 
 def from_ashby(c):
-    d = get(f"https://api.ashbyhq.com/posting-api/job-board/{c['slug']}?includeCompensation=true")
+    d = get(f"https://api.ashbyhq.com/posting-api/job-board/{urllib.parse.quote(c['slug'])}?includeCompensation=true")
     for j in d.get("jobs", []):
         if j.get("isListed") is False:
             continue
@@ -269,7 +270,7 @@ def city_of(loc):
 # ---------- entry-level filter ----------
 
 ENTRY_TITLE = re.compile(r"\b(junior|jr\.?|entry[- ]level|new grad(uate)?|graduate|early career|associate|apprentice|trainee|level i|analyst i|engineer i|developer i|specialist i)\b|\b(I|1)\s*$", re.I)
-SENIOR_TITLE = re.compile(r"\b(senior|sr\.?|supervisor|superviseur|superviseure|foreman|intermediate|mid-level|gestionnaire|responsable|directeur|directrice|chef|principale?|s[ée]nior|staff|lead|principal|manager|director|head|vp|vice president|chief|architect|expert|distinguished|II|III|IV|2|3|4)\b", re.I)
+SENIOR_TITLE = re.compile(r"\b(senior|sr\.?|vice[- ]pr[ée]sident\w*|g[ée]rant\w*|interm[ée]diaire|experienced|exp[ée]riment[ée]e?|d.exp[ée]rience|supervisor|superviseur|superviseure|foreman|intermediate|mid-level|gestionnaire|responsable|directeur|directrice|chef|principale?|s[ée]nior|staff|lead|principal|manager|director|head|vp|vice president|chief|architect|expert|distinguished|II|III|IV|2|3|4)\b", re.I)
 # Implementation, customer success and learning roles rarely say "junior", so they get a looser rule:
 # kept if the title is not senior and the ad asks for 3 years or less (or does not say).
 TARGET = re.compile(r"implementation|onboarding|adoption specialist|solutions specialist|customer success|client success|success (?:associate|specialist|coordinator)|instructional design|learning (?:designer|experience|specialist|coordinator|consultant|and development)|customer education|training (?:specialist|coordinator|consultant)|\btrainer\b|enablement", re.I)
@@ -279,9 +280,12 @@ NOT_TARGET = re.compile(r"machine learning|training contributor|engineer.{0,4}in
 STARTER_ROLES = {"Sales", "Customer support", "Lab and science", "People and admin", "Operations"}
 
 # Threshold lists professional jobs only: no trades, warehouse, cleaning, food, factory or in-store roles.
+# Jobs that fit no role type stay only if the title is clearly professional.
+PRO_TITLE = re.compile(r"analy[sz]t|specialist|sp[ée]cialiste|coordinat|coordonnat|advis[eo]r|conseill|consultant|instructor|formateur|counsel|pathologist|dietitian|therapist|th[ée]rapeute|social worker|travailleu\w* social|estimator|estimateur|bookkeeper|engineer|ing[ée]nieur|planner|planificat|controller|developer|d[ée]veloppeur|programmer|professional|graduate|new grad|investment|banking|business|journalist|journaliste|publicist|caseworker|interventionist|scientist|technologist|architect|accountant|comptable|officer|administrator|pharmacist|nurse|infirmi|paralegal|clerk|editor|writer|r[ée]dacteur|producer|associate cfo|ressources humaines|human resources|recruit", re.I)
+
 NOT_PROFESSIONAL_ROLES = {"Trades and warehouse", "Cleaning and facilities", "Food and hospitality", "Manufacturing and production", "Retail"}
-NOT_PROFESSIONAL = re.compile(r"\b(cleaner|janitor|custodian|cook|chef|dishwasher|server|barista|cashier|driver|chauffeur|labou?rer|general helper|helper|warehouse|picker|packer|forklift|housekeep\w*|porter|attendant|aide|personal support worker|psw|crew member|team member|stock(?:er| associate)|mover|delivery|courier|shuttler|detailer|painter|millwright|welder|carpenter|framer|electrician|plumber|mechanic|m[ée]canicien|security guard|caregiver|retail advisor|nanny|baker|butcher|host(?:ess)?|valet)\b"
-                              r"|\b(?:store|mall|kiosk|pop-up|in-store|showroom)\b|centre\b(?!.*(?:data|operations|excellence|contact))|\b(?:clearspring|metrotown|eaton|yorkdale|square one|scarborough town)\b", re.I)
+NOT_PROFESSIONAL = re.compile(r"\b(cleaner|janitor|custodian|cook|chef|dishwasher|server|barista|cashier|driver|chauffeur|labou?rer|general helper|helper|warehouse|picker|packer|forklift|housekeep\w*|porter|attendant|aide|personal support worker|psw|crew member|team member|stock(?:er| associate)|mover|delivery|courier|shuttler|detailer|painter|millwright|welder|carpenter|framer|electrician|plumber|mechanic|m[ée]canicien|security guard|caregiver|retail advisor|pipelayer|storekeeper|pr[ée]pos[ée]\w*|remote camp|voice talent|carrefour|sales associate|sales colleague|service advisor|support worker|personal care|home care|agent de s[ée]curit[ée]|journalier|manutention|commis|plongeu\w*|invigilator|lifeguard|sales consultant|sales ?person|salesperson|automotive sales|car sales|product sales specialist|vendeu\w*|conseill\w*(?:\(\w+\))? (?:aux|[àa] la|en) vente\w*|nanny|baker|butcher|host(?:ess)?|valet)\b"
+                              r"|\b(?:store|mall|kiosk|pop-up|in-store|showroom)\b|part[- ]time|temps partiel|\bcasual\b|seasonal|saisonnier|centre\b(?!.*(?:data|operations|excellence|contact))|\b(?:clearspring|metrotown|eaton|yorkdale|square one|scarborough town)\b", re.I)
 NOT_AN_OPENING = re.compile(r"^\s*part[- ]time\s*$|^\s*full[- ]time\s*$|future opportunit|want to work with us|general application|talent (?:pool|community|network)|expression of interest|don.t see (?:a|the) role|submit your (?:resume|cv)|open application|candidature spontan", re.I)
 NOT_A_JOB = re.compile(r"\b(intern(ship)?|co-?op|student|summer|extern(ship)?|stagiaire|stage)\b", re.I)
 
@@ -466,6 +470,8 @@ def build_company(c):
         if not in_canada(loc) and not reach:
             continue
         if NOT_PROFESSIONAL.search(title) or role_of(title) in NOT_PROFESSIONAL_ROLES:
+            continue
+        if role_of(title) == "Other" and not PRO_TITLE.search(title):
             continue
         listed_entry = raw.get("level") == "entry_level"
         entry_title = bool(ENTRY_TITLE.search(title)) or listed_entry
