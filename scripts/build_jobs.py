@@ -130,6 +130,10 @@ def city_of(loc):
 
 ENTRY_TITLE = re.compile(r"\b(junior|jr\.?|entry[- ]level|new grad(uate)?|graduate|early career|associate|apprentice|trainee|level i|analyst i|engineer i|developer i|specialist i)\b|\b(I|1)\s*$", re.I)
 SENIOR_TITLE = re.compile(r"\b(senior|sr\.?|intermediate|mid-level|staff|lead|principal|manager|director|head|vp|vice president|chief|architect|expert|distinguished|II|III|IV|2|3|4)\b", re.I)
+# Implementation, customer success and learning roles rarely say "junior", so they get a looser rule:
+# kept if the title is not senior and the ad asks for 3 years or less (or does not say).
+TARGET = re.compile(r"implementation|onboarding|adoption specialist|solutions specialist|customer success|client success|success (?:associate|specialist|coordinator)|instructional design|learning (?:designer|experience|specialist|coordinator|consultant|and development)|customer education|training (?:specialist|coordinator|consultant)|\btrainer\b|enablement", re.I)
+NOT_TARGET = re.compile(r"machine learning|training contributor|engineer.{0,4}in.training|\bEIT\b|engineer", re.I)
 NOT_A_JOB = re.compile(r"\b(intern(ship)?|co-?op|student|summer)\b", re.I)
 
 # ---------- reading the ad ----------
@@ -212,6 +216,10 @@ def pay_of(pay_text, text):
     return int(lo), int(hi), "year"
 
 ROLES = [
+    ("Risk and compliance", r"\brisk\b|fraud"),
+    ("Implementation and onboarding", r"implementation|onboarding|adoption specialist|solutions specialist"),
+    ("Customer success", r"customer success|client success|success (associate|specialist|coordinator|manager)"),
+    ("Learning and training", r"instructional design|learning (designer|experience|specialist|coordinator|consultant|and development)|customer education|training (specialist|coordinator|consultant)|\btrainer\b|enablement"),
     ("Sales", r"sales|account specialist|retail advisor|solutions consultant|account executive|business development|\bsdr\b|\bbdr\b|account manager|acquisition"),
     ("Customer support", r"customer|support coach|support specialist|support associate|client success|client service|client support|success associate|technical support|help ?desk|service desk"),
     ("Healthcare", r"nurse|pharmac|clinic|health care|physician|therapist"),
@@ -239,7 +247,7 @@ def role_of(title):
 def note_of(yrs, blockers, elig, entry_title):
     bits = []
     if yrs is None:
-        bits.append("The ad gives no years of experience." if entry_title else "")
+        bits.append("The ad gives no years of experience. Read the duties to judge the level.")
     elif yrs == 0:
         bits.append("No experience asked for.")
     elif yrs <= 1:
@@ -271,7 +279,11 @@ def build_company(c):
         yrs = years_asked(text)
         if senior:
             continue
-        if not entry_title and not (yrs is not None and yrs <= 2):
+        target = bool(TARGET.search(title)) and not NOT_TARGET.search(title)
+        if target:
+            if yrs is not None and yrs > 3:
+                continue
+        elif not entry_title and not (yrs is not None and yrs <= 2):
             continue
         if yrs is not None and yrs >= 5:
             continue

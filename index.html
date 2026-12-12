@@ -54,6 +54,8 @@ button{font:600 15px Inter,system-ui,sans-serif;height:44px;padding:0 16px;borde
     <label class="f">Where you work<select id="work"><option value="">Any</option><option value="remote">Remote</option><option value="hybrid">Hybrid</option><option value="on-site">On-site</option></select></label>
     <label class="f">Role type<select id="role"><option value="">All roles</option></select></label>
     <label class="f">Province<select id="prov"><option value="">All of Canada</option></select></label>
+    <label class="f">Posted<select id="posted"><option value="">Any time</option><option value="3">Last 3 days</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option></select></label>
+    <label class="f">Sort<select id="sort"><option value="">Best fit</option><option value="new">Newest first</option></select></label>
     <label class="chk"><input type="checkbox" id="clean"> No blockers only</label>
     <label class="chk"><input type="checkbox" id="permit"> Open to work permits</label>
     <button id="reset" type="button">Clear</button>
@@ -88,7 +90,7 @@ main{padding:22px 0 48px}
 .empty{padding:40px 0;font-size:18px}
 .src{font-size:12px;font-weight:700;border-radius:6px;padding:2px 7px;background:var(--bg);color:var(--soft)}.src.v{background:var(--ok);color:var(--card)}
 .el{font-weight:600}.el.ok{color:var(--ok)}.el.no{color:var(--hot)}.el.q{color:var(--soft)}
-.old{color:var(--hot);font-weight:600}
+.old{color:var(--hot);font-weight:600}.new{color:var(--ok);font-weight:600}
 </style>
 <main>
   <div class="wrap">
@@ -117,12 +119,14 @@ footer p{margin:0;font-size:14px;color:light-dark(#b8dbe7,#3d5a66)}
 const PROV={AB:"Alberta",BC:"British Columbia",MB:"Manitoba",NB:"New Brunswick",NL:"Newfoundland and Labrador",NS:"Nova Scotia",NT:"Northwest Territories",NU:"Nunavut",ON:"Ontario",PE:"Prince Edward Island",QC:"Quebec",SK:"Saskatchewan",YT:"Yukon","Canada-wide":"Canada-wide"};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=id=>document.getElementById(id);
-const els={q:$("q"),work:$("work"),role:$("role"),prov:$("prov"),clean:$("clean"),permit:$("permit")};
+const els={q:$("q"),work:$("work"),role:$("role"),prov:$("prov"),clean:$("clean"),permit:$("permit"),posted:$("posted"),sort:$("sort")};
 const ELIG={open:["ok","Anyone allowed to work in Canada"],"citizen-pr":["no","Citizens or PR only"],clearance:["no","Security clearance needed"],unstated:["q","Not stated in the ad"]};
 const MAXDAYS=30,SOON=14;
 function daysAgo(s){const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||"");if(!m)return 999;const d=new Date(+m[1],m[2]-1,+m[3]),t=new Date();t.setHours(0,0,0,0);return Math.round((t-d)/864e5)}
 function elig(j){const e=ELIG[j.eligibility]||ELIG.unstated;return `<span class="el ${e[0]}">${e[1]}</span>`}
-function age(j){const n=daysAgo(j.checked);const t=n<=0?"checked today":n===1?"checked yesterday":"checked "+n+" days ago";return n>SOON?`${t} · <span class="old">May be closing soon</span>`:t}
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+function postedText(j){const n=daysAgo(j.posted);if(n===999)return"";if(n<=0)return"Posted today";if(n===1)return"Posted yesterday";if(n<=60)return"Posted "+n+" days ago";const m=/^(\d{4})-(\d{2})/.exec(j.posted);return"Posted "+MON[m[2]-1]+" "+m[1]}
+function age(j){const p=postedText(j);if(j.source!=="verified"&&p)return `<span class="${daysAgo(j.posted)<=7?"new":""}">${p}</span>`;const n=daysAgo(j.checked);const t=n<=0?"checked today":n===1?"checked yesterday":"checked "+n+" days ago";const full=(p?p+" · ":"")+t;return n>SOON?`${full} · <span class="old">May be closing soon</span>`:full}
 let jobs=[];
 
 const money=n=>"$"+Number(n).toLocaleString("en-CA");
@@ -152,15 +156,17 @@ function render(){
   const q=els.q.value.trim().toLowerCase();
   const fresh=jobs.filter(j=>daysAgo(j.checked)<=MAXDAYS);
   const out=fresh.filter(j=>
+    (!els.posted.value||daysAgo(j.posted)<=+els.posted.value)&&
     (!els.permit.checked||j.eligibility==="open"||j.eligibility==="unstated")&&
     (!els.work.value||j.work===els.work.value)&&
     (!els.role.value||j.role===els.role.value)&&
     (!els.prov.value||j.province===els.prov.value)&&
     (!els.clean.checked||!(j.blockers||[]).length)&&
     (!q||[j.title,j.company,j.city].join(" ").toLowerCase().includes(q)));
+  if(els.sort.value==="new")out.sort((a,b)=>daysAgo(a.posted)-daysAgo(b.posted));
   $("count").textContent=out.length+" of "+fresh.length+" jobs";
   $("list").innerHTML=out.length?out.map(card).join(""):'<p class="empty">No jobs match these filters. Try clearing one.</p>';
-  try{localStorage.setItem("elj-filters",JSON.stringify({q:els.q.value,work:els.work.value,role:els.role.value,prov:els.prov.value,clean:els.clean.checked,permit:els.permit.checked}))}catch(e){}
+  try{localStorage.setItem("elj-filters",JSON.stringify({q:els.q.value,work:els.work.value,role:els.role.value,prov:els.prov.value,clean:els.clean.checked,permit:els.permit.checked,posted:els.posted.value,sort:els.sort.value}))}catch(e){}
 }
 function fill(sel,vals,label){sel.insertAdjacentHTML("beforeend",vals.map(v=>`<option value="${esc(v)}">${esc(label?label(v):v)}</option>`).join(""))}
 
@@ -177,7 +183,7 @@ fetch("jobs.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
 }).catch(()=>{$("list").innerHTML='<p class="empty">Could not load jobs.json. If you opened this file straight from your computer, run it through a local server or GitHub Pages instead.</p>'});
 
 for(const k in els)els[k].addEventListener(k==="q"?"input":"change",render);
-$("reset").addEventListener("click",()=>{els.q.value="";els.work.value="";els.role.value="";els.prov.value="";els.clean.checked=false;els.permit.checked=false;render()});
+$("reset").addEventListener("click",()=>{els.q.value="";els.work.value="";els.role.value="";els.prov.value="";els.clean.checked=false;els.permit.checked=false;els.posted.value="";els.sort.value="";render()});
 }
 </script>
 </body>
