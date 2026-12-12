@@ -1,0 +1,181 @@
+{
+  "updated": "2026-12-12",
+  "jobs": [
+    {
+      "id": "ex-001",
+      "example": true,
+      "title": "Junior UX Designer",
+      "company": "Northline Software (example)",
+      "city": "Ottawa",
+      "province": "ON",
+      "work": "hybrid",
+      "role": "Design",
+      "ad_says": "Entry level, 0 to 2 years",
+      "true_years": 2,
+      "blockers": [
+        "On-site 3 days a week"
+      ],
+      "eligibility": "open",
+      "pay_min": 55000,
+      "pay_max": 65000,
+      "pay_unit": "year",
+      "fits": "Fits a new grad with a real portfolio and one co-op. The 'must have shipped a product' line means a school project alone will not get you through.",
+      "url": "",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "ex-002",
+      "example": true,
+      "title": "IT Support Analyst I",
+      "company": "Maple Health Group (example)",
+      "city": "Toronto",
+      "province": "ON",
+      "work": "on-site",
+      "role": "IT support",
+      "ad_says": "Entry level",
+      "true_years": 1,
+      "blockers": [
+        "Driver's licence (G)",
+        "On-site every day"
+      ],
+      "eligibility": "clearance",
+      "pay_min": 24,
+      "pay_max": 27,
+      "pay_unit": "hour",
+      "fits": "Fits someone with help desk or phone repair experience. You drive between three clinics, so no licence means no job.",
+      "url": "",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "ex-003",
+      "example": true,
+      "title": "Marketing Coordinator",
+      "company": "Riverstone Media (example)",
+      "city": "Montreal",
+      "province": "QC",
+      "work": "hybrid",
+      "role": "Marketing",
+      "ad_says": "Junior role",
+      "true_years": 3,
+      "blockers": [
+        "French required (written and spoken)"
+      ],
+      "eligibility": "unstated",
+      "pay_min": 48000,
+      "pay_max": 54000,
+      "pay_unit": "year",
+      "fits": "Not really entry level. The duties list asks you to run campaigns alone. Fits a bilingual person with a few years in a marketing team.",
+      "url": "",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "ex-004",
+      "example": true,
+      "title": "Data Analyst, New Grad",
+      "company": "Prairie Credit Union (example)",
+      "city": "Remote",
+      "province": "SK",
+      "work": "remote",
+      "role": "Data",
+      "ad_says": "New grad program",
+      "true_years": 0,
+      "blockers": [
+        "Must live in Saskatchewan"
+      ],
+      "eligibility": "citizen-pr",
+      "pay_min": 58000,
+      "pay_max": 62000,
+      "pay_unit": "year",
+      "fits": "A true new grad role. SQL and Excel are enough to start. Remote, but only if your address is in the province.",
+      "url": "",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "ex-005",
+      "example": true,
+      "title": "Account Executive, Entry Level",
+      "company": "Cloudharbour (example)",
+      "city": "Vancouver",
+      "province": "BC",
+      "work": "hybrid",
+      "role": "Sales",
+      "ad_says": "No experience needed",
+      "true_years": 0,
+      "blockers": [
+        "Sales quota",
+        "Mostly commission"
+      ],
+      "eligibility": "open",
+      "pay_min": 40000,
+      "pay_max": 40000,
+      "pay_unit": "year base",
+      "fits": "Easy to get, hard to keep. The base is low and the rest depends on hitting a monthly quota. Fits someone who already likes selling.",
+      "url": "",
+      "checked": "2026-11-25"
+    },
+    {
+      "id": "ex-006",
+      "example": true,
+      "title": "Junior Front-End Developer",
+      "company": "Bluefin Labs (example)",
+      "city": "Remote",
+      "province": "Canada-wide",
+      "work": "remote",
+      "role": "Development",
+      "ad_says": "Junior",
+      "true_years": 2,
+      "blockers": [],
+      "eligibility": "unstated",
+      "pay_min": null,
+      "pay_max": null,
+      "pay_unit": "",
+      "fits": "Open to anyone in Canada. The stack list (React, TypeScript, testing, CI) reads like a mid-level role. Fits a bootcamp or college grad with two shipped side projects.",
+      "url": "",
+      "checked": "2026-11-05"
+    },
+    {
+      "id": "ex-007",
+      "example": true,
+      "title": "Administrative Assistant",
+      "company": "Harbourview Property (example)",
+      "city": "Halifax",
+      "province": "NS",
+      "work": "on-site",
+      "role": "Admin",
+      "ad_says": "Entry level",
+      "true_years": 1,
+      "blockers": [
+        "On-site every day"
+      ],
+      "eligibility": "open",
+      "pay_min": 20,
+      "pay_max": 22,
+      "pay_unit": "hour",
+      "fits": "A fair first office job. Retail or front desk experience counts here.",
+      "url": "",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "ex-008",
+      "example": true,
+      "title": "Customer Success Associate",
+      "company": "Lumen Payroll (example)",
+      "city": "Calgary",
+      "province": "AB",
+      "work": "remote",
+      "role": "Customer support",
+      "ad_says": "Entry level",
+      "true_years": 1,
+      "blockers": [
+        "Evening shifts"
+      ],
+      "eligibility": "open",
+      "pay_min": 45000,
+      "pay_max": 50000,
+      "pay_unit": "year",
+      "fits": "Good door into a tech company. Any customer-facing job counts as the one year. Remote within Alberta and BC.",
+      "url": "",
+      "checked": "2026-12-12"
+    }
+  ]
+}
