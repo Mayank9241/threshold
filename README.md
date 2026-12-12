@@ -63,3 +63,7 @@ If the site shows "Could not load jobs.json", a file has a typo, usually a missi
 ## Removal requests
 
 If an employer asks not to be listed, delete its line from `companies.json` (and add its slug to `BLOCK` in `scripts/find_companies.py` so the weekly search doesn't add it back). For a single job, add its link to a list in `verified.json` with a note, or just close the request once the job is gone.
+
+## Credits
+
+Part of `companies.json` was found using the [LastRound AI ATS Company Directory](https://datahub.io/lastroundai-hiring-data/lastroundai-hiring-data/ats-directory) (CC BY 4.0). Other companies come from public new-grad and internship lists on GitHub (SimplifyJobs, negarprh's Canadian Tech Internships).

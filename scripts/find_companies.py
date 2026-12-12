@@ -26,7 +26,7 @@ BOARD = re.compile(r"(?:boards|job-boards)\.greenhouse\.io/(?P<greenhouse>[A-Za-
                    r"|(?:jobs|careers)\.smartrecruiters\.com/(?P<smartrecruiters>[A-Za-z0-9_-]+)|(?P<bamboohr>[A-Za-z0-9-]+)\.bamboohr\.com|(?P<recruitee>[A-Za-z0-9-]+)\.recruitee\.com|(?P<breezy>[A-Za-z0-9-]+)\.breezy\.hr")
 CA = re.compile(r"\bcanada\b|ontario|toronto|ottawa|montr[eé]al|vancouver|calgary|edmonton|waterloo|qu[eé]bec|winnipeg|halifax|british columbia|alberta|saskat|manitoba|nova scotia|new brunswick|kitchener|mississauga|burnaby|markham|,\s*(ON|BC|AB|QC|MB|SK|NS)\b", re.I)
 SKIP = {"embed", "jobs", "v1", "www", "app", "api"}
-BLOCK = ("jobgether", "immiland", "welo", "infoways", "info-ways", "collabera", "jobsforhumanity", "lifted", "krgtech", "arthurgrand", "encepta", "avnan", "stemxpert", "prosidian")  # staffing agencies and job aggregators, not employers
+BLOCK = ("towardjobs", "toptal", "turing", "axiomtalent", "liquidpersonnel", "onhires", "jobgether", "immiland", "welo", "infoways", "info-ways", "collabera", "jobsforhumanity", "lifted", "krgtech", "arthurgrand", "encepta", "avnan", "stemxpert", "prosidian")  # staffing agencies and job aggregators, not employers
 
 
 def get(url):
