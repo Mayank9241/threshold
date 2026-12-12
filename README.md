@@ -1,6 +1,6 @@
-# Real entry-level jobs in Canada
+# Entry North: entry-level jobs in Canada
 
-A free job board that shows what each ad hides: the years really asked for, blockers, pay, and who can apply.
+A free job board of jobs in Canada that ask for 2 years of experience or less, showing what each ad hides: the years really asked for, blockers (French, licence, on-site, quota, Canadian experience), pay, tools and who can apply.
 
 Live site: https://mayank9241.github.io/entry-level-jobs/
 
@@ -9,10 +9,12 @@ Live site: https://mayank9241.github.io/entry-level-jobs/
 Every hour from about 6 am to 10 pm Ottawa time, a GitHub Action runs `scripts/build_jobs.py`, so new jobs show up within about an hour of being posted. It:
 
 1. Reads the open jobs of every company in `companies.json` from their free public job feeds (Greenhouse, Lever, Ashby, SmartRecruiters, BambooHR, Recruitee, Breezy). No keys, no cost. Full ads that need an extra download are cached between runs in `.cache/`, so each ad is downloaded once.
-2. Keeps jobs in Canada with an entry-level title, or with no level in the title that ask for 2 years or less. Drops senior, intermediate, manager, intern and co-op roles, and anything asking 5+ years.
+2. Keeps jobs in Canada that ask for 2 years or less (or don't say, if the title is entry level). Drops senior, intermediate, manager, intern and co-op roles, and anything asking 3+ years.
 3. Reads each full ad for years of experience, blockers (French, licence, on-site, quota, shifts, travel), who can apply (work permit, citizens/PR only, clearance) and pay.
 4. Adds your hand-checked jobs from `verified.json` on top, marked Verified.
-5. Writes `jobs.json`, which the page loads.
+5. Writes `jobs.json` (jobs plus typical pay by role and province), which the page loads.
+6. Tracks when each job was first seen and spots reposts in `history.json` (the same company, title and province under a new link).
+7. Writes alert feeds to `feeds/` (`all.xml` plus one per role type) and the reading rules to `rules.json`, which the ad checker (`check.html`) uses so it reads pasted ads exactly like the script.
 
 Every Monday it also runs `scripts/find_companies.py`. That reads public new-grad job lists on GitHub (SimplifyJobs), finds every Greenhouse, Lever and Ashby company they link to, and adds any with 3 or more jobs in Canada to `companies.json`. So the list of companies grows on its own.
 
@@ -22,8 +24,10 @@ You can also run it by hand: Actions tab, "Update jobs", Run workflow. Tick "Als
 
 | File | What it is | Do you edit it? |
 |---|---|---|
-| `index.html` | The page | Rarely |
+| `index.html` | The job board | Rarely |
+| `check.html` | Paste-a-job-ad checker | Rarely |
 | `jobs.json` | All jobs, rebuilt every hour | No, it gets overwritten |
+| `history.json`, `rules.json`, `feeds/` | Written by the script | No |
 | `verified.json` | Jobs you checked by hand | Yes |
 | `companies.json` | Companies the script reads | Yes, to add more |
 | `scripts/build_jobs.py` | The hourly job script | No |

@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Real entry-level jobs in Canada</title>
-<meta name="claude:search" content="A job board that lists entry-level jobs in Canada, pulled every hour from company career pages, and shows what each ad hides: the real years of experience asked for, blockers like French, a licence, on-site days or a sales quota, the pay, who can apply, and when it was posted. Visitors search by any word, skill or place, filter by work type, role, province and date, and open the original posting. It looks like a clean phone app in light mode: frosted glass cards over soft colour glows, toggle switches, a segmented control, and filter menus that slide up as frosted sheets with job counts.">
+<title>Entry North: entry-level jobs in Canada</title>
+<meta name="description" content="Entry-level jobs in Canada that ask for 2 years or less, straight from employers, with what each ad hides: real years asked, blockers, pay and who can apply.">
+<meta name="claude:search" content="Entry North, a job board that lists entry-level jobs in Canada asking for 2 years or less, pulled every hour from company career pages, and shows what each ad hides: the real years of experience asked for, blockers like French, a licence, on-site days or a sales quota, the pay, who can apply, and when it was posted. Visitors search by any word, skill or place, filter by work type, role, province and date, and open the original posting. It looks like a clean phone app in light mode: frosted glass cards over soft colour glows, toggle switches, a segmented control, and filter menus that slide up as frosted sheets with job counts.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <style>
@@ -33,17 +34,27 @@ filter:blur(30px)}
 <body>
 
 <style>
-.hero{padding:44px 0 6px}
-.hero small{display:block;color:var(--sub);font-size:15px;font-weight:600;margin-bottom:4px}
+.hero{padding:18px 0 6px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px 18px;flex-wrap:wrap;margin-bottom:30px}
+.brand{display:inline-flex;align-items:center;gap:9px;color:var(--ink);font-weight:700;font-size:18px;letter-spacing:-.01em}
+.brand svg{width:30px;height:30px;flex:none}
+.links{display:flex;gap:4px;flex-wrap:wrap}
+.links a{font-size:15px;font-weight:500;color:var(--ink);padding:7px 12px;border-radius:99px}
+.links a:hover{background:rgba(255,255,255,.6)}
+.links a.cta{background:var(--ink);color:#fff}
+@media(max-width:520px){.links a:not(.cta){display:none}}
 .hero h1{font-size:clamp(34px,6vw,52px);line-height:1.05;font-weight:700}
 .hero p{margin:10px 0 0;color:var(--sub);max-width:54ch;font-size:17px}
 .hero b{color:var(--ink);font-weight:600}
 </style>
 <header class="hero">
   <div class="wrap">
-    <small>Canada</small>
-    <h1>Entry-level jobs</h1>
-    <p>Fresh from company career pages every hour. Each card shows <b>what the ad hides</b>: real years asked, blockers, pay and who can apply.</p>
+    <nav class="top" aria-label="Site">
+      <a class="brand" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a8cff"/><stop offset="1" stop-color="#5856d6"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#lg)"/><path d="M16 6.5 22.5 24 16 20.2 9.5 24Z" fill="#fff"/></svg>Entry North</a>
+      <div class="links"><a href="#pay">Pay</a><a href="#alerts">Alerts</a><a href="#about">About</a><a class="cta" href="check.html">Check a job ad</a></div>
+    </nav>
+    <h1>Entry-level jobs in Canada</h1>
+    <p>Every job here is in Canada, asks for <b>2 years of experience or less</b>, and comes straight from the employer. Each card shows <b>what the ad hides</b>: real years asked, blockers, pay and who can apply.</p>
   </div>
 </header>
 
@@ -147,6 +158,7 @@ mark{background:rgba(255,204,0,.35);color:inherit;border-radius:4px;padding:0 1p
 .read b{color:var(--ink);font-weight:600}
 .foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:12px;border-top:.5px solid var(--line);font-size:13px;color:var(--sub)}
 .foot .new{color:var(--green);font-weight:600}.foot .old{color:var(--orange);font-weight:600}
+.foot .rep{color:var(--sub);text-decoration:underline;text-decoration-color:rgba(110,110,115,.35);text-underline-offset:2px}
 .badge{font-weight:600}.badge.v{color:var(--green)}
 .go{display:inline-flex;align-items:center;gap:4px;height:36px;padding:0 16px;border-radius:99px;background:linear-gradient(180deg,#2a8cff,#007aff);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 4px 12px rgba(0,122,255,.3);color:#fff;font-size:15px;font-weight:600}
 .go[aria-disabled=true]{opacity:.4;pointer-events:none}
@@ -200,11 +212,58 @@ footer{padding:8px 0 56px}
 .how h3{font-size:17px;font-weight:600;margin-bottom:6px}
 .how p{margin:0;color:var(--sub);font-size:15px}
 </style>
+<style>
+.sec{padding:26px 0 6px}
+.sec h2{font-size:28px;font-weight:700;margin-bottom:6px}
+.sec>.wrap>p{color:var(--sub);margin:0 0 16px;max-width:66ch}
+.panel{border-radius:26px;padding:8px 18px}
+.prow{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,2fr) auto;gap:6px 16px;align-items:center;padding:12px 0}
+.prow+.prow{border-top:.5px solid var(--line)}
+.prow b{font-weight:600;font-size:16px}
+.prow small{display:block;color:var(--sub);font-size:12px}
+.track{position:relative;height:8px;border-radius:99px;background:rgba(118,118,128,.14)}
+.track i{position:absolute;top:0;bottom:0;border-radius:99px;background:linear-gradient(90deg,#9ad0ff,#2a8cff)}
+.track u{position:absolute;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px #007aff,0 2px 6px rgba(0,0,0,.2)}
+.prow em{font-style:normal;font-weight:700;font-size:17px;text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:600px){.prow{grid-template-columns:1fr auto}.prow .track{grid-column:1/-1;order:3}}
+.feeds{display:flex;flex-wrap:wrap;gap:8px}
+.feed{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 6px 0 14px;border-radius:99px;font-size:15px;font-weight:500;color:var(--ink)}
+.feed button,.feed a{border:0;background:rgba(0,122,255,.12);color:var(--blue);font-weight:600;font-size:13px;height:30px;line-height:30px;padding:0 10px;border-radius:99px;cursor:pointer}
+.about{border-radius:26px;padding:22px;display:grid;gap:14px;max-width:820px}
+.about p{margin:0;color:var(--sub);font-size:16px}
+.about b{color:var(--ink);font-weight:600}
+</style>
+<section class="sec" id="pay">
+  <div class="wrap">
+    <h2>Typical entry-level pay</h2>
+    <p>The middle of the pay ranges in ads on this site that list yearly pay. The bar shows the lowest to highest. Tech companies list pay more often, so tech roles may look higher than the whole market.</p>
+    <div class="panel glass" id="payList"></div>
+  </div>
+</section>
+<section class="sec" id="alerts">
+  <div class="wrap">
+    <h2>Get new jobs as they appear</h2>
+    <p>Each role type has its own feed, updated every hour. Copy a link into a feed reader app such as Feedly or Reeder, or a free feed-to-email service, and new jobs come to you.</p>
+    <div class="feeds" id="feedList"></div>
+  </div>
+</section>
+<section class="sec" id="about">
+  <div class="wrap">
+    <h2>About Entry North</h2>
+    <div class="about glass">
+      <p><b>Built in Ottawa by a recent grad</b> who kept running into "entry-level" jobs that wanted three years of experience, French, a car or Canadian experience, and only said so at the bottom of the ad.</p>
+      <p>Entry North lists only jobs in Canada that ask for <b>2 years or less</b>. They come straight from employers' own careers pages, not staffing agencies, and a script reads each full ad every hour for what it really asks. It is free, with no ads and no sign-up.</p>
+      <p>Spotted a mistake? Every card has a <b>Report</b> link.</p>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="wrap">
     <div class="how glass">
-      <div><h3>How a job gets here</h3><p>Every hour a script reads the open jobs at Canadian employers, keeps the entry-level ones, and reads each full ad for years, blockers, pay and who can apply. Some jobs are then checked by a person and marked Verified.</p></div>
-      <div><h3>Years really asked</h3><p>The title may say entry level. If the duties or fine print need two years, the card says two. Green means a real first job, orange is a stretch, red is probably not entry level.</p></div>
+      <div><h3>How a job gets here</h3><p>Every hour a script reads the open jobs at hundreds of employers, keeps the ones in Canada that ask for 2 years or less, and reads each full ad for years, blockers, pay, tools and who can apply. Some jobs are then checked by a person and marked Verified.</p></div>
+      <div><h3>Years really asked</h3><p>The title may say entry level. If the fine print needs two years, the card says two. Green means a real first job, orange means a stretch. Anything asking for 3 years or more is left off the site.</p></div>
+      <div><h3>Ghost job warnings</h3><p>"Up 60+ days" means the ad has been open a long time. "Reposted" means the same job came back under a new link. Both can mean it is not really being filled, so apply, but do not count on it.</p></div>
       <div><h3>On a work permit?</h3><p>Turn on "Open to work permits" to hide jobs that need citizenship, PR or a security clearance. "Not stated" jobs stay in, so read those ads closely.</p></div>
     </div>
   </div>
@@ -220,21 +279,24 @@ const ELIG={open:["g","Work permit OK"],"citizen-pr":["r","Citizens or PR only"]
 const MAXDAYS=30,SOON=14;
 const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const COLORS=["#007aff","#34c759","#ff9500","#af52de","#ff2d55","#5856d6","#00a3bf","#a2845e","#ff3b30","#30b0c7"];
-let jobs=[],shown=60,last=[];const PAGE=60;
+let jobs=[],shown=60,last=[],PAY={};const PAGE=60;
+const REPO="https://github.com/Mayank9241/entry-level-jobs";
 
 function daysAgo(s){const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||"");if(!m)return 999;const d=new Date(+m[1],m[2]-1,+m[3]),t=new Date();t.setHours(0,0,0,0);return Math.round((t-d)/864e5)}
 function postedText(j){const n=daysAgo(j.posted);if(n===999)return"";if(n<=0)return"Posted today";if(n===1)return"Posted yesterday";if(n<=60)return"Posted "+n+" days ago";const m=/^(\d{4})-(\d{2})/.exec(j.posted);return"Posted "+MON[m[2]-1]+" "+m[1]}
 function when(j){
   const p=postedText(j),pn=daysAgo(j.posted);
-  const ps=p?`<span class="${pn<=7?"new":""}">${p}</span>`:"";
+  const flag=(pn>60&&pn<999?' · <span class="old">Up 60+ days</span>':"")+(j.reposted?' · <span class="old">Reposted</span>':"");
+  const ps=p?`<span class="${pn<=7?"new":""}">${p}</span>${flag}`:flag.slice(3);
   if(j.source!=="verified")return ps||"Checked today";
   const n=daysAgo(j.checked),t=n<=0?"checked today":n===1?"checked yesterday":"checked "+n+" days ago";
   return (ps?ps+" · ":"")+t+(n>SOON?' · <span class="old">May close soon</span>':"");
 }
 function hue(name){let h=0;for(const c of String(name))h=(h*31+c.charCodeAt(0))>>>0;return COLORS[h%COLORS.length]}
 const money=n=>{n=Number(n);return n>=1000?"$"+Math.round(n/1000)+"k":"$"+n.toLocaleString("en-CA")};
+function typical(j){return PAY[j.role+"|"+j.province]||PAY[j.role+"|all"]}
 function pay(j){
-  if(j.pay_min==null)return ['<b class="s">Not listed</b>',""];
+  if(j.pay_min==null){const t=typical(j);return ['<b class="s">Not listed</b>',t?`<i>Typical ${money(t[0])}/yr</i>`:""]}
   const r=j.pay_max&&j.pay_max!==j.pay_min?money(j.pay_min)+"–"+money(j.pay_max):money(j.pay_min);
   return ["<b>"+esc(r)+"</b>","<i>per "+esc((j.pay_unit||"year").replace(" base"," (base)"))+"</i>"];
 }
@@ -244,6 +306,7 @@ function years(j){
   const c=y<=1?"g":y===2?"o":"r";
   return [`<b class="${c}">${y===0?"None":y+(y===1?" year":" years")}</b>`];
 }
+function report(j){const t="Problem with: "+j.title+" at "+j.company;const b="Job link: "+j.url+"\nCard id: "+j.id+"\n\nWhat is wrong (for example: closed, not entry level, wrong years, wrong pay, not in Canada):\n";return REPO+"/issues/new?title="+encodeURIComponent(t)+"&body="+encodeURIComponent(b)}
 function place(j){const c=String(j.city||"");if(j.province==="Canada-wide")return /^(canada|remote)$/i.test(c)?"Anywhere in Canada":esc(c)+" · or anywhere in Canada";return esc(c)+", "+esc(j.province)}
 function card(j){
   const link=/^https?:\/\//.test(j.url||"");
@@ -261,7 +324,7 @@ function card(j){
     <div class="pills">${bl}</div>
     <p class="read"><b>${j.source==="verified"?"Who it fits.":"Quick read."}</b> ${esc(j.fits)}</p>
     ${(j.skills||[]).length?`<p class="tools"><b>Tools:</b> ${j.skills.map(hl).join(", ")}</p>`:""}
-    <div class="foot"><span>${j.source==="verified"?'<span class="badge v">Verified</span>':'<span class="badge">Auto-read</span>'} · ${when(j)}</span>
+    <div class="foot"><span>${j.source==="verified"?'<span class="badge v">Verified</span>':'<span class="badge">Auto-read</span>'} · ${when(j)} · <a class="rep" href="${report(j)}" target="_blank" rel="noopener">Report</a></span>
       <a class="go" ${link?`href="${esc(j.url)}" target="_blank" rel="noopener"`:'aria-disabled="true"'}>${link?"View job":"No link yet"} <span aria-hidden="true">›</span></a></div>
   </article>`;
 }
@@ -335,7 +398,7 @@ function render(){
 function fill(sel,vals,label){sel.insertAdjacentHTML("beforeend",vals.map(v=>`<option value="${esc(v)}">${esc(label?label(v):v)}</option>`).join(""))}
 
 fetch("jobs.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
-  jobs=d.jobs||[];
+  jobs=d.jobs||[];PAY=d.pay||{};renderPay();renderFeeds();
   fill(els.role,[...new Set(jobs.map(j=>j.role))].sort());
   fill(els.prov,[...new Set(jobs.map(j=>j.province))].sort(),v=>PROV[v]||v);
   const upd=daysAgo(d.updated);
@@ -387,6 +450,22 @@ addEventListener("resize",closeMenu);
 for(const [g,list] of GROUPS)for(const r of list)groupOf[r]=g;
 $("hintb").addEventListener("click",()=>{els.work.value="";els.role.value="";els.prov.value="";els.clean.checked=false;els.permit.checked=false;els.posted.value="";shown=PAGE;render()});
 let qt;els.q.addEventListener("keydown",e=>{if(e.key==="Enter")els.q.blur()});
+function renderPay(){
+  const rows=Object.entries(PAY).filter(([k])=>k.endsWith("|all")).sort((a,b)=>b[1][1]-a[1][1]);
+  if(!rows.length){$("pay").hidden=true;return}
+  const lo=30000,hi=Math.max(...rows.map(r=>r[1][3]),120000),pc=v=>Math.max(0,Math.min(100,(v-lo)/(hi-lo)*100));
+  $("payList").innerHTML=rows.map(([k,[m,n,a,b]])=>{const role=k.split("|")[0];
+    const provs=Object.entries(PAY).filter(([x])=>x.startsWith(role+"|")&&!x.endsWith("|all")).sort((p,q)=>q[1][1]-p[1][1]).slice(0,3).map(([x,v])=>(PROV[x.split("|")[1]]||x.split("|")[1])+" "+money(v[0])).join(" · ");
+    return `<div class="prow"><div><b>${esc(role)}</b><small>${n} ads${provs?" · "+esc(provs):""}</small></div><div class="track" title="${money(a)} to ${money(b)}"><i style="left:${pc(a)}%;right:${100-pc(b)}%"></i><u style="left:${pc(m)}%"></u></div><em>${money(m)}</em></div>`}).join("");
+}
+function renderFeeds(){
+  const base=new URL("feeds/",location.href).href,roles=[...new Set(jobs.map(j=>j.role))].sort();
+  const sl=r=>r.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+  $("feedList").innerHTML=[["All new jobs","all"],...roles.map(r=>[r,sl(r)])].map(([n,f])=>`<span class="feed glass">${esc(n)}<button type="button" data-url="${esc(base+f+".xml")}">Copy link</button></span>`).join("");
+}
+$("feedList").addEventListener("click",async e=>{const b=e.target.closest("button");if(!b)return;
+  try{await navigator.clipboard.writeText(b.dataset.url);b.textContent="Copied";setTimeout(()=>{if(b.isConnected)b.textContent="Copy link"},1600)}
+  catch(err){const a=document.createElement("a");a.href=b.dataset.url;a.target="_blank";a.rel="noopener";a.textContent="Open feed";b.replaceWith(a)}});
 const fresh=()=>{shown=PAGE;render()};
 for(const k in els)els[k].addEventListener(k==="q"?"input":"change",k==="q"?()=>{clearTimeout(qt);qt=setTimeout(fresh,120)}:fresh);
 $("more").addEventListener("click",()=>{const start=shown;shown+=PAGE;$("list").insertAdjacentHTML("beforeend",last.slice(start,shown).map(card).join(""));$("more").hidden=last.length<=shown;$("more").textContent="Show more jobs ("+Math.max(0,last.length-shown)+" left)"});

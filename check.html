@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check a job ad: Entry North</title>
+<meta name="description" content="Paste any job ad and see what it hides: real years of experience asked, blockers like French or Canadian experience, pay, tools and who can apply.">
+<meta name="claude:search" content="A job ad checker from Entry North. A person pastes any job posting, from LinkedIn, Indeed or anywhere else, and sees what it really asks: years of experience, blockers such as French, a licence, on-site work or Canadian experience, pay, tools and whether work permit holders can apply. It runs in the browser and looks like a frosted glass phone app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;
+--bg:#eef1f8;--card:rgba(255,255,255,.62);--ink:#1d1d1f;--sub:#6e6e73;--line:rgba(60,60,67,.12);
+--blue:#007aff;--green:#248a3d;--orange:#c93400;--red:#d70015;
+--gt:rgba(52,199,89,.16);--ot:rgba(255,149,0,.16);--rt:rgba(255,59,48,.13);
+--glass:saturate(180%) blur(28px);--edge:inset 0 1px 0 rgba(255,255,255,.85),inset 0 0 0 1px rgba(255,255,255,.55);
+--shadow:0 1px 2px rgba(20,30,60,.04),0 10px 30px rgba(20,30,60,.08)}
+:root[data-theme]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);min-height:100vh;color:var(--ink);font:17px/1.47 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",Inter,system-ui,sans-serif;margin:0;letter-spacing:-.02em}
+a{color:var(--blue);text-decoration:none}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:12px}
+body::before{content:"";position:fixed;inset:-10%;z-index:-1;pointer-events:none;
+background:radial-gradient(38% 30% at 12% 8%,rgba(0,122,255,.30),transparent 70%),radial-gradient(34% 28% at 88% 14%,rgba(255,45,85,.24),transparent 70%),radial-gradient(40% 32% at 78% 72%,rgba(52,199,89,.22),transparent 70%),radial-gradient(36% 30% at 18% 82%,rgba(255,149,0,.24),transparent 70%),radial-gradient(30% 26% at 50% 45%,rgba(175,82,222,.16),transparent 70%);
+filter:blur(30px)}
+.glass{background:var(--card);-webkit-backdrop-filter:var(--glass);backdrop-filter:var(--glass);box-shadow:var(--edge),var(--shadow)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{padding:18px 0 10px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px 18px;flex-wrap:wrap;margin-bottom:30px}
+.brand{display:inline-flex;align-items:center;gap:9px;color:var(--ink);font-weight:700;font-size:18px;letter-spacing:-.01em}
+.brand svg{width:30px;height:30px;flex:none}
+.top>a:last-child{font-size:15px;font-weight:600;padding:7px 14px;border-radius:99px;background:var(--ink);color:#fff}
+.hero h1{font-size:clamp(32px,6vw,48px);line-height:1.05;font-weight:700}
+.hero p{margin:10px 0 0;color:var(--sub);max-width:58ch}
+.hero b{color:var(--ink);font-weight:600}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <nav class="top" aria-label="Site">
+      <a class="brand" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a8cff"/><stop offset="1" stop-color="#5856d6"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#lg)"/><path d="M16 6.5 22.5 24 16 20.2 9.5 24Z" fill="#fff"/></svg>Entry North</a>
+      <a href="./">Browse jobs</a>
+    </nav>
+    <h1>Check a job ad</h1>
+    <p>Paste any job ad, from LinkedIn, Indeed or anywhere else, and see <b>what it really asks</b>: years of experience, blockers, pay, tools and who can apply. The check runs on your device. Nothing you paste is sent anywhere.</p>
+  </div>
+</header>
+
+<style>
+.form{border-radius:26px;padding:16px;display:grid;gap:12px;margin-top:18px}
+.form label{display:grid;gap:6px;font-size:14px;font-weight:600;color:var(--sub)}
+.form input,.form textarea{width:100%;border:0;border-radius:14px;background:rgba(255,255,255,.75);box-shadow:var(--edge);padding:12px 14px;font-size:16px;color:var(--ink)}
+.form textarea{min-height:220px;resize:vertical;line-height:1.45}
+.acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 22px;border:0;border-radius:99px;font-size:17px;font-weight:600;cursor:pointer}
+.btn.pri{background:linear-gradient(180deg,#2a8cff,#007aff);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 4px 12px rgba(0,122,255,.3)}
+.btn.sec{background:rgba(255,255,255,.7);box-shadow:var(--edge);color:var(--blue)}
+.small{color:var(--sub);font-size:13px}
+</style>
+<main class="wrap">
+  <form class="form glass" id="f">
+    <label>Job title <span class="small" style="font-weight:400">Optional, helps judge the level</span><input id="title" placeholder="For example: Junior Data Analyst" autocomplete="off"></label>
+    <label>Job ad<textarea id="ad" placeholder="Paste the whole ad here, including the requirements and the fine print." required></textarea></label>
+    <div class="acts"><button class="btn pri" type="submit">Check this ad</button><button class="btn sec" type="button" id="sample">Try a sample ad</button><span class="small" id="status"></span></div>
+  </form>
+
+<style>
+.res{border-radius:26px;padding:20px;margin:18px 0 10px;display:grid;gap:14px}
+.res[hidden]{display:none}
+.verdict{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:18px}
+.verdict b{display:block;font-size:19px;font-weight:700;letter-spacing:-.01em}
+.verdict span{color:var(--sub);font-size:15px}
+.verdict.g{background:var(--gt)}.verdict.g b{color:var(--green)}
+.verdict.o{background:var(--ot)}.verdict.o b{color:var(--orange)}
+.verdict.r{background:var(--rt)}.verdict.r b{color:var(--red)}
+.verdict.s{background:rgba(118,118,128,.12)}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.st{background:rgba(255,255,255,.55);box-shadow:inset 0 0 0 1px rgba(255,255,255,.6);border-radius:16px;padding:10px 12px}
+.st small{display:block;color:var(--sub);font-size:12px;font-weight:500}
+.st b{display:block;font-size:16px;font-weight:600;line-height:1.25;margin-top:2px}
+.st i{display:block;font-style:normal;color:var(--sub);font-size:12px;margin-top:2px}
+.g{color:var(--green)}.o{color:var(--orange)}.r{color:var(--red)}.s{color:var(--sub)}
+.pills{display:flex;flex-wrap:wrap;gap:6px}
+.pills span{font-size:13px;font-weight:600;border-radius:99px;padding:4px 10px}
+.pills .bad{background:var(--rt);color:var(--red)}
+.pills .good{background:var(--gt);color:var(--green)}
+.res h3{font-size:15px;font-weight:600;color:var(--sub)}
+.quotes{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.quotes li{font-size:14px;color:var(--sub);background:rgba(255,255,255,.5);border-radius:12px;padding:8px 12px}
+.quotes mark{background:rgba(255,204,0,.4);color:var(--ink);border-radius:4px;padding:0 2px}
+.tools{margin:0;color:var(--sub);font-size:14px}.tools b{color:var(--ink)}
+.fine{color:var(--sub);font-size:13px;margin:0}
+.fine a{text-decoration:underline}
+</style>
+  <section class="res glass" id="res" hidden aria-live="polite"></section>
+  <p class="fine" style="margin:10px 0 50px">This is an automatic read with simple rules, so it can miss things. Always read the full ad before you decide. Looking for jobs that already pass? <a href="./">Browse entry-level jobs in Canada</a>.</p>
+</main>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let R=null;
+const rx=(o,g)=>new RegExp(o.p,o.f+(g?"g":""));
+const SAMPLE=`Junior Customer Success Associate (sample ad, not a real job)
+
+About the role
+You will help new customers get started with our scheduling software and answer their questions by phone and email.
+
+What you bring
+- 2+ years of experience in a customer-facing role, ideally in software or SaaS
+- Excellent written and spoken English and French
+- Comfortable with Salesforce, Zendesk and Excel
+- Canadian work experience is required
+
+Details
+This role is based in our Toronto office five days a week. Salary range: $52,000 - $58,000 CAD per year.
+Applicants must be legally eligible to work in Canada. We are unable to sponsor work permits.`;
+
+fetch("rules.json").then(r=>r.json()).then(d=>{R=d;$("status").textContent=""}).catch(()=>{$("status").textContent="Could not load the checking rules. Refresh to try again."});
+
+function yearsAsked(text){
+  const need=[],nice=[],why=[];
+  const yearsG=rx(R.years,true),req=rx(R.req),notWork=rx(R.notWork),soft=rx(R.soft);
+  for(const sent of text.split(/(?<=[.;!?\n])\s+/)){
+    if(notWork.test(sent)&&!req.test(sent))continue;
+    if(!(/experience|background|working in|track record/i.test(sent)||req.test(sent)))continue;
+    const isSoft=soft.test(sent.replace(/\([^)]*\)/g,""));
+    for(const m of sent.matchAll(yearsG)){
+      if(/^\s*(?:of age|old)/i.test(sent.slice(m.index+m[0].length)))continue;
+      let n=m[1].toLowerCase();n=/^\d+$/.test(n)?+n:R.num[n];
+      if(/(?:up to|less than|under|no more than)\s*$/i.test(sent.slice(0,m.index)))n=0;
+      if(n!=null&&n<=15){(isSoft?nice:need).push(n);why.push([sent.trim(),m[0]])}
+    }
+  }
+  const y=need.length?Math.max(...need):nice.length?Math.max(...nice):null;
+  return {y,soft:!need.length&&nice.length>0,why};
+}
+function workOf(text){
+  if(/\bhybrid\b|\d days? (?:a|per) week in (?:the )?office|in-office \d/i.test(text))return"hybrid";
+  if(/fully remote|100% remote|remote-first|work from anywhere in canada|\bremote\b/i.test(text))return"remote";
+  if(/\bon-?site\b|in (?:the |our )?office five days|5 days (?:a|per) week in (?:the )?office|office five days a week/i.test(text))return"on-site";
+  return"";
+}
+function eligOf(text){
+  if(new RegExp(R.clearance,"i").test(text))return["r","Security clearance needed"];
+  if(new RegExp(R.citizen,"i").test(text)&&!/work permit/i.test(text))return["r","Citizens or PR only"];
+  if(new RegExp(R.permitOk,"i").test(text))return["g","Work permit holders can apply"];
+  return["s","Not stated"];
+}
+function payOf(text){
+  const m=rx(R.pay).exec(text);if(!m)return null;
+  const v=s=>{s=s.replace(/[, ]/g,"");return /[kK]$/.test(s)?parseFloat(s)*1000:parseFloat(s)};
+  let lo=v(m[1]),hi=v(m[2]);if(lo>hi)[lo,hi]=[hi,lo];
+  if(hi<200)return{lo,hi,unit:"hour"};if(lo<20000)return null;return{lo,hi,unit:"year"};
+}
+const money=n=>n>=1000?"$"+Math.round(n/1000)+"k":"$"+n.toLocaleString("en-CA");
+function quote(sent,hit){const s=sent.length>220?sent.slice(0,220)+"…":sent;return esc(s).replace(esc(hit),"<mark>"+esc(hit)+"</mark>")}
+
+function check(title,text){
+  const full=title+"\n"+text;
+  const yr=yearsAsked(text);
+  const work=workOf(text);
+  const blockers=R.blockers.filter(([n,p])=>new RegExp(p,"i").test(full)).map(([n])=>n);
+  if(work==="on-site")blockers.push("On-site every day");
+  const elig=eligOf(text),pay=payOf(text);
+  const skills=R.skills.filter(([k,o])=>rx(o).test(text)).map(([k])=>k).slice(0,12);
+  const senior=title&&rx(R.senior).test(title),entryTitle=title&&rx(R.entry).test(title);
+  const role=(R.roles.find(([n,p])=>new RegExp(p,"i").test(title))||[""])[0];
+  // verdict
+  let v;
+  if(senior)v=["r","Not entry level","The title says senior, lead or manager level."];
+  else if(yr.y==null)v=["s","Years not stated",entryTitle?"The title says entry level, but the ad gives no number. Read the duties to judge the level.":"The ad gives no number of years. Read the duties to judge the level."];
+  else if(yr.y>=3)v=["r","Not entry level",`It asks for ${yr.y} years${entryTitle?" even though the title sounds entry level":""}. This would not be listed on Entry North.`];
+  else if(yr.y===2)v=["o","A stretch","It asks for 2 years. Co-op terms, part-time work and real projects may count, so it can be worth applying."];
+  else v=["g",blockers.length?"Entry level, with blockers":"A real first job",yr.y===0?"No experience asked for.":"About a year asked for. Co-op, part-time or related work should count."];
+  if(v[0]==="g"&&blockers.length)v[0]="o";
+  const yrsTxt=yr.y==null?'<b class="s">Not stated</b>':`<b class="${yr.y<=1?"g":yr.y===2?"o":"r"}">${yr.y===0?"None":yr.y+(yr.y===1?" year":" years")}</b>${yr.soft?"<i>Only as a preference</i>":""}`;
+  const payTxt=pay?`<b>${money(pay.lo)}${pay.hi!==pay.lo?"–"+money(pay.hi):""}</b><i>per ${pay.unit}</i>`:'<b class="s">Not listed</b>';
+  const quotes=yr.why.slice(0,4).map(([s,h])=>`<li>${quote(s,h)}</li>`).join("");
+  $("res").innerHTML=`
+    <div class="verdict ${v[0]}"><div><b>${esc(v[1])}</b><span>${esc(v[2])}</span></div></div>
+    <div class="stats">
+      <div class="st"><small>Experience</small>${yrsTxt}</div>
+      <div class="st"><small>Pay</small>${payTxt}</div>
+      <div class="st"><small>Who can apply</small><b class="${elig[0]}">${esc(elig[1])}</b></div>
+      <div class="st"><small>Work type</small><b class="${work?"":"s"}">${work?esc(work[0].toUpperCase()+work.slice(1)):"Not stated"}</b>${role?`<i>${esc(role)}</i>`:""}</div>
+    </div>
+    <div><h3>Blockers</h3><div class="pills" style="margin-top:6px">${blockers.length?blockers.map(b=>`<span class="bad">${esc(b)}</span>`).join(""):'<span class="good">No blockers found</span>'}</div></div>
+    ${skills.length?`<p class="tools"><b>Tools mentioned:</b> ${skills.map(esc).join(", ")}</p>`:""}
+    ${quotes?`<div><h3>Where the years come from</h3><ul class="quotes" style="margin-top:6px">${quotes}</ul></div>`:""}`;
+  $("res").hidden=false;$("res").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
+}
+$("f").addEventListener("submit",e=>{e.preventDefault();if(!R){$("status").textContent="Still loading, try again in a second.";return}
+  const t=$("ad").value.trim();if(t.length<40){$("status").textContent="Paste the whole ad, including the requirements.";return}
+  $("status").textContent="";check($("title").value.trim(),t)});
+$("sample").addEventListener("click",()=>{$("title").value="Junior Customer Success Associate";$("ad").value=SAMPLE;$("f").requestSubmit()});
+}
+</script>
+</body>
+</html>

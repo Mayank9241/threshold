@@ -289,6 +289,7 @@ def years_asked(text):
     return max(nice) if nice else None
 
 BLOCKERS = [
+    ("Canadian experience required", r"canadian (?:work |workplace )?experience|experience (?:working )?in canada|exp[ée]rience (?:de travail )?canadienne|exp[ée]rience au canada"),
     ("French required", r"\b(bilingual|fluent in french|french (?:is )?(?:required|essential|mandatory)|french and english|english and french|fran[cç]ais)\b"),
     ("Driver's licence", r"driver'?s? licen[cs]e|valid licen[cs]e|own vehicle|reliable vehicle"),
     ("Sales quota", r"\bquota\b|\bOTE\b|on-target earnings|commission"),
@@ -434,12 +435,12 @@ def build_company(c):
             continue
         target = bool(TARGET.search(title)) and not NOT_TARGET.search(title)
         if target:
-            if yrs is not None and yrs > 3:
+            if yrs is not None and yrs > 2:
                 continue
         elif not entry_title and not (yrs is not None and yrs <= 2):
             continue
-        if yrs is not None and yrs >= 5:
-            continue
+        if yrs is not None and yrs >= 3:
+            continue  # the site only lists jobs a person starting out can get: 2 years or less
         if raw["posted"] and raw["posted"] < (dt.date.today() - dt.timedelta(days=365)).isoformat():
             continue  # open for over a year: usually an always-open listing, not a real opening
         work = work_of(raw["remote_flag"], loc, text)
@@ -471,6 +472,110 @@ def build_company(c):
             "checked": TODAY,
         })
     return jobs
+
+# ---------- history: first seen, reposts ----------
+
+SITE = "https://mayank9241.github.io/entry-level-jobs/"
+
+def norm_key(j):
+    return "|".join([j["company"].lower(), re.sub(r"\W+", " ", j["title"].lower()).strip(), j["province"]])
+
+def track_history(jobs):
+    """first_seen: the day this site first saw the posting. reposted: the same job (company,
+    title, province) was seen under a different link at least 14 days earlier."""
+    prev = {}
+    try:
+        prev = {j["url"]: j.get("first_seen") for j in json.loads((ROOT / "jobs.json").read_text())["jobs"]}
+    except Exception:
+        pass
+    hpath = ROOT / "history.json"
+    try:
+        hist = json.loads(hpath.read_text())
+    except Exception:
+        hist = {}
+    cutoff = (dt.date.today() - dt.timedelta(days=14)).isoformat()
+    for j in jobs:
+        j["first_seen"] = prev.get(j["url"]) or TODAY
+        h = hist.get(norm_key(j))
+        j["reposted"] = bool(h and h["url"] != j["url"] and h["first"] <= cutoff)
+        if not h:
+            hist[norm_key(j)] = {"first": j["first_seen"], "url": j["url"], "last": TODAY}
+        else:
+            h["last"] = TODAY
+            if h["url"] != j["url"] and not j["reposted"]:
+                h["url"] = j["url"]
+    keep = (dt.date.today() - dt.timedelta(days=180)).isoformat()
+    hpath.write_text(json.dumps({k: v for k, v in hist.items() if v["last"] >= keep}, indent=0, sort_keys=True) + "\n")
+
+# ---------- typical pay ----------
+
+def pay_stats(jobs):
+    """Median yearly pay (midpoint of each ad's range) by role and province, and by role
+    across Canada. Only groups with 3 or more ads that list yearly pay."""
+    groups = {}
+    for j in jobs:
+        if j["pay_unit"] != "year" or not j["pay_min"]:
+            continue
+        mid = (j["pay_min"] + (j["pay_max"] or j["pay_min"])) / 2
+        if not 25000 <= mid <= 250000:
+            continue
+        for key in (j["role"] + "|" + j["province"], j["role"] + "|all"):
+            groups.setdefault(key, []).append(mid)
+    out = {}
+    for key, vals in groups.items():
+        if len(vals) >= 3:
+            vals.sort()
+            n = len(vals)
+            med = vals[n // 2] if n % 2 else (vals[n // 2 - 1] + vals[n // 2]) / 2
+            out[key] = [int(round(med, -3)), n, int(round(vals[0], -3)), int(round(vals[-1], -3))]
+    return out
+
+# ---------- alert feeds ----------
+
+def slug(s):
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+def write_feeds(jobs):
+    """One RSS feed for all jobs and one per role type, newest first, for alerts."""
+    fdir = ROOT / "feeds"
+    fdir.mkdir(exist_ok=True)
+    esc = lambda t: html.escape(str(t or ""), quote=True)
+    def rss(title, items, name):
+        now = dt.datetime.now(dt.timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
+        body = []
+        for j in items[:60]:
+            d = dt.datetime.fromisoformat(j["first_seen"]).strftime("%a, %d %b %Y 06:00:00 -0500")
+            yrs = "Not stated" if j["true_years"] is None else ("None" if j["true_years"] == 0 else f"{j['true_years']} yr")
+            pay = f"${j['pay_min']:,}" + (f"-${j['pay_max']:,}" if j["pay_max"] and j["pay_max"] != j["pay_min"] else "") + f" per {j['pay_unit']}" if j["pay_min"] else "Pay not listed"
+            desc = f"{j['company']} · {j['city']}, {j['province']} · Experience: {yrs} · {pay}" + (f" · Blockers: {', '.join(j['blockers'])}" if j["blockers"] else "") + f". {j['fits']}"
+            body.append(f"<item><title>{esc(j['title'] + ' at ' + j['company'])}</title><link>{esc(j['url'])}</link><guid isPermaLink=\"false\">{esc(j['id'])}</guid><pubDate>{d}</pubDate><description>{esc(desc)}</description></item>")
+        (fdir / name).write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{esc(title)}</title><link>{SITE}</link><description>Entry-level jobs in Canada, checked for what the ad hides.</description><lastBuildDate>{now}</lastBuildDate>' + "".join(body) + "</channel></rss>\n")
+    order = sorted(jobs, key=lambda j: (j["first_seen"], j["posted"]), reverse=True)
+    rss("Entry North: all new jobs", order, "all.xml")
+    roles = sorted({j["role"] for j in jobs})
+    for r in roles:
+        rss(f"Entry North: {r}", [j for j in order if j["role"] == r], slug(r) + ".xml")
+    for f in fdir.glob("*.xml"):
+        if f.name != "all.xml" and f.stem not in {slug(r) for r in roles}:
+            f.unlink()
+
+# ---------- rules for the in-browser checker ----------
+
+def write_rules():
+    """Exports the reading rules so check.html reads pasted ads exactly like this script."""
+    rx = lambda r: {"p": r.pattern, "f": "i" if r.flags & re.I else ""}
+    rules = {
+        "years": rx(YEARS), "req": rx(REQ), "notWork": rx(NOT_WORK), "soft": rx(SOFT), "num": NUM,
+        "entry": rx(ENTRY_TITLE), "senior": rx(SENIOR_TITLE),
+        "blockers": [[n, p] for n, p in BLOCKERS],
+        "clearance": r"security clearance|reliability status|secret clearance|controlled goods",
+        "citizen": r"canadian citizen(?:ship)?(?! or (?:a )?(?:valid )?work permit)|must be a citizen|citizens? or permanent residents? only|permanent residen(?:t|cy) (?:is )?required",
+        "permitOk": r"legally (?:eligible|entitled|authorized) to work in canada|eligible to work in canada|work permit|will not sponsor|unable to sponsor|no sponsorship",
+        "pay": rx(PAY),
+        "skills": [[k, rx(r)] for k, r in SKILL_RE],
+        "roles": ROLES,
+    }
+    (ROOT / "rules.json").write_text(json.dumps(rules) + "\n")
 
 def main():
     if CACHE_PATH.exists():
@@ -506,7 +611,10 @@ def main():
         sys.exit("No jobs found; keeping the old jobs.json")
     CACHE_PATH.parent.mkdir(exist_ok=True)
     CACHE_PATH.write_text(json.dumps({k: v for k, v in CACHE.items() if k in SEEN}))
-    out = {"updated": TODAY, "jobs": jobs}
+    track_history(jobs)
+    out = {"updated": TODAY, "pay": pay_stats(jobs), "jobs": jobs}
+    write_feeds(jobs)
+    write_rules()
     (ROOT / "jobs.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
     print(f"{len(jobs)} jobs ({len(verified)} verified, {len(jobs) - len(verified)} auto) from {len(companies) - len(failed)} companies")
     for f in failed:
