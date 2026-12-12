@@ -237,7 +237,7 @@ function render(){
   $("count").textContent=out.length===fresh.length?out.length+" jobs":out.length+" of "+fresh.length+" jobs";
   last=out;
   $("list").innerHTML=out.length?out.slice(0,shown).map(card).join(""):'<p class="empty">No jobs match these filters.<br>Try turning one off.</p>';
-  $("more").hidden=out.length<=shown;$("more").textContent="Show more jobs ("+(out.length-shown)+" left)";
+  $("more").hidden=out.length<=shown;$("more").textContent="Show more jobs ("+Math.max(0,out.length-shown)+" left)";
   try{localStorage.setItem("elj-filters",JSON.stringify({q:els.q.value,work:els.work.value,role:els.role.value,prov:els.prov.value,clean:els.clean.checked,permit:els.permit.checked,posted:els.posted.value,sort:els.sort.value}))}catch(e){}
 }
 function fill(sel,vals,label){sel.insertAdjacentHTML("beforeend",vals.map(v=>`<option value="${esc(v)}">${esc(label?label(v):v)}</option>`).join(""))}
@@ -254,7 +254,7 @@ fetch("jobs.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
 
 const fresh=()=>{shown=PAGE;render()};
 for(const k in els)els[k].addEventListener(k==="q"?"input":"change",fresh);
-$("more").addEventListener("click",()=>{const start=shown;shown+=PAGE;$("list").insertAdjacentHTML("beforeend",last.slice(start,shown).map(card).join(""));$("more").hidden=last.length<=shown;$("more").textContent="Show more jobs ("+(last.length-shown)+" left)"});
+$("more").addEventListener("click",()=>{const start=shown;shown+=PAGE;$("list").insertAdjacentHTML("beforeend",last.slice(start,shown).map(card).join(""));$("more").hidden=last.length<=shown;$("more").textContent="Show more jobs ("+Math.max(0,last.length-shown)+" left)"});
 $("seg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;els.work.value=b.dataset.v;shown=PAGE;render()});
 $("reset").addEventListener("click",()=>{els.q.value="";els.work.value="";els.role.value="";els.prov.value="";els.clean.checked=false;els.permit.checked=false;els.posted.value="";els.sort.value="";shown=PAGE;render()});
 const bar=$("bar");const io=new IntersectionObserver(([en])=>bar.classList.toggle("stuck",!en.isIntersecting));io.observe(document.querySelector(".hero"));
