@@ -59,8 +59,8 @@ filter:blur(30px)}
 </header>
 
 <style>
-.bar{position:sticky;top:0;z-index:5;padding:12px 0;background:rgba(246,248,252,.55);-webkit-backdrop-filter:var(--glass);backdrop-filter:var(--glass);border-bottom:.5px solid transparent;transition:border-color .2s}
-.bar.stuck{border-bottom-color:var(--line)}
+.bar{position:sticky;top:0;z-index:5;padding:12px 0;background:transparent;border-bottom:.5px solid transparent;transition:background .2s,border-color .2s}
+.bar.stuck{background:rgba(246,248,252,.72);-webkit-backdrop-filter:var(--glass);backdrop-filter:var(--glass);border-bottom-color:var(--line)}
 .search{position:relative}
 .search svg{position:absolute;left:12px;top:50%;translate:0 -50%;width:17px;height:17px;color:var(--sub)}
 .search input{width:100%;height:44px;border:0;border-radius:14px;background:rgba(255,255,255,.7);box-shadow:var(--edge),0 2px 10px rgba(20,30,60,.05);padding:0 48px 0 38px;font-size:17px}
@@ -73,6 +73,7 @@ filter:blur(30px)}
 .search input::placeholder{color:var(--sub)}
 .row{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
 .row::-webkit-scrollbar{display:none}
+@media(max-width:640px){.bar{position:relative}.bar.stuck{background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none;border-bottom-color:transparent}.row{display:grid;grid-template-columns:1fr 1fr;overflow:visible}.row .seg{grid-column:1/-1}.seg button{flex:1}.pick{max-width:none;justify-content:space-between}}
 .seg{display:flex;flex:none;background:rgba(118,118,128,.14);border-radius:10px;padding:2px}
 .seg button{border:0;background:none;height:34px;padding:0 14px;border-radius:8px;font-size:15px;font-weight:500;cursor:pointer;white-space:nowrap}
 .seg button[aria-pressed=true]{background:#fff;font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.12)}
@@ -87,7 +88,7 @@ filter:blur(30px)}
   <div class="wrap">
     <label class="search"><span class="sr">Search jobs</span>
       <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 4.5 4.5"/></svg>
-      <input type="search" id="q" placeholder="Search jobs, companies, cities or skills" autocomplete="off" enterkeyhint="search"><button type="button" class="clear" id="qx" aria-label="Clear search" hidden><span><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m2 2 6 6M8 2 2 8"/></svg></span></button></label>
+      <input type="search" id="q" placeholder="Search jobs, places or skills" autocomplete="off" enterkeyhint="search"><button type="button" class="clear" id="qx" aria-label="Clear search" hidden><span><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m2 2 6 6M8 2 2 8"/></svg></span></button></label>
     <div class="row">
       <div class="seg" role="group" aria-label="Where you work" id="seg">
         <button type="button" data-v="" aria-pressed="true">All</button><button type="button" data-v="remote" aria-pressed="false">Remote</button><button type="button" data-v="hybrid" aria-pressed="false">Hybrid</button><button type="button" data-v="on-site" aria-pressed="false">On-site</button>
@@ -164,8 +165,11 @@ mark{background:rgba(255,204,0,.35);color:inherit;border-radius:4px;padding:0 1p
 .read b{color:var(--ink);font-weight:600}
 .foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:12px;border-top:.5px solid var(--line);font-size:13px;color:var(--sub)}
 .foot .new{color:var(--green);font-weight:600}.foot .old{color:var(--orange);font-weight:600}
+.foot .new,.foot .old,.foot .rep,.foot .badge{white-space:nowrap}
 .foot .rep{color:var(--sub);text-decoration:underline;text-decoration-color:rgba(110,110,115,.35);text-underline-offset:2px}
 .badge{font-weight:600}.badge.v{color:var(--green)}
+@media(min-width:481px){.foot{flex-wrap:nowrap}.foot>span{flex:1;line-height:1.5}.foot .go{flex:none}}
+@media(max-width:480px){.foot{flex-direction:column;align-items:stretch;gap:12px}.foot .go{justify-content:center;height:42px;font-size:16px}}
 .go{display:inline-flex;align-items:center;gap:4px;height:36px;padding:0 16px;border-radius:99px;background:linear-gradient(180deg,#2a8cff,#007aff);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 4px 12px rgba(0,122,255,.3);color:#fff;font-size:15px;font-weight:600}
 .go[aria-disabled=true]{opacity:.4;pointer-events:none}
 .more[hidden]{display:none}
@@ -313,7 +317,7 @@ function years(j){
   return [`<b class="${c}">${y===0?"None":y+(y===1?" year":" years")}</b>`];
 }
 function report(j){const t="Problem with: "+j.title+" at "+j.company;const b="Job link: "+j.url+"\nCard id: "+j.id+"\n\nWhat is wrong (for example: closed, not entry level, wrong years, wrong pay, not in Canada):\n";return REPO+"/issues/new?title="+encodeURIComponent(t)+"&body="+encodeURIComponent(b)}
-function place(j){const c=String(j.city||"");if(j.province==="Canada-wide")return /^(canada|remote)$/i.test(c)?"Anywhere in Canada":esc(c)+" · or anywhere in Canada";return esc(c)+", "+esc(j.province)}
+function place(j){const c=String(j.city||"");if(j.province==="Canada-wide")return /^(canada|remote)$/i.test(c)?"Remote, anywhere in Canada":esc(c)+" or remote in Canada";return esc(c)+", "+esc(j.province)}
 function card(j){
   const link=/^https?:\/\//.test(j.url||"");
   const e=ELIG[j.eligibility]||ELIG.unstated;
