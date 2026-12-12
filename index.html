@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#f5f5f7">
 <title>Threshold: entry-level jobs in Canada</title>
 <meta name="description" content="Professional entry-level jobs you can do from Canada, at Canadian companies or remote for companies abroad, that ask for 2 years or less, straight from employers, with what each ad hides: real years asked, blockers, pay and who can apply.">
-<meta name="claude:search" content="Threshold, a job board that lists entry-level jobs a person in Canada can take, in Canadian offices or remote for companies abroad, asking for 2 years or less, pulled every hour from company career pages, and shows what each ad hides: the real years of experience asked for, blockers like French, a licence, on-site days or a sales quota, the pay, who can apply, and when it was posted. Visitors search by any word, skill or place, filter by work type, role, province and date, and open the original posting. It looks like a clean phone app in light mode: frosted glass cards over soft colour glows, toggle switches, a segmented control, and filter menus that slide up as frosted sheets with job counts.">
+<meta name="claude:search" content="Threshold, a job board that lists entry-level jobs a person in Canada can take, in Canadian offices or remote for companies abroad, asking for 2 years or less, pulled every hour from company career pages, and shows what each ad hides: the real years of experience asked for, blockers like French, a licence, on-site days or a sales quota, the pay, who can apply, and when it was posted. Visitors search by any word, skill or place, see an honest list of what the site leaves out, filter by work type, role, province and date, and open the original posting. It looks like a clean phone app in light mode: frosted glass cards over soft colour glows, toggle switches, a segmented control, and filter menus that slide up as frosted sheets with job counts.">
 <style>
 :root{color-scheme:light;
 --bg:#f5f5f7;--card:#fff;--fill:#e8e8ed;--ink:#1d1d1f;--sub:#6e6e73;--line:#d2d2d7;
@@ -49,7 +49,7 @@ button,select,input{font:inherit;color:inherit}
   <div class="wrap">
     <nav class="top" aria-label="Site">
       <a class="brand" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3a3c"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#lg)"/><path d="M15.5 8.5h6v14.5h-6z" fill="#ffd66b"/><path d="M10.5 23V7.5h11V23" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M10.5 7.5 15.5 9.6v15.6l-5-2.2Z" fill="#fff"/><circle cx="14" cy="16.6" r=".75" fill="#3a3a3c"/><path d="M7 25.6h18" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>Threshold</a>
-      <div class="links"><a href="#pay">Pay</a><a href="#alerts">Alerts</a><a href="#about">About</a><a class="cta" href="check.html">Check a job ad</a></div>
+      <div class="links"><a href="#pay">Pay</a><a href="#alerts">Alerts</a><a href="#missing">What's missing</a><a href="#about">About</a><a class="cta" href="check.html">Check a job ad</a></div>
     </nav>
     <h1>Entry-level jobs in Canada</h1>
     <p>Every job here can be done from Canada, at Canadian companies or companies abroad that hire here. Each one is a professional role, from software and cybersecurity to data, design, business and science, asks for <b>2 years of experience or less</b>, and comes straight from the employer. Each card shows <b>what the ad hides</b>: real years asked, blockers, pay and who can apply.</p>
@@ -256,6 +256,50 @@ footer{padding:8px 0 56px}
     <h2>Get new jobs as they appear</h2>
     <p>Each role type has its own feed, updated every hour. Copy a link into a feed reader app such as Feedly or Reeder, or a free feed-to-email service, and new jobs come to you.</p>
     <div class="feeds" id="feedList"></div>
+  </div>
+</section>
+<style>
+.gaps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:14px}
+.gap{border-radius:20px;padding:20px}
+.gap h3{font-size:17px;font-weight:600;margin-bottom:8px}
+.gap ul{margin:0;padding-left:18px;color:var(--sub);font-size:15px;line-height:1.5}
+.gap li+li{margin-top:6px}
+.gap b{color:var(--ink);font-weight:600}
+.gap p{margin:0;color:var(--sub);font-size:15px}
+.gap a{text-decoration:underline;text-underline-offset:2px}
+</style>
+<section class="sec" id="missing">
+  <div class="wrap">
+    <h2>What you won't find here</h2>
+    <p>Threshold is built to be honest, including about its own gaps. Here is what it leaves out, and why.</p>
+    <div class="gaps">
+      <div class="gap glass">
+        <h3>Left out on purpose</h3>
+        <ul>
+          <li>Jobs that ask for 3 or more years of experience</li>
+          <li>Senior, lead, manager, supervisor and "intermediate" roles</li>
+          <li>Internships, co-ops and student jobs</li>
+          <li>Trades, warehouse, cleaning, food, factory and in-store retail jobs</li>
+          <li>Part-time, casual and seasonal roles</li>
+          <li>Staffing agencies, job aggregators and gig platforms</li>
+          <li>Jobs that can't be done from Canada, including US-only remote roles</li>
+          <li>Ads that have been open for more than a year</li>
+        </ul>
+      </div>
+      <div class="gap glass">
+        <h3>Not reachable yet</h3>
+        <ul>
+          <li><b>Most banks, insurers, telecoms and big retailers.</b> They use hiring systems like Workday, Dayforce, iCIMS, Taleo and SAP SuccessFactors, which have no free public job feed.</li>
+          <li><b>Government jobs.</b> Federal, provincial and city jobs are posted on government sites such as GC Jobs.</li>
+          <li><b>Jobs posted only on LinkedIn, Indeed or Job Bank.</b> Those sites don't allow their listings to be copied.</li>
+          <li><b>Companies no public list knows about yet.</b> New ones are added every week.</li>
+        </ul>
+      </div>
+      <div class="gap glass">
+        <h3>Found a job somewhere else?</h3>
+        <p>Paste it into <a href="check.html">Check a job ad</a>. You get the same honest read (years really asked, blockers, pay and who can apply) for any job ad from any site.</p>
+      </div>
+    </div>
   </div>
 </section>
 <section class="sec" id="about">
