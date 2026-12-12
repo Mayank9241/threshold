@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#f5f5f7">
+<title>My shortlist · Threshold</title>
+<style>
+:root{color-scheme:light;--bg:#f5f5f7;--card:#fff;--fill:#e8e8ed;--ink:#1d1d1f;--sub:#6e6e73;--line:#d2d2d7;--green:#1d8a3a;--orange:#b64400;--red:#d70015;--gt:#e3f5e8;--ot:#fff1e0;--rt:#fde8e8;--y:#ffd66b;
+--shadow:0 1px 2px rgba(0,0,0,.04),0 6px 20px rgba(0,0,0,.05)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.47 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:0;z-index:5;background:rgba(245,245,247,.72);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.06)}
+header .wrap{display:flex;align-items:center;gap:10px;height:52px}
+header img{width:26px;height:26px}
+header b{font-size:17px;letter-spacing:-.01em}
+header .back{margin-left:auto;font-size:14px;color:var(--sub)}
+h1{font-size:clamp(30px,6vw,44px);letter-spacing:-.03em;margin:28px 0 6px;line-height:1.08}
+.lede{color:var(--sub);margin:0 0 18px;max-width:640px}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:4px;background:var(--fill);border-radius:14px;scrollbar-width:none}
+.tabs button{flex:1 0 auto;border:0;background:none;padding:8px 14px;border-radius:10px;font-size:14px;font-weight:600;color:var(--sub);white-space:nowrap}
+.tabs button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.tabs i{font-style:normal;font-weight:500;opacity:.7;margin-left:4px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 12px;font-size:14px}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.count{margin-left:auto;color:var(--sub);font-size:14px}
+.list{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));margin-bottom:30px}
+.job{background:var(--card);border-radius:20px;box-shadow:var(--shadow);padding:18px;display:flex;flex-direction:column;gap:10px;position:relative}
+.job.applied{opacity:.62}
+.top{display:flex;align-items:flex-start;gap:10px}
+.av{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;color:#fff;font-weight:700;flex:none}
+.top div{flex:1}
+.top b{display:block;font-size:15px}
+.top div span{font-size:13px;color:var(--sub)}
+.job h3{margin:0;font-size:19px;line-height:1.25;letter-spacing:-.015em}
+.new{position:absolute;top:-7px;left:16px;background:var(--y);color:#3a2a00;font-size:11px;font-weight:800;padding:2px 8px;border-radius:999px;letter-spacing:.03em}
+.facts{display:flex;flex-wrap:wrap;gap:6px}
+.facts span{font-size:13px;padding:3px 9px;border-radius:8px;background:var(--fill)}
+.g{background:var(--gt)!important;color:var(--green)}.o{background:var(--ot)!important;color:var(--orange)}.r{background:var(--rt)!important;color:var(--red)}
+.fit{font-size:14px;margin:0}
+.fit b{font-weight:600}
+.why{font-size:14px;color:var(--sub);margin:0}
+.foot{display:flex;align-items:center;gap:6px;margin-top:auto;padding-top:6px;flex-wrap:wrap}
+.foot small{color:var(--sub);font-size:12.5px;width:100%}
+.foot .go{margin-left:auto}
+.ic{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:6px 10px;font-size:13px}
+.ic[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.go{background:var(--ink);color:#fff;border-radius:10px;padding:7px 14px;font-size:14px;font-weight:600}
+.empty{grid-column:1/-1;text-align:center;color:var(--sub);padding:40px 0}
+details{background:var(--card);border-radius:18px;box-shadow:var(--shadow);padding:14px 18px;margin-bottom:40px;font-size:14px}
+summary{cursor:pointer;font-weight:600}
+details ul{margin:10px 0 0;padding-left:18px;color:var(--sub)}
+@media (max-width:640px){.list{grid-template-columns:1fr}.count{width:100%;margin:0}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><img src="favicon.svg" alt=""><b>My shortlist</b><a class="back" href="./">All of Threshold ›</a></div></header>
+<main class="wrap">
+  <h1>Jobs picked for me</h1>
+  <p class="lede">Implementation, customer success, onboarding and learning roles in Ottawa, the GTA or remote in Canada. French, sales quotas, clearance, ERP-heavy and coding-heavy jobs are already taken out. Updates every hour.</p>
+
+  <div class="tabs" id="tabs" role="group" aria-label="Show">
+    <button data-t="1" aria-pressed="true">Implementation and CS<i></i></button>
+    <button data-t="2" aria-pressed="false">Learning<i></i></button>
+    <button data-t="3" aria-pressed="false">Also worth a look<i></i></button>
+    <button data-t="saved" aria-pressed="false">Saved<i></i></button>
+    <button data-t="applied" aria-pressed="false">Applied<i></i></button>
+  </div>
+
+  <div class="bar">
+    <button class="chip" id="fNew" aria-pressed="false">New since last visit</button>
+    <button class="chip" id="fOtt" aria-pressed="false">Ottawa only</button>
+    <button class="chip" id="fRem" aria-pressed="false">Remote only</button>
+    <button class="chip" id="fHid" aria-pressed="false">Show hidden</button>
+    <span class="count" id="count">Loading…</span>
+  </div>
+
+  <section class="list" id="list"></section>
+
+  <details id="out"><summary>Taken out for you</summary><ul id="outl"></ul></details>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+// ---- what I target ----
+const PRIMARY=/implementation|onboarding|customer success|client success|solutions? specialist|adoption|enablement|customer experience specialist|merchant success/i;
+const LEARN=/training|instructional|learning|education|e-?learning|curriculum|trainer/i;
+const ALSO=/\bux\b|ux\/ui|ui\/ux|user experience designer|product designer|junior designer|service design|user research|design research|project coordinator|business analyst|associate product|junior product|product operations|account manager|client services/i;
+const NOPE=/account executive|business development|\bsdr\b|\bbdr\b|inside sales|engineer|developer|\bsre\b|laser|brand designer|administrative assistant|advertising|risk analyst|\bsales representative\b/i;
+const CITY=new Set(["ottawa","kanata","nepean","orleans","toronto","north york","scarborough","etobicoke","mississauga","brampton","markham","vaughan","richmond hill","oakville","burlington","pickering","ajax","whitby","oshawa","milton","halton hills","newmarket","aurora","concord","woodbridge","thornhill"]);
+const HARD_BLOCK=["French required","Sales quota","Professional licence"];
+const ERP=["NetSuite","Workday","SAP","Epicor","Dayforce","ADP"];
+const CODE=["Python","Java","C++","C#","TypeScript","React","Kotlin","Go","Ruby","Node.js","Swift","JavaScript"];
+const MINE=["Excel","PowerPoint","Outlook","Teams","Word","SharePoint","Smartsheet","Canva","Figma","LMS","HTML","CSS","Photoshop","Illustrator","Articulate","SaaS","Microsoft 365","Office 365"];
+const DREAM=/pointclickcare/i;
+// ---- personal state, kept in this browser only ----
+const LS={get(k,d){try{return JSON.parse(localStorage.getItem("me-"+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem("me-"+k,JSON.stringify(v))}catch(e){}}};
+let saved=new Set(LS.get("saved",[])),applied=new Set(LS.get("applied",[])),hidden=new Set(LS.get("hidden",[]));
+const lastVisit=LS.get("visit",null);
+let tab=LS.get("tab","1"),fNew=false,fOtt=false,fRem=false,fHid=false,mine=[],out={};
+
+function tier(j){const t=j.title||"";
+  if(NOPE.test(t)&&!PRIMARY.test(t))return 0;
+  if(j.role==="Implementation and onboarding"||j.role==="Customer success"||PRIMARY.test(t))return 1;
+  if(j.role==="Learning and training"||LEARN.test(t))return 2;
+  if(ALSO.test(t))return 3;return 0}
+function where(j){return CITY.has(String(j.city||"").toLowerCase())||(j.work==="remote"&&(j.province==="Canada-wide"||j.province==="ON"))}
+function reason(j){
+  if(!where(j))return"Outside Ottawa or the GTA, and not remote in Canada";
+  const b=(j.blockers||[]).find(x=>HARD_BLOCK.includes(x));if(b)return b;
+  if(j.eligibility==="clearance")return"Security clearance";
+  if(j.eligibility==="citizen-pr")return"Citizens or PR only";
+  if((j.skills||[]).some(s=>ERP.includes(s)))return"ERP platform experience";
+  if((j.skills||[]).filter(s=>CODE.includes(s)).length>=2)return"Coding-heavy";
+  if(j.true_years!=null&&j.true_years!==""&&+j.true_years>=3)return"3+ years";
+  return""}
+const daysAgo=d=>d?Math.floor((Date.now()-new Date(d+"T12:00:00"))/864e5):999;
+const hue=s=>{let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))%360;return`hsl(${h} 45% 42%)`};
+function place(j){const c=j.city||"";if(j.reach)return"Remote, open to Canada";if(j.province==="Canada-wide")return/^(canada|remote)$/i.test(c)?"Remote in Canada":c+" or remote";return c+", "+j.province}
+function pay(j){if(!j.pay_min)return"";const k=v=>j.pay_unit==="hour"?"$"+v:"$"+Math.round(v/1000)+"k";return k(j.pay_min)+(j.pay_max&&j.pay_max!==j.pay_min?"–"+k(j.pay_max):"")+(j.pay_unit==="hour"?"/hr":"/yr")}
+function yrs(j){if(j.true_years==null||j.true_years==="")return'<span>Years not stated</span>';const y=+j.true_years;return`<span class="${y<=1?"g":"o"}">${y===0?"No experience needed":y+(y===1?" year":" years")}</span>`}
+function posted(j){const d=daysAgo(j.posted);return d<=0?"Posted today":d===1?"Posted yesterday":d<999?"Posted "+d+" days ago":"Date not shown"}
+function isNew(j){return lastVisit&&(j.first_seen||"")>lastVisit.slice(0,10)}
+
+function card(j){
+  const have=(j.skills||[]).filter(s=>MINE.includes(s));
+  const gaps=(j.skills||[]).filter(s=>!MINE.includes(s)&&s.toLowerCase()!==String(j.company).toLowerCase());
+  const bl=(j.blockers||[]);
+  let why=[];
+  if(DREAM.test(j.company))why.push("PointClickCare, where you did your co-op");
+  if(String(j.city).toLowerCase()==="ottawa")why.push("in Ottawa");
+  if(j.work==="remote")why.push("remote");
+  return`<article class="job${applied.has(j.id)?" applied":""}">
+  ${isNew(j)?'<span class="new">NEW</span>':""}
+  <div class="top"><span class="av" style="background:${hue(j.company)}">${esc(String(j.company||"?").trim()[0]||"?")}</span><div><b>${esc(j.company)}</b><span>${esc(place(j))}${j.work?" · "+esc(j.work):""}</span></div></div>
+  <h3>${esc(j.title)}</h3>
+  <div class="facts">${yrs(j)}${pay(j)?`<span>${pay(j)}</span>`:""}${bl.map(b=>`<span class="${b==="On-site every day"?"o":"r"}">${esc(b)}</span>`).join("")||'<span class="g">No blockers</span>'}</div>
+  ${why.length?`<p class="fit"><b>Why it stands out:</b> ${esc(why.join(", "))}</p>`:""}
+  ${have.length?`<p class="fit"><b>You have:</b> ${esc(have.join(", "))}</p>`:""}
+  ${gaps.length?`<p class="why">Also asks for: ${esc(gaps.join(", "))}</p>`:""}
+  <div class="foot"><small>${posted(j)}</small>
+    <button class="ic" data-a="saved" data-id="${esc(j.id)}" aria-pressed="${saved.has(j.id)}">${saved.has(j.id)?"Saved":"Save"}</button>
+    <button class="ic" data-a="applied" data-id="${esc(j.id)}" aria-pressed="${applied.has(j.id)}">${applied.has(j.id)?"Applied ✓":"Applied?"}</button>
+    <button class="ic" data-a="hidden" data-id="${esc(j.id)}" aria-pressed="${hidden.has(j.id)}" title="Hide this job">${hidden.has(j.id)?"Unhide":"Hide"}</button>
+    <a class="go" href="${esc(j.url)}" target="_blank" rel="noopener">View ›</a></div>
+  </article>`}
+
+function render(){
+  for(const b of $("tabs").children){b.setAttribute("aria-pressed",String(b.dataset.t===tab))}
+  const vis=j=>fHid||!hidden.has(j.id);
+  const cnt={1:0,2:0,3:0,saved:0,applied:0};
+  for(const j of mine){if(!vis(j))continue;cnt[j.tier]++;if(saved.has(j.id))cnt.saved++;if(applied.has(j.id))cnt.applied++}
+  for(const b of $("tabs").children)b.querySelector("i").textContent=cnt[b.dataset.t];
+  let list=mine.filter(j=>tab==="saved"?saved.has(j.id):tab==="applied"?applied.has(j.id):String(j.tier)===tab&&!applied.has(j.id));
+  list=list.filter(j=>(fHid?hidden.has(j.id):!hidden.has(j.id))&&(!fNew||isNew(j))&&(!fOtt||String(j.city).toLowerCase()==="ottawa")&&(!fRem||j.work==="remote"));
+  list.sort((a,b)=>(DREAM.test(b.company)-DREAM.test(a.company))||(isNew(b)-isNew(a))||(daysAgo(a.posted)-daysAgo(b.posted)));
+  $("count").textContent=list.length+(list.length===1?" job":" jobs");
+  $("list").innerHTML=list.length?list.map(card).join(""):`<p class="empty">${tab==="saved"?"Nothing saved yet.":tab==="applied"?"Nothing marked as applied yet.":"Nothing here right now. Check back later, it updates every hour."}</p>`;
+  for(const id of["fNew","fOtt","fRem","fHid"])$(id).setAttribute("aria-pressed",String(eval(id)));
+  LS.set("tab",tab);
+}
+$("tabs").onclick=e=>{const b=e.target.closest("button");if(b){tab=b.dataset.t;render()}};
+$("fNew").onclick=()=>{fNew=!fNew;render()};
+$("fOtt").onclick=()=>{fOtt=!fOtt;if(fOtt)fRem=false;render()};
+$("fRem").onclick=()=>{fRem=!fRem;if(fRem)fOtt=false;render()};
+$("fHid").onclick=()=>{fHid=!fHid;render()};
+$("list").onclick=e=>{const b=e.target.closest("button[data-a]");if(!b)return;
+  const S={saved,applied,hidden}[b.dataset.a],id=b.dataset.id;S.has(id)?S.delete(id):S.add(id);LS.set(b.dataset.a,[...S]);render()};
+
+fetch("jobs.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
+  for(const j of d.jobs||[]){const t=tier(j);if(!t)continue;
+    if(daysAgo(j.checked)>3)continue;
+    const r=reason(j);if(r){out[r]=(out[r]||0)+1;continue}
+    j.tier=t;mine.push(j)}
+  $("outl").innerHTML=Object.entries(out).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<li>${esc(k)}: ${v}</li>`).join("")||"<li>Nothing this hour.</li>";
+  render();
+  const now=new Date().toISOString();if(!lastVisit||Date.now()-new Date(lastVisit)>2*36e5)LS.set("visit",now);
+}).catch(()=>{$("count").textContent="Could not load jobs";});
+</script>
+</body>
+</html>
