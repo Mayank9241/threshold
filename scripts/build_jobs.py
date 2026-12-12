@@ -234,6 +234,29 @@ def in_canada(loc):
 
 CITIES = ["Toronto", "Ottawa", "Montreal", "Montréal", "Vancouver", "Calgary", "Edmonton", "Waterloo", "Kitchener", "Mississauga", "Markham", "Hamilton", "Oakville", "Burlington", "Vaughan", "Brampton", "Guelph", "Kingston", "London", "Kanata", "Gatineau", "Laval", "Quebec City", "Québec", "Sherbrooke", "Burnaby", "Surrey", "Richmond", "Victoria", "Kelowna", "Winnipeg", "Saskatoon", "Regina", "Halifax", "Fredericton", "Moncton", "Charlottetown", "St. John's"]
 
+# Remote roles a person living in Canada can take, at companies based anywhere.
+OPEN_TO_CANADA = re.compile(r"north america|\bamericas\b|\bamer\b|\bnoram\b|\bnam\b|"
+                            r"\bus(?:a)?\s*(?:or|/|&|and|\+)\s*canada|canada\s*(?:or|/|&|and|\+)\s*(?:the\s*)?us(?:a)?\b|united states (?:or|/|&|and) canada|"
+                            r"worldwide|world-wide|anywhere in the world|\bglobal(?:ly)?\b|remote[\s,-]*anywhere|^anywhere$|\(anywhere\)", re.I)
+US_ONLY = re.compile(r"(?:must|need to|required to)\s+(?:be\s+)?(?:based|located|reside|residing|live|living)\s+in\s+the\s+(?:united states|u\.?s\.?a?\b)|"
+                     r"\bus[- ]only\b|united states only|(?:legally\s+)?authori[sz]ed to work in the (?:united states|u\.?s\.?)(?!\s*(?:or|and|/)\s*canada)|"
+                     r"only (?:hire|hiring|accept\w*|consider\w*) (?:candidates |applicants )?(?:in|from|based in|located in) the (?:us|u\.s\.|united states)|"
+                     r"(?:within|in) the (?:contiguous|continental) (?:us|u\.s\.|united states)|us citizen|u\.s\. citizen|green card", re.I)
+
+CANADA_OK = re.compile(r"(?:in|from|across|throughout|within|based in|located in|residing in|live in)\s+(?:the\s+)?(?:u\.?s\.?a?|united states)?\s*(?:,|and|or|&|/)?\s*canada|canada\s*(?:and|or|&|/)\s*(?:the\s+)?(?:u\.?s\.?a?|united states)|(?:us|u\.s\.)\s*/\s*canada|eligible to work in (?:the us or )?canada", re.I)
+
+def remote_reach(loc, text):
+    """'North America' or 'Worldwide' when a remote role outside Canada's map is still open
+    to someone in Canada; '' otherwise."""
+    if not OPEN_TO_CANADA.search(loc):
+        # A plain "Remote" location counts when the ad itself says Canada is fine.
+        if re.fullmatch(r"\s*(?:fully\s+)?remote(?:\s*[-(,]\s*(?:remote|anywhere|flexible)\)?)?\s*", loc, re.I) and CANADA_OK.search(text) and not US_ONLY.search(text):
+            return "North America"
+        return ""
+    if US_ONLY.search(text) and not re.search(r"\bcanad", text, re.I):
+        return ""
+    return "Worldwide" if re.search(r"worldwide|world-wide|anywhere|global", loc, re.I) else "North America"
+
 def city_of(loc):
     for c in CITIES:
         if re.search(r"\b" + re.escape(c) + r"\b", loc, re.I):
@@ -333,6 +356,8 @@ def money(s):
     return float(s[:-1]) * 1000 if s[-1] in "kK" else float(s)
 
 def pay_of(pay_text, text):
+    if re.search(r"\bUSD\b|US\$|U\.S\. dollars", (pay_text or "") + " " + text) and not re.search(r"\bCAD\b|CA\$|C\$|Canadian dollars", (pay_text or "") + " " + text):
+        return None, None, ""  # US dollars: not comparable, so not shown as Canadian pay
     src = pay_text or ""
     m = PAY.search(src) or (PAY.search(text) if re.search(r"canad|CAD|CA\$|ontario|toronto|vancouver|montr|salary range|pay range|base salary", text, re.I) else None)
     if not m:
@@ -424,7 +449,10 @@ def build_company(c):
     for raw in FETCH[c["ats"]](c):
         title = raw["title"].strip()
         loc = raw["location"]
-        if not title or not raw["url"] or not in_canada(loc) or NOT_A_JOB.search(title):
+        if not title or not raw["url"] or NOT_A_JOB.search(title):
+            continue
+        reach = "" if in_canada(loc) else remote_reach(loc, raw["text"])
+        if not in_canada(loc) and not reach:
             continue
         listed_entry = raw.get("level") == "entry_level"
         entry_title = bool(ENTRY_TITLE.search(title)) or listed_entry
@@ -443,7 +471,7 @@ def build_company(c):
             continue  # the site only lists jobs a person starting out can get: 2 years or less
         if raw["posted"] and raw["posted"] < (dt.date.today() - dt.timedelta(days=365)).isoformat():
             continue  # open for over a year: usually an always-open listing, not a real opening
-        work = work_of(raw["remote_flag"], loc, text)
+        work = "remote" if reach else work_of(raw["remote_flag"], loc, text)
         provs = provinces_of(loc)
         province = "Canada-wide" if work == "remote" and (len(provs) != 1 or re.search(r"remote.{0,15}canada|canada.{0,15}remote", loc + " " + text[:3000], re.I)) else (provs[0] if provs else "Canada-wide")
         blockers = blockers_of(text, work)
@@ -454,7 +482,8 @@ def build_company(c):
             "source": "auto",
             "title": title,
             "company": c["name"],
-            "city": city_of(loc),
+            "city": "Remote" if reach else city_of(loc),
+            "reach": reach,
             "province": province,
             "work": work,
             "role": role_of(title),

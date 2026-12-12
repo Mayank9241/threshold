@@ -12,6 +12,8 @@ import pathlib
 import re
 import urllib.parse
 import urllib.request
+import sys
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LISTS = [
@@ -35,6 +37,18 @@ def get(url):
 
 
 def canada_count(ats, slug):
+    n = canada_located(ats, slug)
+    if n or ats not in ("greenhouse", "lever", "ashby"):
+        return n
+    # No Canadian locations: count remote roles open to Canada (needs the full ads).
+    import build_jobs as b
+    try:
+        return sum(1 for r in b.FETCH[ats]({"ats": ats, "slug": slug, "name": slug})
+                   if not b.SENIOR_TITLE.search(r["title"]) and b.remote_reach(r["location"], r["text"])) * 3
+    except Exception:
+        return 0
+
+def canada_located(ats, slug):
     if ats == "greenhouse":
         jobs = (get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs") or {}).get("jobs") or []
         locs = [(j.get("location") or {}).get("name") or "" for j in jobs]
