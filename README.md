@@ -6,7 +6,7 @@ Live site: https://mayank9241.github.io/entry-level-jobs/
 
 ## How it works
 
-Every morning a GitHub Action runs `scripts/build_jobs.py`. It:
+Every hour from about 6 am to 10 pm Ottawa time, a GitHub Action runs `scripts/build_jobs.py`, so new jobs show up within about an hour of being posted. It:
 
 1. Reads the open jobs of every company in `companies.json` from their free public job feeds (Greenhouse, Lever, Ashby). No keys, no cost.
 2. Keeps jobs in Canada with an entry-level title, or with no level in the title that ask for 2 years or less. Drops senior, intermediate, manager, intern and co-op roles, and anything asking 5+ years.
@@ -23,10 +23,10 @@ You can also run it by hand: Actions tab, "Update jobs", Run workflow. Tick "Als
 | File | What it is | Do you edit it? |
 |---|---|---|
 | `index.html` | The page | Rarely |
-| `jobs.json` | All jobs, rebuilt every morning | No, it gets overwritten |
+| `jobs.json` | All jobs, rebuilt every hour | No, it gets overwritten |
 | `verified.json` | Jobs you checked by hand | Yes |
 | `companies.json` | Companies the script reads | Yes, to add more |
-| `scripts/build_jobs.py` | The daily job script | No |
+| `scripts/build_jobs.py` | The hourly job script | No |
 | `scripts/find_companies.py` | The monthly company finder | No |
 | `.github/workflows/update-jobs.yml` | The daily schedule | No |
 
@@ -52,4 +52,4 @@ If the site shows "Could not load jobs.json", a file has a typo, usually a missi
 
 - The script reads ads with simple rules, so it will sometimes be wrong. That is why cards say Auto-read, and why Verified exists.
 - It only covers companies listed in `companies.json`. Big banks, governments and retailers use other systems and are not included yet.
-- Freshness: Verified jobs hide 30 days after their `checked` date and show "May be closing soon" after 14. Auto-read jobs are re-checked every morning, and a job disappears once the company closes it.
+- Freshness: Verified jobs hide 30 days after their `checked` date and show "May be closing soon" after 14. Auto-read jobs are re-checked every hour, and a job disappears once the company closes it.

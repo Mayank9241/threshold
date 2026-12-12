@@ -1,8 +1,12 @@
 name: Update jobs
 
+concurrency:
+  group: update-jobs
+  cancel-in-progress: false
+
 on:
   schedule:
-    - cron: "17 10 * * *"   # every day around 5:17 am Ottawa time
+    - cron: "23 11-23,0-3 * * *"   # every hour, about 6:23 am to 10:23 pm Ottawa time
     - cron: "43 9 * * 1"    # every Monday: look for new companies first
   workflow_dispatch:         # lets you run it by hand from the Actions tab
     inputs:
