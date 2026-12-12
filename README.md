@@ -9,7 +9,7 @@ Live site: https://mayank9241.github.io/threshold/
 Every hour from about 6 am to 10 pm Ottawa time, a GitHub Action runs `scripts/build_jobs.py`, so new jobs show up within about an hour of being posted. It:
 
 1. Reads the open jobs of every company in `companies.json` from their free public job feeds (Greenhouse, Lever, Ashby, SmartRecruiters, BambooHR, Recruitee, Breezy). No keys, no cost. Full ads that need an extra download are cached between runs in `.cache/`, so each ad is downloaded once.
-2. Keeps jobs in Canada that ask for 2 years or less (or don't say, if the title is entry level). Drops senior, intermediate, manager, intern and co-op roles, and anything asking 3+ years.
+2. Keeps jobs open to people in Canada that ask for 2 years or less. If the ad doesn't say, the job is kept when the title says entry level, or when it's a role type where unstated almost always means entry level (trades, warehouse, cleaning, food, manufacturing, retail, sales, customer support, lab and field work, admin, operations). Drops senior, intermediate, manager and lead titles (French ones too), internships, co-ops, general applications, and anything asking 3+ years.
 3. Reads each full ad for years of experience, blockers (French, licence, on-site, quota, shifts, travel), who can apply (work permit, citizens/PR only, clearance) and pay.
 4. Adds your hand-checked jobs from `verified.json` on top, marked Verified.
 5. Writes `jobs.json` (jobs plus typical pay by role and province), which the page loads.

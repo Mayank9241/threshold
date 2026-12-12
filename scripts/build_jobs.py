@@ -269,11 +269,16 @@ def city_of(loc):
 # ---------- entry-level filter ----------
 
 ENTRY_TITLE = re.compile(r"\b(junior|jr\.?|entry[- ]level|new grad(uate)?|graduate|early career|associate|apprentice|trainee|level i|analyst i|engineer i|developer i|specialist i)\b|\b(I|1)\s*$", re.I)
-SENIOR_TITLE = re.compile(r"\b(senior|sr\.?|intermediate|mid-level|staff|lead|principal|manager|director|head|vp|vice president|chief|architect|expert|distinguished|II|III|IV|2|3|4)\b", re.I)
+SENIOR_TITLE = re.compile(r"\b(senior|sr\.?|intermediate|mid-level|gestionnaire|responsable|directeur|directrice|chef|principale?|s[ée]nior|staff|lead|principal|manager|director|head|vp|vice president|chief|architect|expert|distinguished|II|III|IV|2|3|4)\b", re.I)
 # Implementation, customer success and learning roles rarely say "junior", so they get a looser rule:
 # kept if the title is not senior and the ad asks for 3 years or less (or does not say).
 TARGET = re.compile(r"implementation|onboarding|adoption specialist|solutions specialist|customer success|client success|success (?:associate|specialist|coordinator)|instructional design|learning (?:designer|experience|specialist|coordinator|consultant|and development)|customer education|training (?:specialist|coordinator|consultant)|\btrainer\b|enablement", re.I)
 NOT_TARGET = re.compile(r"machine learning|training contributor|engineer.{0,4}in.training|\bEIT\b|engineer", re.I)
+# In these role types an ad that names no level and no years is almost always entry level,
+# so such jobs are kept (the card says "Not stated"). Elsewhere they are left out.
+STARTER_ROLES = {"Trades and warehouse", "Cleaning and facilities", "Food and hospitality", "Manufacturing and production",
+                 "Retail", "Sales", "Customer support", "Lab and science", "People and admin", "Operations"}
+NOT_AN_OPENING = re.compile(r"future opportunit|want to work with us|general application|talent (?:pool|community|network)|expression of interest|don.t see (?:a|the) role|submit your (?:resume|cv)|open application|candidature spontan", re.I)
 NOT_A_JOB = re.compile(r"\b(intern(ship)?|co-?op|student|summer|extern(ship)?|stagiaire|stage)\b", re.I)
 
 # ---------- reading the ad ----------
@@ -449,7 +454,7 @@ def build_company(c):
     for raw in FETCH[c["ats"]](c):
         title = raw["title"].strip()
         loc = raw["location"]
-        if not title or not raw["url"] or NOT_A_JOB.search(title):
+        if not title or not raw["url"] or NOT_A_JOB.search(title) or NOT_AN_OPENING.search(title):
             continue
         reach = "" if in_canada(loc) else remote_reach(loc, raw["text"])
         if not in_canada(loc) and not reach:
@@ -465,7 +470,7 @@ def build_company(c):
         if target:
             if yrs is not None and yrs > 2:
                 continue
-        elif not entry_title and not (yrs is not None and yrs <= 2):
+        elif not entry_title and not (yrs is not None and yrs <= 2) and not (yrs is None and role_of(title) in STARTER_ROLES and not re.search(r"account executive|enterprise|mid-market|strategic|partner manager|key account", title, re.I)):
             continue
         if yrs is not None and yrs >= 3:
             continue  # the site only lists jobs a person starting out can get: 2 years or less
