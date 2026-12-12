@@ -53,6 +53,13 @@ h1{font-size:clamp(30px,6vw,44px);letter-spacing:-.03em;margin:28px 0 6px;line-h
 .ic{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:6px 10px;font-size:13px}
 .ic[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
 .go{background:var(--ink);color:#fff;border-radius:10px;padding:7px 14px;font-size:14px;font-weight:600}
+.verdict{border-radius:12px;padding:10px 12px;font-size:14px;margin:0}
+.verdict b{display:block;font-size:12px;letter-spacing:.04em;text-transform:uppercase;margin-bottom:2px}
+.v-apply{background:var(--gt)}.v-apply b{color:var(--green)}
+.v-try{background:var(--ot)}.v-try b{color:var(--orange)}
+.v-backup{background:var(--fill)}.v-backup b{color:var(--sub)}
+.v-skip{background:var(--rt)}.v-skip b{color:var(--red)}
+.note{font-size:14px;color:var(--sub);margin:-4px 0 14px}
 .empty{grid-column:1/-1;text-align:center;color:var(--sub);padding:40px 0}
 details{background:var(--card);border-radius:18px;box-shadow:var(--shadow);padding:14px 18px;margin-bottom:40px;font-size:14px}
 summary{cursor:pointer;font-weight:600}
@@ -67,7 +74,8 @@ details ul{margin:10px 0 0;padding-left:18px;color:var(--sub)}
   <p class="lede">Implementation, customer success, onboarding and learning roles in Ottawa, the GTA or remote in Canada. French, sales quotas, clearance, ERP-heavy and coding-heavy jobs are already taken out. Updates every hour.</p>
 
   <div class="tabs" id="tabs" role="group" aria-label="Show">
-    <button data-t="1" aria-pressed="true">Implementation and CS<i></i></button>
+    <button data-t="apply" aria-pressed="true">Should apply<i></i></button>
+    <button data-t="1" aria-pressed="false">Implementation and CS<i></i></button>
     <button data-t="2" aria-pressed="false">Learning<i></i></button>
     <button data-t="3" aria-pressed="false">Also worth a look<i></i></button>
     <button data-t="saved" aria-pressed="false">Saved<i></i></button>
@@ -82,6 +90,7 @@ details ul{margin:10px 0 0;padding-left:18px;color:var(--sub)}
     <span class="count" id="count">Loading…</span>
   </div>
 
+  <p class="note" id="note" hidden></p>
   <section class="list" id="list"></section>
 
   <details id="out"><summary>Taken out for you</summary><ul id="outl"></ul></details>
@@ -104,7 +113,9 @@ const DREAM=/pointclickcare/i;
 const LS={get(k,d){try{return JSON.parse(localStorage.getItem("me-"+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem("me-"+k,JSON.stringify(v))}catch(e){}}};
 let saved=new Set(LS.get("saved",[])),applied=new Set(LS.get("applied",[])),hidden=new Set(LS.get("hidden",[]));
 const lastVisit=LS.get("visit",null);
-let tab=LS.get("tab","1"),fNew=false,fOtt=false,fRem=false,fHid=false,mine=[],out={};
+let PICKS={},REVIEWED="";const VL={apply:"Apply",try:"Worth a shot",backup:"Backup",skip:"Skip"},VO={apply:0,try:1,backup:2,skip:4};
+const vrank=j=>{const p=PICKS[j.id];return p?VO[p[0]]:3};
+let tab=LS.get("tab2","apply"),fNew=false,fOtt=false,fRem=false,fHid=false,mine=[],out={};
 
 function tier(j){const t=j.title||"";
   if(NOPE.test(t)&&!PRIMARY.test(t))return 0;
@@ -144,6 +155,7 @@ function card(j){
   ${isNew(j)?'<span class="new">NEW</span>':""}
   <div class="top"><span class="av" style="background:${hue(j.company)}">${esc(String(j.company||"?").trim()[0]||"?")}</span><div><b>${esc(j.company)}</b><span>${esc(place(j))}${j.work?" · "+esc(j.work):""}</span></div></div>
   <h3>${esc(j.title)}</h3>
+  ${PICKS[j.id]?`<p class="verdict v-${PICKS[j.id][0]}"><b>${VL[PICKS[j.id][0]]}</b>${esc(PICKS[j.id][1])}</p>`:""}
   <div class="facts">${yrs(j)}${pay(j)?`<span>${pay(j)}</span>`:""}${bl.map(b=>`<span class="${b==="On-site every day"?"o":"r"}">${esc(b)}</span>`).join("")||'<span class="g">No blockers</span>'}</div>
   ${why.length?`<p class="fit"><b>Why it stands out:</b> ${esc(why.join(", "))}</p>`:""}
   ${have.length?`<p class="fit"><b>You have:</b> ${esc(have.join(", "))}</p>`:""}
@@ -158,16 +170,19 @@ function card(j){
 function render(){
   for(const b of $("tabs").children){b.setAttribute("aria-pressed",String(b.dataset.t===tab))}
   const vis=j=>fHid||!hidden.has(j.id);
-  const cnt={1:0,2:0,3:0,saved:0,applied:0};
-  for(const j of mine){if(!vis(j))continue;cnt[j.tier]++;if(saved.has(j.id))cnt.saved++;if(applied.has(j.id))cnt.applied++}
+  const cnt={apply:0,1:0,2:0,3:0,saved:0,applied:0};
+  for(const j of mine){if(!vis(j))continue;cnt[j.tier]++;if(vrank(j)<3&&!applied.has(j.id))cnt.apply++;if(saved.has(j.id))cnt.saved++;if(applied.has(j.id))cnt.applied++}
   for(const b of $("tabs").children)b.querySelector("i").textContent=cnt[b.dataset.t];
-  let list=mine.filter(j=>tab==="saved"?saved.has(j.id):tab==="applied"?applied.has(j.id):String(j.tier)===tab&&!applied.has(j.id));
+  let list=mine.filter(j=>tab==="apply"?vrank(j)<3&&!applied.has(j.id):tab==="saved"?saved.has(j.id):tab==="applied"?applied.has(j.id):String(j.tier)===tab&&!applied.has(j.id));
   list=list.filter(j=>(fHid?hidden.has(j.id):!hidden.has(j.id))&&(!fNew||isNew(j))&&(!fOtt||String(j.city).toLowerCase()==="ottawa")&&(!fRem||j.work==="remote"));
-  list.sort((a,b)=>(DREAM.test(b.company)-DREAM.test(a.company))||(isNew(b)-isNew(a))||(daysAgo(a.posted)-daysAgo(b.posted)));
+  list.sort((a,b)=>(vrank(a)-vrank(b))||(DREAM.test(b.company)-DREAM.test(a.company))||(isNew(b)-isNew(a))||(daysAgo(a.posted)-daysAgo(b.posted)));
   $("count").textContent=list.length+(list.length===1?" job":" jobs");
   $("list").innerHTML=list.length?list.map(card).join(""):`<p class="empty">${tab==="saved"?"Nothing saved yet.":tab==="applied"?"Nothing marked as applied yet.":"Nothing here right now. Check back later, it updates every hour."}</p>`;
   for(const id of["fNew","fOtt","fRem","fHid"])$(id).setAttribute("aria-pressed",String(eval(id)));
-  LS.set("tab",tab);
+  const un=mine.filter(j=>!PICKS[j.id]&&!hidden.has(j.id)).length;
+  $("note").hidden=tab!=="apply";
+  $("note").textContent="Each ad read in full and checked against your resume on "+REVIEWED+". Apply first, then Worth a shot, then Backup."+(un?" "+un+(un===1?" newer job is":" newer jobs are")+" in the other tabs, not reviewed yet.":"");
+  LS.set("tab2",tab);
 }
 $("tabs").onclick=e=>{const b=e.target.closest("button");if(b){tab=b.dataset.t;render()}};
 $("fNew").onclick=()=>{fNew=!fNew;render()};
@@ -177,7 +192,8 @@ $("fHid").onclick=()=>{fHid=!fHid;render()};
 $("list").onclick=e=>{const b=e.target.closest("button[data-a]");if(!b)return;
   const S={saved,applied,hidden}[b.dataset.a],id=b.dataset.id;S.has(id)?S.delete(id):S.add(id);LS.set(b.dataset.a,[...S]);render()};
 
-fetch("jobs.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
+Promise.all([fetch("jobs.json",{cache:"no-store"}).then(r=>r.json()),fetch("picks.json",{cache:"no-store"}).then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([d,pk])=>{
+  PICKS=pk.picks||{};REVIEWED=pk.reviewed?new Date(pk.reviewed+"T12:00:00").toLocaleDateString("en-CA",{month:"long",day:"numeric"}):"";
   for(const j of d.jobs||[]){const t=tier(j);if(!t)continue;
     if(daysAgo(j.checked)>3)continue;
     const r=reason(j);if(r){out[r]=(out[r]||0)+1;continue}
