@@ -1,8 +1,8 @@
-# First Role: entry-level jobs in Canada
+# No Fine Print: entry-level jobs in Canada
 
 A free job board of jobs in Canada that ask for 2 years of experience or less, showing what each ad hides: the years really asked for, blockers (French, licence, on-site, quota, Canadian experience), pay, tools and who can apply.
 
-Live site: https://mayank9241.github.io/entry-level-jobs/
+Live site: https://mayank9241.github.io/no-fine-print/
 
 ## How it works
 
@@ -26,6 +26,7 @@ You can also run it by hand: Actions tab, "Update jobs", Run workflow. Tick "Als
 |---|---|---|
 | `index.html` | The job board | Rarely |
 | `check.html` | Paste-a-job-ad checker | Rarely |
+| `legal.html` | Terms of use, privacy and removals | When rules change |
 | `jobs.json` | All jobs, rebuilt every hour | No, it gets overwritten |
 | `history.json`, `rules.json`, `feeds/` | Written by the script | No |
 | `verified.json` | Jobs you checked by hand | Yes |
@@ -58,3 +59,7 @@ If the site shows "Could not load jobs.json", a file has a typo, usually a missi
 - It only covers companies listed in `companies.json`. Employers on Workday, SAP SuccessFactors, Taleo or their own websites (most banks, telecoms, governments and big retailers) are not included: those systems have no free public feed. Workable is also left out for now because it rate-limits.
 - Postings open for more than a year are dropped, since those are usually always-open listings rather than real openings.
 - Freshness: Verified jobs hide 30 days after their `checked` date and show "May be closing soon" after 14. Auto-read jobs are re-checked every hour, and a job disappears once the company closes it.
+
+## Removal requests
+
+If an employer asks not to be listed, delete its line from `companies.json` (and add its slug to `BLOCK` in `scripts/find_companies.py` so the weekly search doesn't add it back). For a single job, add its link to a list in `verified.json` with a note, or just close the request once the job is gone.

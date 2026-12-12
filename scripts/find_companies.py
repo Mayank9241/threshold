@@ -29,7 +29,7 @@ BLOCK = ("immiland", "welo", "infoways", "info-ways", "collabera", "jobsforhuman
 
 def get(url):
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "entry-level-jobs-canada/1.0", "Accept": "application/json"})
+        req = urllib.request.Request(url, headers={"User-Agent": "NoFinePrintBot/1.0 (free entry-level job board; contact via GitHub issues)", "Accept": "application/json"})
         with urllib.request.urlopen(req, timeout=30) as r:
             return json.load(r)
     except Exception:

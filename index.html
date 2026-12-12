@@ -3,11 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>First Role: entry-level jobs in Canada</title>
+<title>No Fine Print: entry-level jobs in Canada</title>
 <meta name="description" content="Entry-level jobs you can do from Canada, at Canadian companies or remote for companies abroad, that ask for 2 years or less, straight from employers, with what each ad hides: real years asked, blockers, pay and who can apply.">
-<meta name="claude:search" content="First Role, a job board that lists entry-level jobs a person in Canada can take, in Canadian offices or remote for companies abroad, asking for 2 years or less, pulled every hour from company career pages, and shows what each ad hides: the real years of experience asked for, blockers like French, a licence, on-site days or a sales quota, the pay, who can apply, and when it was posted. Visitors search by any word, skill or place, filter by work type, role, province and date, and open the original posting. It looks like a clean phone app in light mode: frosted glass cards over soft colour glows, toggle switches, a segmented control, and filter menus that slide up as frosted sheets with job counts.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<meta name="claude:search" content="No Fine Print, a job board that lists entry-level jobs a person in Canada can take, in Canadian offices or remote for companies abroad, asking for 2 years or less, pulled every hour from company career pages, and shows what each ad hides: the real years of experience asked for, blockers like French, a licence, on-site days or a sales quota, the pay, who can apply, and when it was posted. Visitors search by any word, skill or place, filter by work type, role, province and date, and open the original posting. It looks like a clean phone app in light mode: frosted glass cards over soft colour glows, toggle switches, a segmented control, and filter menus that slide up as frosted sheets with job counts.">
 <style>
 :root{color-scheme:light;
 --bg:#eef1f8;--card:rgba(255,255,255,.62);--solid:#fff;--fill:rgba(118,118,128,.12);--ink:#1d1d1f;--sub:#6e6e73;--line:rgba(60,60,67,.12);
@@ -50,7 +48,7 @@ filter:blur(30px)}
 <header class="hero">
   <div class="wrap">
     <nav class="top" aria-label="Site">
-      <a class="brand" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a8cff"/><stop offset="1" stop-color="#5856d6"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#lg)"/><path d="M16 6.5 22.5 24 16 20.2 9.5 24Z" fill="#fff"/></svg>First Role</a>
+      <a class="brand" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a8cff"/><stop offset="1" stop-color="#5856d6"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#lg)"/><path d="M16 6.5 22.5 24 16 20.2 9.5 24Z" fill="#fff"/></svg>No Fine Print</a>
       <div class="links"><a href="#pay">Pay</a><a href="#alerts">Alerts</a><a href="#about">About</a><a class="cta" href="check.html">Check a job ad</a></div>
     </nav>
     <h1>Entry-level jobs in Canada</h1>
@@ -221,6 +219,8 @@ footer{padding:8px 0 56px}
 @media(min-width:820px){.how div+div{border-top:0;border-left:.5px solid var(--line)}}
 .how h3{font-size:17px;font-weight:600;margin-bottom:6px}
 .how p{margin:0;color:var(--sub);font-size:15px}
+.legal{margin:18px 4px 0;color:var(--sub);font-size:13px;line-height:1.55}
+.legal a{color:var(--sub);text-decoration:underline;text-underline-offset:2px}
 </style>
 <style>
 .sec{padding:26px 0 6px}
@@ -259,10 +259,10 @@ footer{padding:8px 0 56px}
 </section>
 <section class="sec" id="about">
   <div class="wrap">
-    <h2>About First Role</h2>
+    <h2>About No Fine Print</h2>
     <div class="about glass">
       <p><b>Hi, I'm Mayank.</b> I studied architecture and human-centred design, and I'm in the middle of my own job search in Canada. I kept running into the same problem: job sites are overwhelming, and so many "entry-level" roles turn out to want three years of experience, French, a car or Canadian experience, hidden at the bottom of the ad.</p>
-      <p>So I built First Role with Claude: a strictly entry-level job board. Every job asks for <b>2 years of experience or less</b> and can be done from Canada. It's free, with no sign-ups and no ads, made for people like me who are early in their careers.</p>
+      <p>So I built No Fine Print with Claude: a strictly entry-level job board that tells you what each ad really asks, before you apply. Every job asks for <b>2 years of experience or less</b> and can be done from Canada. It's free, with no sign-ups and no ads, made for people like me who are early in their careers.</p>
       <p>Spotted a mistake? Every card has a <b>Report</b> link.</p>
     </div>
   </div>
@@ -276,6 +276,7 @@ footer{padding:8px 0 56px}
       <div><h3>Ghost job warnings</h3><p>"Up 60+ days" means the ad has been open a long time. "Reposted" means the same job came back under a new link. Both can mean it is not really being filled, so apply, but do not count on it.</p></div>
       <div><h3>On a work permit?</h3><p>Turn on "Open to work permits" to hide jobs that need citizenship, PR or a security clearance. "Not stated" jobs stay in, so read those ads closely.</p></div>
     </div>
+    <p class="legal">No Fine Print is a free, independent project and is not affiliated with the employers listed. Details on each card are read automatically from the original ad and can be wrong, so always check the ad before you apply. <a href="legal.html">Terms of use</a> · <a href="legal.html#privacy">Privacy</a> · <a href="legal.html#removals">Corrections and removals</a></p>
   </div>
 </footer>
 
@@ -290,7 +291,7 @@ const MAXDAYS=30,SOON=14;
 const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const COLORS=["#007aff","#34c759","#ff9500","#af52de","#ff2d55","#5856d6","#00a3bf","#a2845e","#ff3b30","#30b0c7"];
 let jobs=[],shown=60,last=[],PAY={};const PAGE=60;
-const REPO="https://github.com/Mayank9241/entry-level-jobs";
+const REPO=(m=>m?"https://github.com/"+m[1]+"/"+m[2]:"https://github.com/Mayank9241/no-fine-print")(/^([\w-]+)\.github\.io$/.test(location.hostname)&&[0,location.hostname.split(".")[0],location.pathname.split("/")[1]]);
 
 function daysAgo(s){const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||"");if(!m)return 999;const d=new Date(+m[1],m[2]-1,+m[3]),t=new Date();t.setHours(0,0,0,0);return Math.round((t-d)/864e5)}
 function postedText(j){const n=daysAgo(j.posted);if(n===999)return"";if(n<=0)return"Posted today";if(n===1)return"Posted yesterday";if(n<=60)return"Posted "+n+" days ago";const m=/^(\d{4})-(\d{2})/.exec(j.posted);return"Posted "+MON[m[2]-1]+" "+m[1]}
@@ -469,7 +470,7 @@ function renderPay(){
     return `<div class="prow"><div><b>${esc(role)}</b><small>${n} ads${provs?" · "+esc(provs):""}</small></div><div class="track" title="${money(a)} to ${money(b)}"><i style="left:${pc(a)}%;right:${100-pc(b)}%"></i><u style="left:${pc(m)}%"></u></div><em>${money(m)}</em></div>`}).join("");
 }
 function renderFeeds(){
-  const base=(/github\.io$/.test(location.hostname)?new URL("feeds/",location.href).href:"https://mayank9241.github.io/entry-level-jobs/feeds/"),roles=[...new Set(jobs.map(j=>j.role))].sort();
+  const base=(/github\.io$/.test(location.hostname)?new URL("feeds/",location.href).href:"https://mayank9241.github.io/no-fine-print/feeds/"),roles=[...new Set(jobs.map(j=>j.role))].sort();
   const sl=r=>r.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
   $("feedList").innerHTML=[["All new jobs","all"],...roles.map(r=>[r,sl(r)])].map(([n,f])=>`<span class="feed glass">${esc(n)}<button type="button" data-url="${esc(base+f+".xml")}">Copy link</button></span>`).join("");
 }

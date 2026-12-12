@@ -20,12 +20,12 @@ TODAY = dt.date.today().isoformat()
 # ---------- fetching ----------
 
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "entry-level-jobs-canada/1.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "NoFinePrintBot/1.0 (free entry-level job board; contact via GitHub issues)"})
     with urllib.request.urlopen(req, timeout=40) as r:
         return json.load(r)
 
 def get_text(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "entry-level-jobs-canada/1.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "NoFinePrintBot/1.0 (free entry-level job board; contact via GitHub issues)"})
     with urllib.request.urlopen(req, timeout=40) as r:
         return r.read().decode("utf-8", "replace")
 
@@ -504,7 +504,8 @@ def build_company(c):
 
 # ---------- history: first seen, reposts ----------
 
-SITE = "https://mayank9241.github.io/entry-level-jobs/"
+_REPO = __import__("os").environ.get("GITHUB_REPOSITORY", "Mayank9241/no-fine-print")
+SITE = f"https://{_REPO.split('/')[0].lower()}.github.io/{_REPO.split('/')[1]}/"
 
 def norm_key(j):
     return "|".join([j["company"].lower(), re.sub(r"\W+", " ", j["title"].lower()).strip(), j["province"]])
@@ -578,12 +579,12 @@ def write_feeds(jobs):
             pay = f"${j['pay_min']:,}" + (f"-${j['pay_max']:,}" if j["pay_max"] and j["pay_max"] != j["pay_min"] else "") + f" per {j['pay_unit']}" if j["pay_min"] else "Pay not listed"
             desc = f"{j['company']} · {j['city']}, {j['province']} · Experience: {yrs} · {pay}" + (f" · Blockers: {', '.join(j['blockers'])}" if j["blockers"] else "") + f". {j['fits']}"
             body.append(f"<item><title>{esc(j['title'] + ' at ' + j['company'])}</title><link>{esc(j['url'])}</link><guid isPermaLink=\"false\">{esc(j['id'])}</guid><pubDate>{d}</pubDate><description>{esc(desc)}</description></item>")
-        (fdir / name).write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{esc(title)}</title><link>{SITE}</link><description>Entry-level jobs in Canada, checked for what the ad hides.</description><lastBuildDate>{now}</lastBuildDate>' + "".join(body) + "</channel></rss>\n")
+        (fdir / name).write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{esc(title)}</title><link>{SITE}</link><description>Entry-level jobs you can do from Canada, checked for what the ad hides.</description><lastBuildDate>{now}</lastBuildDate>' + "".join(body) + "</channel></rss>\n")
     order = sorted(jobs, key=lambda j: (j["first_seen"], j["posted"]), reverse=True)
-    rss("First Role: all new jobs", order, "all.xml")
+    rss("No Fine Print: all new jobs", order, "all.xml")
     roles = sorted({j["role"] for j in jobs})
     for r in roles:
-        rss(f"First Role: {r}", [j for j in order if j["role"] == r], slug(r) + ".xml")
+        rss(f"No Fine Print: {r}", [j for j in order if j["role"] == r], slug(r) + ".xml")
     for f in fdir.glob("*.xml"):
         if f.name != "all.xml" and f.stem not in {slug(r) for r in roles}:
             f.unlink()
