@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Real entry-level jobs in Canada</title>
-<meta name="claude:search" content="A job board that lists entry-level jobs in Canada, pulled every hour from company career pages, and shows what each ad hides: the real years of experience asked for, blockers like French, a licence, on-site days or a sales quota, the pay, who can apply, and when it was posted. Visitors search, filter by work type, role, province and date, and open the original posting. It looks like a clean phone app in light mode: frosted glass cards over soft colour glows, toggle switches and a segmented control.">
+<meta name="claude:search" content="A job board that lists entry-level jobs in Canada, pulled every hour from company career pages, and shows what each ad hides: the real years of experience asked for, blockers like French, a licence, on-site days or a sales quota, the pay, who can apply, and when it was posted. Visitors search, filter by work type, role, province and date, and open the original posting. It looks like a clean phone app in light mode: frosted glass cards over soft colour glows, toggle switches, a segmented control, and filter menus that slide up as frosted sheets with job counts.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <style>
@@ -59,11 +59,12 @@ filter:blur(30px)}
 .seg{display:flex;flex:none;background:rgba(118,118,128,.14);border-radius:10px;padding:2px}
 .seg button{border:0;background:none;height:34px;padding:0 14px;border-radius:8px;font-size:15px;font-weight:500;cursor:pointer;white-space:nowrap}
 .seg button[aria-pressed=true]{background:#fff;font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.12)}
-.pick{position:relative;flex:none}
-.pick select{appearance:none;-webkit-appearance:none;height:38px;border:0;border-radius:99px;background:rgba(255,255,255,.65);box-shadow:var(--edge),0 2px 8px rgba(20,30,60,.05);padding:0 32px 0 14px;font-size:15px;font-weight:500;cursor:pointer;max-width:230px}
-.pick select.on{background:var(--blue);color:#fff}
-.pick::after{content:"";position:absolute;right:13px;top:50%;width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;translate:0 -70%;rotate:45deg;pointer-events:none;opacity:.6}
-.pick:has(select.on)::after{color:#fff;opacity:1}
+.pick{position:relative;flex:none;display:inline-flex;align-items:center;gap:8px;height:38px;border:0;border-radius:99px;background:rgba(255,255,255,.65);box-shadow:var(--edge),0 2px 8px rgba(20,30,60,.05);padding:0 14px;font-size:15px;font-weight:500;cursor:pointer;white-space:nowrap;max-width:240px}
+.pick span{overflow:hidden;text-overflow:ellipsis}
+.pick::after{content:"";flex:none;width:6px;height:6px;border:solid currentColor;border-width:0 1.8px 1.8px 0;rotate:45deg;translate:0 -2px;opacity:.55}
+.pick.on{background:var(--blue);color:#fff;box-shadow:0 4px 12px rgba(0,122,255,.28)}
+.pick.on::after{opacity:1}
+.pick[aria-expanded=true]::after{rotate:225deg;translate:0 2px}
 </style>
 <div class="bar" id="bar">
   <div class="wrap">
@@ -75,10 +76,16 @@ filter:blur(30px)}
         <button type="button" data-v="" aria-pressed="true">All</button><button type="button" data-v="remote" aria-pressed="false">Remote</button><button type="button" data-v="hybrid" aria-pressed="false">Hybrid</button><button type="button" data-v="on-site" aria-pressed="false">On-site</button>
       </div>
       <select id="work" class="sr" tabindex="-1" aria-hidden="true"><option value="">Any</option><option value="remote">Remote</option><option value="hybrid">Hybrid</option><option value="on-site">On-site</option></select>
-      <label class="pick"><span class="sr">Role type</span><select id="role"><option value="">All roles</option></select></label>
-      <label class="pick"><span class="sr">Province</span><select id="prov"><option value="">All of Canada</option></select></label>
-      <label class="pick"><span class="sr">Posted</span><select id="posted"><option value="">Posted any time</option><option value="3">Last 3 days</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option></select></label>
-      <label class="pick"><span class="sr">Sort</span><select id="sort"><option value="">Best fit</option><option value="new">Newest first</option></select></label>
+      <button class="pick" type="button" data-for="role" aria-haspopup="dialog" aria-expanded="false"><span>All roles</span></button>
+      <button class="pick" type="button" data-for="prov" aria-haspopup="dialog" aria-expanded="false"><span>All of Canada</span></button>
+      <button class="pick" type="button" data-for="posted" aria-haspopup="dialog" aria-expanded="false"><span>Any time</span></button>
+      <button class="pick" type="button" data-for="sort" aria-haspopup="dialog" aria-expanded="false"><span>Best fit</span></button>
+      <div class="sr" aria-hidden="true">
+        <select id="role" tabindex="-1"><option value="">All roles</option></select>
+        <select id="prov" tabindex="-1"><option value="">All of Canada</option></select>
+        <select id="posted" tabindex="-1"><option value="">Any time</option><option value="1">Today</option><option value="3">Last 3 days</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option></select>
+        <select id="sort" tabindex="-1"><option value="">Best fit</option><option value="new">Newest first</option></select>
+      </div>
     </div>
   </div>
 </div>
@@ -118,8 +125,8 @@ filter:blur(30px)}
 .tag{flex:none;font-size:13px;font-weight:600;color:var(--sub);background:rgba(255,255,255,.6);box-shadow:inset 0 0 0 1px rgba(255,255,255,.7);border-radius:99px;padding:4px 10px;text-transform:capitalize}
 .job h3{font-size:21px;line-height:1.2;font-weight:700}
 .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.stats .st:last-child{grid-column:1/-1;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
-.stats .st:last-child b{margin:0}
+.stats .wide{grid-column:1/-1;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.stats .wide b{margin:0}
 .st{background:rgba(255,255,255,.55);box-shadow:inset 0 0 0 1px rgba(255,255,255,.6);border-radius:16px;padding:10px 12px}
 .st small{display:block;color:var(--sub);font-size:12px;font-weight:500}
 .st b{display:block;font-size:16px;font-weight:600;line-height:1.25;margin-top:2px}
@@ -145,6 +152,39 @@ filter:blur(30px)}
 </main>
 
 <style>
+.scrim{position:fixed;inset:0;z-index:20;background:rgba(20,25,40,.18);opacity:0;transition:opacity .2s}
+.scrim.show{opacity:1}
+.sheet{position:fixed;z-index:21;display:flex;flex-direction:column;background:rgba(250,251,253,.78);border-radius:22px;overflow:hidden;opacity:0;transition:opacity .18s,transform .22s cubic-bezier(.2,.8,.2,1)}
+.sheet.show{opacity:1;transform:none}
+.sheet[hidden],.scrim[hidden]{display:none}
+.sheet-h{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px 8px}
+.sheet-h h3{font-size:17px;font-weight:600}
+.sheet-h button{border:0;background:none;color:var(--blue);font-size:17px;font-weight:600;cursor:pointer;padding:6px 2px}
+.sheet-b{overflow-y:auto;overscroll-behavior:contain;padding:4px 10px 14px}
+.sheet-b h4{margin:12px 8px 4px;font-size:13px;font-weight:600;color:var(--sub)}
+.grp{background:rgba(255,255,255,.7);border-radius:14px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.6);overflow:hidden}
+.opt{display:flex;align-items:center;gap:10px;width:100%;min-height:46px;border:0;background:none;padding:10px 14px;text-align:left;font-size:16px;cursor:pointer}
+.opt+.opt{border-top:.5px solid var(--line)}
+.opt:hover{background:rgba(0,122,255,.06)}
+.opt .lb{flex:1}
+.opt .ct{color:var(--sub);font-size:14px;font-variant-numeric:tabular-nums}
+.opt .ck{flex:none;width:18px;height:18px;color:var(--blue);visibility:hidden}
+.opt[aria-checked=true] .ck{visibility:visible}
+.opt[aria-checked=true] .lb{font-weight:600}
+.opt.zero{opacity:.4}
+@media(max-width:699px){
+  .sheet{left:8px;right:8px;bottom:8px;max-height:78vh;transform:translateY(40px);border-radius:26px;padding-bottom:env(safe-area-inset-bottom)}
+  .sheet::before{content:"";display:block;width:36px;height:5px;border-radius:3px;background:rgba(60,60,67,.25);margin:8px auto 0}
+}
+@media(min-width:700px){.sheet{width:330px;max-height:min(70vh,560px);transform:translateY(-6px) scale(.98);transform-origin:top left}}
+</style>
+<div class="scrim" id="scrim" hidden></div>
+<div class="sheet glass" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheett" hidden>
+  <div class="sheet-h"><h3 id="sheett"></h3><button type="button" id="sheetx">Done</button></div>
+  <div class="sheet-b" id="sheetb"></div>
+</div>
+
+<style>
 footer{padding:8px 0 56px}
 .how{border-radius:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
 .how div{padding:20px}
@@ -165,7 +205,7 @@ footer{padding:8px 0 56px}
 
 <script>
 {
-const PROV={AB:"Alberta",BC:"British Columbia",MB:"Manitoba",NB:"New Brunswick",NL:"Newfoundland and Labrador",NS:"Nova Scotia",NT:"Northwest Territories",NU:"Nunavut",ON:"Ontario",PE:"Prince Edward Island",QC:"Quebec",SK:"Saskatchewan",YT:"Yukon","Canada-wide":"Canada-wide"};
+const PROV={AB:"Alberta",BC:"British Columbia",MB:"Manitoba",NB:"New Brunswick",NL:"Newfoundland and Labrador",NS:"Nova Scotia",NT:"Northwest Territories",NU:"Nunavut",ON:"Ontario",PE:"Prince Edward Island",QC:"Quebec",SK:"Saskatchewan",YT:"Yukon","Canada-wide":"Anywhere in Canada"};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=id=>document.getElementById(id);
 const els={q:$("q"),work:$("work"),role:$("role"),prov:$("prov"),clean:$("clean"),permit:$("permit"),posted:$("posted"),sort:$("sort")};
@@ -209,7 +249,7 @@ function card(j){
     <div class="stats">
       <div class="st"><small>Experience</small>${years(j)[0]}<i>${esc(j.ad_says)}</i></div>
       <div class="st"><small>Pay</small>${pv}${pu}</div>
-      <div class="st"><small>Who can apply</small><b class="${e[0]}">${e[1]}</b></div>
+      ${j.eligibility&&j.eligibility!=="unstated"&&ELIG[j.eligibility]?`<div class="st wide"><small>Who can apply</small><b class="${e[0]}">${e[1]}</b></div>`:""}
     </div>
     <div class="pills">${bl}</div>
     <p class="read"><b>${j.source==="verified"?"Who it fits.":"Quick read."}</b> ${esc(j.fits)}</p>
@@ -219,20 +259,23 @@ function card(j){
 }
 function syncUI(){
   for(const b of $("seg").querySelectorAll("button"))b.setAttribute("aria-pressed",String(b.dataset.v===els.work.value));
-  for(const k of ["role","prov","posted","sort"])els[k].classList.toggle("on",!!els[k].value);
+  for(const b of document.querySelectorAll(".pick")){const sel=els[b.dataset.for];b.classList.toggle("on",!!sel.value);b.querySelector("span").textContent=sel.options[sel.selectedIndex]?.text||""}
 }
+function state(){return{q:els.q.value.trim().toLowerCase(),work:els.work.value,role:els.role.value,prov:els.prov.value,posted:els.posted.value,clean:els.clean.checked,permit:els.permit.checked}}
+function match(j,f){
+  return (!f.posted||daysAgo(j.posted)<=+f.posted)&&
+    (!f.permit||j.eligibility==="open"||j.eligibility==="unstated")&&
+    (!f.work||j.work===f.work)&&
+    (!f.role||j.role===f.role)&&
+    (!f.prov||j.province===f.prov)&&
+    (!f.clean||!(j.blockers||[]).length)&&
+    (!f.q||[j.title,j.company,j.city].join(" ").toLowerCase().includes(f.q));
+}
+const live=()=>jobs.filter(j=>daysAgo(j.checked)<=MAXDAYS);
 function render(){
   syncUI();
-  const q=els.q.value.trim().toLowerCase();
-  const fresh=jobs.filter(j=>daysAgo(j.checked)<=MAXDAYS);
-  const out=fresh.filter(j=>
-    (!els.posted.value||daysAgo(j.posted)<=+els.posted.value)&&
-    (!els.permit.checked||j.eligibility==="open"||j.eligibility==="unstated")&&
-    (!els.work.value||j.work===els.work.value)&&
-    (!els.role.value||j.role===els.role.value)&&
-    (!els.prov.value||j.province===els.prov.value)&&
-    (!els.clean.checked||!(j.blockers||[]).length)&&
-    (!q||[j.title,j.company,j.city].join(" ").toLowerCase().includes(q)));
+  const fresh=live(),f=state();
+  const out=fresh.filter(j=>match(j,f));
   if(els.sort.value==="new")out.sort((a,b)=>daysAgo(a.posted)-daysAgo(b.posted));
   $("count").textContent=out.length===fresh.length?out.length+" jobs":out.length+" of "+fresh.length+" jobs";
   last=out;
@@ -252,6 +295,46 @@ fetch("jobs.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   render();
 }).catch(()=>{$("count").textContent="Could not load jobs";$("list").innerHTML='<p class="empty">Could not load jobs.json. If you opened this file from your computer, use GitHub Pages or a local server instead.</p>'});
 
+const GROUPS=[
+  ["Customer-facing",["Implementation and onboarding","Customer success","Learning and training","Customer support","Sales","Retail","Food and hospitality"]],
+  ["Office and tech",["Development","Data","Design","IT support","Marketing","Finance","Operations","People and admin","Risk and compliance","Legal","Consulting and research","Art and animation"]],
+  ["Science, health and engineering",["Engineering","Lab and science","Healthcare"]],
+  ["Trades and services",["Trades and warehouse","Manufacturing and production","Cleaning and facilities"]]];
+const TITLES={role:"Role type",prov:"Province",posted:"Posted",sort:"Sort by"};
+const sheet=$("sheet"),scrim=$("scrim"),sb=$("sheetb");let opener=null;
+const CK='<svg class="ck" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 10.5 4 4 8-9"/></svg>';
+function counts(key){const f=state();f[key]="";const c={},pool=live();let all=0;for(const j of pool){if(!match(j,f))continue;all++;const v=key==="role"?j.role:key==="prov"?j.province:"";if(v)c[v]=(c[v]||0)+1}
+  if(key==="posted")for(const o of els.posted.options)c[o.value]=o.value?pool.filter(j=>match(j,{...f,posted:o.value})).length:all;
+  c[""]=all;return c}
+function optHTML(sel,v,label,c,showCount){const n=c[v]??0;return `<button type="button" class="opt${showCount&&!n&&v?" zero":""}" role="menuitemradio" aria-checked="${sel.value===v}" data-v="${esc(v)}">${CK}<span class="lb">${esc(label)}</span>${showCount?`<span class="ct">${n}</span>`:""}</button>`}
+function openMenu(btn){
+  const key=btn.dataset.for,sel=els[key],showCount=key!=="sort",c=showCount?counts(key):{};
+  const opts=[...sel.options].map(o=>[o.value,o.text]);
+  let h="";
+  if(key==="role"){
+    const have=new Set(opts.map(o=>o[0]));const used=new Set();
+    h+=`<div class="grp">${optHTML(sel,"","All roles",c,true)}</div>`;
+    for(const [g,list] of GROUPS){const items=list.filter(r=>have.has(r));if(!items.length)continue;items.forEach(r=>used.add(r));h+=`<h4>${g}</h4><div class="grp">${items.map(r=>optHTML(sel,r,r,c,true)).join("")}</div>`}
+    const rest=opts.filter(o=>o[0]&&!used.has(o[0]));if(rest.length)h+=`<h4>More</h4><div class="grp">${rest.map(o=>optHTML(sel,o[0],o[1],c,true)).join("")}</div>`;
+  }else h=`<div class="grp">${opts.map(o=>optHTML(sel,o[0],o[1],c,showCount)).join("")}</div>`;
+  $("sheett").textContent=TITLES[key];sb.innerHTML=h;sb.dataset.for=key;
+  opener=btn;btn.setAttribute("aria-expanded","true");
+  scrim.hidden=false;sheet.hidden=false;
+  if(innerWidth>=700){const r=btn.getBoundingClientRect(),w=330;sheet.style.left=Math.max(12,Math.min(r.left,innerWidth-w-12))+"px";sheet.style.top=(r.bottom+8)+"px";sheet.style.right=sheet.style.bottom="auto"}
+  else sheet.style.left=sheet.style.top=sheet.style.right=sheet.style.bottom="";
+  requestAnimationFrame(()=>{scrim.classList.add("show");sheet.classList.add("show");(sb.querySelector('[aria-checked=true]')||sb.querySelector(".opt"))?.focus({preventScroll:true});sb.querySelector('[aria-checked=true]')?.scrollIntoView({block:"nearest"})});
+}
+function closeMenu(){
+  if(sheet.hidden)return;scrim.classList.remove("show");sheet.classList.remove("show");
+  setTimeout(()=>{scrim.hidden=true;sheet.hidden=true},200);
+  if(opener){opener.setAttribute("aria-expanded","false");opener.focus({preventScroll:true});opener=null}
+}
+document.querySelectorAll(".pick").forEach(b=>b.addEventListener("click",()=>sheet.hidden||opener!==b?openMenu(b):closeMenu()));
+sb.addEventListener("click",e=>{const o=e.target.closest(".opt");if(!o)return;const sel=els[sb.dataset.for];sel.value=o.dataset.v;closeMenu();shown=PAGE;render()});
+scrim.addEventListener("click",closeMenu);$("sheetx").addEventListener("click",closeMenu);
+document.addEventListener("keydown",e=>{if(sheet.hidden)return;if(e.key==="Escape"){e.preventDefault();closeMenu()}
+  if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();const os=[...sb.querySelectorAll(".opt")],i=os.indexOf(document.activeElement);os[(i+(e.key==="ArrowDown"?1:-1)+os.length)%os.length]?.focus()}});
+addEventListener("resize",closeMenu);
 const fresh=()=>{shown=PAGE;render()};
 for(const k in els)els[k].addEventListener(k==="q"?"input":"change",fresh);
 $("more").addEventListener("click",()=>{const start=shown;shown+=PAGE;$("list").insertAdjacentHTML("beforeend",last.slice(start,shown).map(card).join(""));$("more").hidden=last.length<=shown;$("more").textContent="Show more jobs ("+Math.max(0,last.length-shown)+" left)"});
