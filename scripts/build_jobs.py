@@ -269,16 +269,20 @@ def city_of(loc):
 # ---------- entry-level filter ----------
 
 ENTRY_TITLE = re.compile(r"\b(junior|jr\.?|entry[- ]level|new grad(uate)?|graduate|early career|associate|apprentice|trainee|level i|analyst i|engineer i|developer i|specialist i)\b|\b(I|1)\s*$", re.I)
-SENIOR_TITLE = re.compile(r"\b(senior|sr\.?|intermediate|mid-level|gestionnaire|responsable|directeur|directrice|chef|principale?|s[ée]nior|staff|lead|principal|manager|director|head|vp|vice president|chief|architect|expert|distinguished|II|III|IV|2|3|4)\b", re.I)
+SENIOR_TITLE = re.compile(r"\b(senior|sr\.?|supervisor|superviseur|superviseure|foreman|intermediate|mid-level|gestionnaire|responsable|directeur|directrice|chef|principale?|s[ée]nior|staff|lead|principal|manager|director|head|vp|vice president|chief|architect|expert|distinguished|II|III|IV|2|3|4)\b", re.I)
 # Implementation, customer success and learning roles rarely say "junior", so they get a looser rule:
 # kept if the title is not senior and the ad asks for 3 years or less (or does not say).
 TARGET = re.compile(r"implementation|onboarding|adoption specialist|solutions specialist|customer success|client success|success (?:associate|specialist|coordinator)|instructional design|learning (?:designer|experience|specialist|coordinator|consultant|and development)|customer education|training (?:specialist|coordinator|consultant)|\btrainer\b|enablement", re.I)
 NOT_TARGET = re.compile(r"machine learning|training contributor|engineer.{0,4}in.training|\bEIT\b|engineer", re.I)
 # In these role types an ad that names no level and no years is almost always entry level,
 # so such jobs are kept (the card says "Not stated"). Elsewhere they are left out.
-STARTER_ROLES = {"Trades and warehouse", "Cleaning and facilities", "Food and hospitality", "Manufacturing and production",
-                 "Retail", "Sales", "Customer support", "Lab and science", "People and admin", "Operations"}
-NOT_AN_OPENING = re.compile(r"future opportunit|want to work with us|general application|talent (?:pool|community|network)|expression of interest|don.t see (?:a|the) role|submit your (?:resume|cv)|open application|candidature spontan", re.I)
+STARTER_ROLES = {"Sales", "Customer support", "Lab and science", "People and admin", "Operations"}
+
+# Threshold lists professional jobs only: no trades, warehouse, cleaning, food, factory or in-store roles.
+NOT_PROFESSIONAL_ROLES = {"Trades and warehouse", "Cleaning and facilities", "Food and hospitality", "Manufacturing and production", "Retail"}
+NOT_PROFESSIONAL = re.compile(r"\b(cleaner|janitor|custodian|cook|chef|dishwasher|server|barista|cashier|driver|chauffeur|labou?rer|general helper|helper|warehouse|picker|packer|forklift|housekeep\w*|porter|attendant|aide|personal support worker|psw|crew member|team member|stock(?:er| associate)|mover|delivery|courier|shuttler|detailer|painter|millwright|welder|carpenter|framer|electrician|plumber|mechanic|m[ée]canicien|security guard|caregiver|retail advisor|nanny|baker|butcher|host(?:ess)?|valet)\b"
+                              r"|\b(?:store|mall|kiosk|pop-up|in-store|showroom)\b|centre\b(?!.*(?:data|operations|excellence|contact))|\b(?:clearspring|metrotown|eaton|yorkdale|square one|scarborough town)\b", re.I)
+NOT_AN_OPENING = re.compile(r"^\s*part[- ]time\s*$|^\s*full[- ]time\s*$|future opportunit|want to work with us|general application|talent (?:pool|community|network)|expression of interest|don.t see (?:a|the) role|submit your (?:resume|cv)|open application|candidature spontan", re.I)
 NOT_A_JOB = re.compile(r"\b(intern(ship)?|co-?op|student|summer|extern(ship)?|stagiaire|stage)\b", re.I)
 
 # ---------- reading the ad ----------
@@ -393,6 +397,8 @@ def skills_of(text):
     return [k for k, rx in SKILL_RE if rx.search(text)][:10]
 
 ROLES = [
+    ("Cybersecurity", r"cyber|security analyst|security engineer|security specialist|security operations|\bsoc\b|incident response|threat|vulnerabilit|penetration|pen ?test|infosec|information security|identity and access|\biam\b|detection (?:and|&) response|application security|appsec|grc analyst"),
+    ("IT support", r"production support|soutien (?:à|a) la production|site reliability|\bsre\b"),
     ("Risk and compliance", r"\brisk\b|fraud"),
     ("Implementation and onboarding", r"implementation|onboarding|adoption specialist|solutions specialist"),
     ("Customer success", r"customer success|client success|success (associate|specialist|coordinator|manager)"),
@@ -400,7 +406,7 @@ ROLES = [
     ("Sales", r"vente|repr[ée]sentant|dealer|sales|account specialist|retail advisor|solutions consultant|account executive|business development|\bsdr\b|\bbdr\b|account manager|acquisition"),
     ("Customer support", r"pr[ée]pos[ée]|client[èe]le|baggage|customer|support coach|support specialist|support associate|client success|client service|client support|success associate|technical support|help ?desk|service desk"),
     ("Healthcare", r"personal support worker|\bpsw\b|medic\b|nurse|pharmac|clinic|health care|physician|therapist"),
-    ("Retail", r"cashier|caissi|grocery|store clerk|retail|sales associate|merchandis|stock associate"),
+    ("Retail", r"cashier|caissi|grocery|store clerk|store associate|retail sales associate|stock associate"),
     ("Food and hospitality", r"alimentaire|\bcook|chef|cuisin|kitchen|deli\b|food service|server|dishwasher|barista|hospitality|front desk|guest|baker|sandwich|catering|restaurant|\bhost\b"),
     ("Cleaning and facilities", r"janitor|custodia|clean|housekeep|environmental services|facilit|maintenance|porter|caretaker|camp attendant|entretien"),
     ("Lab and science", r"quality control|contr[ôo]le qualit|geolog|ecolog|biolog|laborator|laboratoire|\blab\b|assay|microbiolog|chemist|analyst i \(|scientist|technologist|inspector|inspect|sampler|sampling|xrf|\baas\b|metallurg"),
@@ -458,6 +464,8 @@ def build_company(c):
             continue
         reach = "" if in_canada(loc) else remote_reach(loc, raw["text"])
         if not in_canada(loc) and not reach:
+            continue
+        if NOT_PROFESSIONAL.search(title) or role_of(title) in NOT_PROFESSIONAL_ROLES:
             continue
         listed_entry = raw.get("level") == "entry_level"
         entry_title = bool(ENTRY_TITLE.search(title)) or listed_entry

@@ -7,7 +7,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#f5f5f7">
 <title>Threshold: entry-level jobs in Canada</title>
-<meta name="description" content="Entry-level jobs you can do from Canada, at Canadian companies or remote for companies abroad, that ask for 2 years or less, straight from employers, with what each ad hides: real years asked, blockers, pay and who can apply.">
+<meta name="description" content="Professional entry-level jobs you can do from Canada, at Canadian companies or remote for companies abroad, that ask for 2 years or less, straight from employers, with what each ad hides: real years asked, blockers, pay and who can apply.">
 <meta name="claude:search" content="Threshold, a job board that lists entry-level jobs a person in Canada can take, in Canadian offices or remote for companies abroad, asking for 2 years or less, pulled every hour from company career pages, and shows what each ad hides: the real years of experience asked for, blockers like French, a licence, on-site days or a sales quota, the pay, who can apply, and when it was posted. Visitors search by any word, skill or place, filter by work type, role, province and date, and open the original posting. It looks like a clean phone app in light mode: frosted glass cards over soft colour glows, toggle switches, a segmented control, and filter menus that slide up as frosted sheets with job counts.">
 <style>
 :root{color-scheme:light;
@@ -52,7 +52,7 @@ button,select,input{font:inherit;color:inherit}
       <div class="links"><a href="#pay">Pay</a><a href="#alerts">Alerts</a><a href="#about">About</a><a class="cta" href="check.html">Check a job ad</a></div>
     </nav>
     <h1>Entry-level jobs in Canada</h1>
-    <p>Every job here can be done from Canada, at Canadian companies or companies abroad that hire here. Each one asks for <b>2 years of experience or less</b> and comes straight from the employer. Each card shows <b>what the ad hides</b>: real years asked, blockers, pay and who can apply.</p>
+    <p>Every job here can be done from Canada, at Canadian companies or companies abroad that hire here. Each one is a professional role, from software and cybersecurity to data, design, business and science, asks for <b>2 years of experience or less</b>, and comes straight from the employer. Each card shows <b>what the ad hides</b>: real years asked, blockers, pay and who can apply.</p>
   </div>
 </header>
 
@@ -263,7 +263,7 @@ footer{padding:8px 0 56px}
     <h2>About Threshold</h2>
     <div class="about glass">
       <p><b>Hi, I'm Mayank.</b> I studied architecture and human-centred design, and I'm in the middle of my own job search in Canada. I kept running into the same problem: job sites are overwhelming, and so many "entry-level" roles turn out to want three years of experience, French, a car or Canadian experience, hidden at the bottom of the ad.</p>
-      <p>So I built Threshold with Claude: a strictly entry-level job board that tells you what each ad really asks, before you apply. Every job asks for <b>2 years of experience or less</b> and can be done from Canada. It's free, with no sign-ups and no ads, made for people like me who are early in their careers.</p>
+      <p>So I built Threshold with Claude: a strictly entry-level job board for professional roles that tells you what each ad really asks, before you apply. Every job asks for <b>2 years of experience or less</b> and can be done from Canada. It's free, with no sign-ups and no ads, made for people like me who are early in their careers.</p>
       <p>The name comes from architecture. A threshold is the step at the bottom of a doorway, the spot you cross to walk into a building. That's where you are when you're looking for your first role.</p>
       <p>Spotted a mistake? Every card has a <b>Report</b> link.</p>
     </div>
@@ -421,10 +421,9 @@ fetch("jobs.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
 }).catch(()=>{$("count").textContent="Could not load jobs";$("list").innerHTML='<p class="empty">Could not load jobs.json. If you opened this file from your computer, use GitHub Pages or a local server instead.</p>'});
 
 const GROUPS=[
-  ["Customer-facing",["Implementation and onboarding","Customer success","Learning and training","Customer support","Sales","Retail","Food and hospitality"]],
-  ["Office and tech",["Development","Data","Design","IT support","Marketing","Finance","Operations","People and admin","Risk and compliance","Legal","Consulting and research","Art and animation"]],
-  ["Science, health and engineering",["Engineering","Lab and science","Healthcare"]],
-  ["Trades and services",["Trades and warehouse","Manufacturing and production","Cleaning and facilities"]]];
+  ["Customer-facing",["Implementation and onboarding","Customer success","Learning and training","Customer support","Sales"]],
+  ["Office and tech",["Development","Cybersecurity","Data","Design","IT support","Marketing","Finance","Operations","People and admin","Risk and compliance","Legal","Consulting and research","Art and animation"]],
+  ["Science, health and engineering",["Engineering","Lab and science","Healthcare"]]];
 const TITLES={role:"Role type",prov:"Province",posted:"Posted",sort:"Sort by"};
 const sheet=$("sheet"),scrim=$("scrim"),sb=$("sheetb");let opener=null;
 const CK='<svg class="ck" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 10.5 4 4 8-9"/></svg>';
