@@ -35,8 +35,8 @@ def from_greenhouse(c):
     d = get(f"https://boards-api.greenhouse.io/v1/boards/{c['slug']}/jobs?content=true")
     for j in d.get("jobs", []):
         yield {
-            "title": j.get("title", ""),
-            "location": (j.get("location") or {}).get("name", ""),
+            "title": j.get("title") or "",
+            "location": (j.get("location") or {}).get("name") or "",
             "url": j.get("absolute_url", ""),
             "text": strip_html(j.get("content", "")),
             "posted": (j.get("first_published") or j.get("updated_at") or "")[:10],
@@ -93,7 +93,7 @@ FETCH = {"greenhouse": from_greenhouse, "lever": from_lever, "ashby": from_ashby
 # ---------- Canada and province ----------
 
 PROVINCES = {
-    "ON": ["ontario", "toronto", "ottawa", "waterloo", "kitchener", "mississauga", "markham", "hamilton", "london, on", "oakville", "burlington", "vaughan", "brampton", "guelph", "kingston"],
+    "ON": ["ontario", "toronto", "ottawa", "waterloo", "kitchener", "mississauga", "markham", "hamilton", "london, on", "oakville", "burlington, on", "vaughan", "brampton", "guelph", "kingston"],
     "QC": ["quebec", "québec", "montreal", "montréal", "laval", "gatineau", "sherbrooke"],
     "BC": ["british columbia", "vancouver", "burnaby", "victoria, bc", "surrey", "richmond, bc", "kelowna"],
     "AB": ["alberta", "calgary", "edmonton"],
@@ -115,7 +115,12 @@ def provinces_of(loc):
 def in_canada(loc):
     return bool(re.search(r"\bcanada\b|\bCAN\b|\bCA-[A-Z]", loc, re.I)) or bool(provinces_of(loc))
 
+CITIES = ["Toronto", "Ottawa", "Montreal", "Montréal", "Vancouver", "Calgary", "Edmonton", "Waterloo", "Kitchener", "Mississauga", "Markham", "Hamilton", "Oakville", "Burlington", "Vaughan", "Brampton", "Guelph", "Kingston", "London", "Kanata", "Gatineau", "Laval", "Quebec City", "Québec", "Sherbrooke", "Burnaby", "Surrey", "Richmond", "Victoria", "Kelowna", "Winnipeg", "Saskatoon", "Regina", "Halifax", "Fredericton", "Moncton", "Charlottetown", "St. John's"]
+
 def city_of(loc):
+    for c in CITIES:
+        if re.search(r"\b" + re.escape(c) + r"\b", loc, re.I):
+            return c
     for part in re.split(r"\s*/\s*|;", loc):
         if provinces_of(part) and not re.search(r"remote", part, re.I):
             return part.split(",")[0].strip()
@@ -210,14 +215,17 @@ ROLES = [
     ("Sales", r"sales|account specialist|retail advisor|solutions consultant|account executive|business development|\bsdr\b|\bbdr\b|account manager|acquisition"),
     ("Customer support", r"customer|support coach|support specialist|support associate|client success|client service|client support|success associate|technical support|help ?desk|service desk"),
     ("Healthcare", r"nurse|pharmac|clinic|health care|physician|therapist"),
-    ("Automotive and trades", r"vehicle|shuttler|driver|mechanic|parts associate|production associate|warehouse|last mile|delivery|dent|apprentice|field specialist"),
+    ("Trades and warehouse", r"vehicle|shuttler|driver|mechanic|parts associate|production associate|warehouse|last mile|vehicle delivery|\bdent\b|paintless|apprentice|field specialist|carpenter|framer|labour|building operator|distribution centre|general associate|quality inspector|shift supervisor|condition report|materials planning|sourcing|traceability|gnss"),
     ("Risk and compliance", r"fraud|risk|credit|compliance|chargeback|screening|transaction monitoring|privacy|securities"),
     ("Design", r"design|\bux\b|\bui\b|researcher"),
-    ("Data", r"\bdata\b|annotation|analytics|machine learning|\bml\b|\bai\b|scientist"),
+    ("Data", r"\bdata\b|assurance qualit|linguistic|annotation|analytics|machine learning|\bml\b|\bai\b|scientist"),
     ("Development", r"engineer|developer|software|devops|\bsre\b|\bqa\b|test|programmer"),
     ("IT support", r"\bit\b|cyber|security|technician|systems administrator|desktop"),
-    ("Marketing", r"marketing|content|social media|brand|communications|growth"),
-    ("Finance", r"account(ant|ing)|underwriter|pricing|commission|finance|financial|tax|payroll|audit|treasury|billing"),
+    ("Art and animation", r"animat|artist|modeler|rigger|compositor|compositeur|matte|layout|texture|pipeline td|technique de pipeline|creative|vfx|\bfx\b"),
+    ("Consulting and research", r"consult|economic|economist|research|valuation|damages|advisory|capital markets|strategist"),
+    ("Legal", r"counsel|legal|paralegal|lawyer|law clerk"),
+    ("Marketing", r"marketing|programmatic|activation|\bgtm\b|content|social media|brand|communications|growth"),
+    ("Finance", r"accounts payable|account(ant|ing)|underwriter|pricing|commission|finance|financial|tax|payroll|audit|treasury|billing"),
     ("Operations", r"operations|strategy|delivery|resource|logistics|supply|procurement|buyer|coordinator|project"),
     ("People and admin", r"recruit|talent|people|\bhr\b|human resources|admin|assistant|business partner|office|legal|paralegal|compliance"),
 ]

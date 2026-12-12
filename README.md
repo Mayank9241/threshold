@@ -14,7 +14,9 @@ Every morning a GitHub Action runs `scripts/build_jobs.py`. It:
 4. Adds your hand-checked jobs from `verified.json` on top, marked Verified.
 5. Writes `jobs.json`, which the page loads.
 
-You can also run it by hand: Actions tab, "Update jobs", Run workflow.
+On the 1st of each month it also runs `scripts/find_companies.py`. That reads public new-grad job lists on GitHub (SimplifyJobs), finds every Greenhouse, Lever and Ashby company they link to, and adds any with 3 or more jobs in Canada to `companies.json`. So the list of companies grows on its own.
+
+You can also run it by hand: Actions tab, "Update jobs", Run workflow. Tick "Also look for new companies" to run the company search too.
 
 ## Files
 
@@ -24,7 +26,8 @@ You can also run it by hand: Actions tab, "Update jobs", Run workflow.
 | `jobs.json` | All jobs, rebuilt every morning | No, it gets overwritten |
 | `verified.json` | Jobs you checked by hand | Yes |
 | `companies.json` | Companies the script reads | Yes, to add more |
-| `scripts/build_jobs.py` | The script | No |
+| `scripts/build_jobs.py` | The daily job script | No |
+| `scripts/find_companies.py` | The monthly company finder | No |
 | `.github/workflows/update-jobs.yml` | The daily schedule | No |
 
 ## Adding a company
