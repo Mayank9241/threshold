@@ -3,7 +3,7 @@ name: Update jobs
 on:
   schedule:
     - cron: "17 10 * * *"   # every day around 5:17 am Ottawa time
-    - cron: "43 9 1 * *"    # 1st of each month: look for new companies first
+    - cron: "43 9 * * 1"    # every Monday: look for new companies first
   workflow_dispatch:         # lets you run it by hand from the Actions tab
     inputs:
       find_companies:
@@ -22,8 +22,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Find new companies (monthly)
-        if: github.event.schedule == '43 9 1 * *' || inputs.find_companies
+      - name: Find new companies (weekly)
+        if: github.event.schedule == '43 9 * * 1' || inputs.find_companies
         run: python scripts/find_companies.py
       - name: Build jobs.json
         run: python scripts/build_jobs.py
