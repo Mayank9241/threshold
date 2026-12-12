@@ -120,6 +120,9 @@ function reason(j){
   if((j.skills||[]).some(s=>ERP.includes(s)))return"ERP platform experience";
   if((j.skills||[]).filter(s=>CODE.includes(s)).length>=2)return"Coding-heavy";
   if(j.true_years!=null&&j.true_years!==""&&+j.true_years>=3)return"3+ years";
+  const unknown=j.true_years==null||j.true_years==="";
+  if(/business partner|strategist/i.test(j.title)&&!/associate|junior|coordinator/i.test(j.title))return"Senior title (business partner or strategist)";
+  if(unknown&&((j.pay_max||0)>=120000||(j.pay_min||0)>=100000))return"Years not stated, but the pay points to a senior role";
   return""}
 const daysAgo=d=>d?Math.floor((Date.now()-new Date(d+"T12:00:00"))/864e5):999;
 const hue=s=>{let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))%360;return`hsl(${h} 45% 42%)`};

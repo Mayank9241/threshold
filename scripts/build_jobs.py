@@ -476,6 +476,9 @@ def build_company(c):
         listed_entry = raw.get("level") == "entry_level"
         entry_title = bool(ENTRY_TITLE.search(title)) or listed_entry
         senior = bool(SENIOR_TITLE.search(title))
+        # "Business partner" is an internal consultant title, senior unless marked associate or junior (an executive business partner is an assistant).
+        if re.search(r"business partner", title, re.I) and not re.search(r"associate|junior|jr\b|coordinator|executive business partner", title, re.I):
+            senior = True
         text = raw["text"]
         yrs = years_asked(text)
         if senior:
