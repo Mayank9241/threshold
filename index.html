@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Real entry-level jobs in Canada</title>
-<meta name="claude:search" content="A job board that lists entry-level jobs in Canada, pulled every hour from company career pages, and shows what each ad hides: the real years of experience asked for, blockers like French, a licence, on-site days or a sales quota, the pay, who can apply, and when it was posted. Visitors search, filter by work type, role, province and date, and open the original posting. It looks like a clean phone app in light mode: frosted glass cards over soft colour glows, toggle switches, a segmented control, and filter menus that slide up as frosted sheets with job counts.">
+<meta name="claude:search" content="A job board that lists entry-level jobs in Canada, pulled every hour from company career pages, and shows what each ad hides: the real years of experience asked for, blockers like French, a licence, on-site days or a sales quota, the pay, who can apply, and when it was posted. Visitors search by any word, skill or place, filter by work type, role, province and date, and open the original posting. It looks like a clean phone app in light mode: frosted glass cards over soft colour glows, toggle switches, a segmented control, and filter menus that slide up as frosted sheets with job counts.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <style>
@@ -70,7 +70,7 @@ filter:blur(30px)}
   <div class="wrap">
     <label class="search"><span class="sr">Search jobs</span>
       <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 4.5 4.5"/></svg>
-      <input type="search" id="q" placeholder="Search title, company or city"></label>
+      <input type="search" id="q" placeholder="Search jobs, companies, cities or skills" autocomplete="off" enterkeyhint="search"></label>
     <div class="row">
       <div class="seg" role="group" aria-label="Where you work" id="seg">
         <button type="button" data-v="" aria-pressed="true">All</button><button type="button" data-v="remote" aria-pressed="false">Remote</button><button type="button" data-v="hybrid" aria-pressed="false">Hybrid</button><button type="button" data-v="on-site" aria-pressed="false">On-site</button>
@@ -112,6 +112,7 @@ filter:blur(30px)}
   </div>
   <div class="meta"><h2 id="count">Loading jobs…</h2><button id="reset" type="button">Clear filters</button></div>
   <p class="note" id="note"></p>
+  <div class="hint glass" id="hint" hidden><span id="hintt"></span><button type="button" id="hintb">Search all jobs</button></div>
 
 <style>
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:16px;padding-bottom:20px}
@@ -137,6 +138,12 @@ filter:blur(30px)}
 .pills .bad{background:var(--rt);color:var(--red)}
 .pills .good{background:var(--gt);color:var(--green)}
 .read{margin:0;color:var(--sub);font-size:15px;line-height:1.45}
+.tools{margin:-4px 0 0;color:var(--sub);font-size:13px}
+.tools b{color:var(--ink);font-weight:600}
+mark{background:rgba(255,204,0,.35);color:inherit;border-radius:4px;padding:0 1px}
+.hint{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;margin:0 0 16px;padding:12px 16px;border-radius:16px;font-size:15px}
+.hint[hidden]{display:none}
+.hint button{border:0;background:var(--blue);color:#fff;font-weight:600;font-size:15px;height:34px;padding:0 14px;border-radius:99px;cursor:pointer}
 .read b{color:var(--ink);font-weight:600}
 .foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:12px;border-top:.5px solid var(--line);font-size:13px;color:var(--sub)}
 .foot .new{color:var(--green);font-weight:600}.foot .old{color:var(--orange);font-weight:600}
@@ -244,8 +251,8 @@ function card(j){
   const [pv,pu]=pay(j);
   const bl=(j.blockers||[]).length?j.blockers.map(b=>`<span class="bad">${esc(b)}</span>`).join(""):'<span class="good">No blockers found</span>';
   return `<article class="job glass">
-    <div class="who"><span class="av" style="background:${hue(j.company)}">${esc(String(j.company||"?").trim().charAt(0).toUpperCase())}</span><div><b>${esc(j.company)}</b><span>${place(j)}</span></div>${j.work?`<span class="tag">${esc(j.work)}</span>`:""}</div>
-    <h3>${esc(j.title)}</h3>
+    <div class="who"><span class="av" style="background:${hue(j.company)}">${esc(String(j.company||"?").trim().charAt(0).toUpperCase())}</span><div><b>${hl(j.company)}</b><span>${place(j)}</span></div>${j.work?`<span class="tag">${esc(j.work)}</span>`:""}</div>
+    <h3>${hl(j.title)}</h3>
     <div class="stats">
       <div class="st"><small>Experience</small>${years(j)[0]}<i>${esc(j.ad_says)}</i></div>
       <div class="st"><small>Pay</small>${pv}${pu}</div>
@@ -253,6 +260,7 @@ function card(j){
     </div>
     <div class="pills">${bl}</div>
     <p class="read"><b>${j.source==="verified"?"Who it fits.":"Quick read."}</b> ${esc(j.fits)}</p>
+    ${(j.skills||[]).length?`<p class="tools"><b>Tools:</b> ${j.skills.map(hl).join(", ")}</p>`:""}
     <div class="foot"><span>${j.source==="verified"?'<span class="badge v">Verified</span>':'<span class="badge">Auto-read</span>'} · ${when(j)}</span>
       <a class="go" ${link?`href="${esc(j.url)}" target="_blank" rel="noopener"`:'aria-disabled="true"'}>${link?"View job":"No link yet"} <span aria-hidden="true">›</span></a></div>
   </article>`;
@@ -261,6 +269,42 @@ function syncUI(){
   for(const b of $("seg").querySelectorAll("button"))b.setAttribute("aria-pressed",String(b.dataset.v===els.work.value));
   for(const b of document.querySelectorAll(".pick")){const sel=els[b.dataset.for];b.classList.toggle("on",!!sel.value);b.querySelector("span").textContent=sel.options[sel.selectedIndex]?.text||""}
 }
+// ---------- search ----------
+const fold=t=>String(t??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const STOP=new Set(["job","jobs","role","roles","position","positions","in","at","the","a","an","and","or","for","of","to","near","me","with","entry","level","entry-level","canada","canadian","opening","openings","hiring","work"]);
+const SYN={dev:["developer","software engineer","software developer","programmer","full stack","frontend","front end","backend","back end"],developer:["developer","software engineer","programmer","full stack","frontend","backend"],engineer:["engineer"],swe:["software","engineer","developer"],
+  cs:["customer success","client success"],csm:["customer success","client success"],"customer success":["customer success","client success"],success:["success"],
+  jr:["junior","jr"],junior:["junior","jr"],grad:["grad","graduate","new grad"],"new grad":["new grad","graduate","early career"],
+  ux:["ux","user experience","product design","ui/ux","ux/ui","user research","interaction design"],ui:["ui","user interface","ui/ux","ux/ui","product design"],designer:["design"],analyst:["analyst","analytics","analysis"],data:["data","analytics"],
+  it:["it support","help desk","service desk","desktop support","it technician"],helpdesk:["help desk","it support","service desk"],"customer support":["customer support","customer service","client support","client service","support representative","support specialist","service representative"],"customer service":["customer service","customer support","client service","service representative"],
+  implementation:["implementation","onboarding","implement"],onboarding:["onboarding","implementation"],
+  instructional:["instructional","learning","training"],learning:["learning","training","instructional","enablement"],training:["training","learning","trainer","enablement"],trainer:["trainer","training"],
+  admin:["admin","administrative","assistant","coordinator","office"],hr:["hr","people","human resources","recruit"],recruiter:["recruit","talent"],
+  accounting:["accounting","accountant","accounts","finance","bookkeep"],finance:["finance","financial","accounting"],marketing:["marketing","content","social","brand"],
+  sales:["sales","account executive","business development","sdr","bdr"],sdr:["sdr","sales development"],bdr:["bdr","business development"],
+  remote:["remote"],wfh:["remote"],hybrid:["hybrid"],onsite:["on-site"],"on-site":["on-site"],
+  toronto:["toronto","gta","mississauga","markham"],gta:["toronto","mississauga","markham","oakville","vaughan","brampton","gta"],ottawa:["ottawa","kanata","gatineau"],montreal:["montreal"],vancouver:["vancouver","burnaby","richmond","surrey"],
+  ontario:["ontario"," on "],quebec:["quebec"," qc "],bc:["british columbia"," bc "],alberta:["alberta"," ab "],
+  bilingual:["bilingual","french"],french:["french","bilingual"],pm:["project manager","product manager","project"],qa:["qa","quality","test"],lab:["lab","laboratory"],
+  nurse:["nurse","nursing"],cook:["cook","chef","kitchen"],driver:["driver","chauffeur","delivery"],warehouse:["warehouse","shipper","receiver","material handler","parts"]};
+const groupOf={};
+const IDX=new WeakMap();
+function idx(j){let x=IDX.get(j);if(x)return x;
+  const title=fold(j.title),co=fold(j.company),place=fold([j.city,PROV[j.province]||j.province,j.province].join(" ")),role=fold(j.role+" "+(groupOf[j.role]||"")),
+    rest=fold([j.work,(j.blockers||[]).join(" "),(j.skills||[]).join(" ")].join(" "));
+  x={title:" "+title+" ",co:" "+co+" ",place:" "+place+" ",role:" "+role+" ",rest:" "+rest+" "};IDX.set(j,x);return x}
+function terms(q){
+  q=fold(q).replace(/[^\w+#.\- ]/g," ");const out=[];
+  for(const ph of Object.keys(SYN).filter(k=>k.includes(" ")))if(q.includes(ph)){out.push(SYN[ph]);q=q.replace(ph," ")}
+  for(const w of q.split(/\s+/)){if(!w||STOP.has(w))continue;const base=w.length>4&&w.endsWith("s")&&!w.endsWith("ss")?w.slice(0,-1):w;const syn=SYN[w]||SYN[base]||[];out.push(syn.length&&base.length<=3?syn:[...new Set([base,...syn])])}
+  return out}
+function hit(field,alts){for(const a of alts){const t=a.trim();if(!t)continue;if(t.length<=2){if(field.includes(" "+t+" ")||field.includes(" "+t+","))return true}else if(field.includes(" "+t)||(t.length>=5&&field.includes(t)))return true}return false}
+function score(j,T){if(!T.length)return 1;const x=idx(j);let s=0;
+  for(const alts of T){const w=hit(x.title,alts)?5:hit(x.role,alts)?3:hit(x.co,alts)?3:hit(x.place,alts)?2:hit(x.rest,alts)?1:0;if(!w)return 0;s+=w}return s}
+let HL=null;
+function hl(t){const e=esc(t);if(!HL)return e;return e.replace(HL,"<mark>$&</mark>")}
+function setHL(T){const words=T.flat().map(w=>w.trim()).filter(w=>w.length>2).map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));HL=words.length?new RegExp("("+words.sort((a,b)=>b.length-a.length).join("|")+")","gi"):null}
+
 function state(){return{q:els.q.value.trim().toLowerCase(),work:els.work.value,role:els.role.value,prov:els.prov.value,posted:els.posted.value,clean:els.clean.checked,permit:els.permit.checked}}
 function match(j,f){
   return (!f.posted||daysAgo(j.posted)<=+f.posted)&&
@@ -269,13 +313,18 @@ function match(j,f){
     (!f.role||j.role===f.role)&&
     (!f.prov||j.province===f.prov)&&
     (!f.clean||!(j.blockers||[]).length)&&
-    (!f.q||[j.title,j.company,j.city].join(" ").toLowerCase().includes(f.q));
+    (!f.T||!f.T.length||score(j,f.T)>0);
 }
 const live=()=>jobs.filter(j=>daysAgo(j.checked)<=MAXDAYS);
 function render(){
   syncUI();
-  const fresh=live(),f=state();
+  const fresh=live(),f=state();f.T=terms(els.q.value);setHL(f.T);
   const out=fresh.filter(j=>match(j,f));
+  if(f.T.length&&els.sort.value!=="new"){const sc=new Map(out.map(j=>[j,score(j,f.T)]));out.sort((a,b)=>sc.get(b)-sc.get(a))}
+  const filtered=f.work||f.role||f.prov||f.posted||f.clean||f.permit;
+  const anyMatch=f.T.length&&filtered?fresh.filter(j=>score(j,f.T)>0).length:0;
+  $("hint").hidden=!(f.T.length&&filtered&&anyMatch>out.length);
+  if(!$("hint").hidden)$("hintt").textContent=(anyMatch-out.length)+" more "+(anyMatch-out.length===1?"job matches":"jobs match")+" your search but "+(anyMatch-out.length===1?"is":"are")+" hidden by your filters.";
   if(els.sort.value==="new")out.sort((a,b)=>daysAgo(a.posted)-daysAgo(b.posted));
   $("count").textContent=out.length===fresh.length?out.length+" jobs":out.length+" of "+fresh.length+" jobs";
   last=out;
@@ -303,7 +352,7 @@ const GROUPS=[
 const TITLES={role:"Role type",prov:"Province",posted:"Posted",sort:"Sort by"};
 const sheet=$("sheet"),scrim=$("scrim"),sb=$("sheetb");let opener=null;
 const CK='<svg class="ck" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 10.5 4 4 8-9"/></svg>';
-function counts(key){const f=state();f[key]="";const c={},pool=live();let all=0;for(const j of pool){if(!match(j,f))continue;all++;const v=key==="role"?j.role:key==="prov"?j.province:"";if(v)c[v]=(c[v]||0)+1}
+function counts(key){const f=state();f.T=terms(els.q.value);f[key]="";const c={},pool=live();let all=0;for(const j of pool){if(!match(j,f))continue;all++;const v=key==="role"?j.role:key==="prov"?j.province:"";if(v)c[v]=(c[v]||0)+1}
   if(key==="posted")for(const o of els.posted.options)c[o.value]=o.value?pool.filter(j=>match(j,{...f,posted:o.value})).length:all;
   c[""]=all;return c}
 function optHTML(sel,v,label,c,showCount){const n=c[v]??0;return `<button type="button" class="opt${showCount&&!n&&v?" zero":""}" role="menuitemradio" aria-checked="${sel.value===v}" data-v="${esc(v)}">${CK}<span class="lb">${esc(label)}</span>${showCount?`<span class="ct">${n}</span>`:""}</button>`}
@@ -335,8 +384,11 @@ scrim.addEventListener("click",closeMenu);$("sheetx").addEventListener("click",c
 document.addEventListener("keydown",e=>{if(sheet.hidden)return;if(e.key==="Escape"){e.preventDefault();closeMenu()}
   if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();const os=[...sb.querySelectorAll(".opt")],i=os.indexOf(document.activeElement);os[(i+(e.key==="ArrowDown"?1:-1)+os.length)%os.length]?.focus()}});
 addEventListener("resize",closeMenu);
+for(const [g,list] of GROUPS)for(const r of list)groupOf[r]=g;
+$("hintb").addEventListener("click",()=>{els.work.value="";els.role.value="";els.prov.value="";els.clean.checked=false;els.permit.checked=false;els.posted.value="";shown=PAGE;render()});
+let qt;els.q.addEventListener("keydown",e=>{if(e.key==="Enter")els.q.blur()});
 const fresh=()=>{shown=PAGE;render()};
-for(const k in els)els[k].addEventListener(k==="q"?"input":"change",fresh);
+for(const k in els)els[k].addEventListener(k==="q"?"input":"change",k==="q"?()=>{clearTimeout(qt);qt=setTimeout(fresh,120)}:fresh);
 $("more").addEventListener("click",()=>{const start=shown;shown+=PAGE;$("list").insertAdjacentHTML("beforeend",last.slice(start,shown).map(card).join(""));$("more").hidden=last.length<=shown;$("more").textContent="Show more jobs ("+Math.max(0,last.length-shown)+" left)"});
 $("seg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;els.work.value=b.dataset.v;shown=PAGE;render()});
 $("reset").addEventListener("click",()=>{els.q.value="";els.work.value="";els.role.value="";els.prov.value="";els.clean.checked=false;els.permit.checked=false;els.posted.value="";els.sort.value="";shown=PAGE;render()});

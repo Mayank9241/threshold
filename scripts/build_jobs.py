@@ -345,6 +345,22 @@ def pay_of(pay_text, text):
         return None, None, ""
     return int(lo), int(hi), "year"
 
+# Tools and skills worth searching for. Matched as whole words in the full ad.
+SKILLS = ["Excel", "Google Sheets", "PowerPoint", ("Word", r"(?:Microsoft|MS) Word"), "Outlook", "Microsoft 365", "Office 365", "SharePoint", ("Teams", r"(?:Microsoft|MS) Teams"), "Slack", "Jira", "Confluence", "Asana", "Smartsheet", "Notion",
+          "Salesforce", "HubSpot", "Zendesk", "Intercom", "Gainsight", "ServiceNow", "NetSuite", "SAP", "QuickBooks", "Xero", "Workday", "Dayforce",
+          "SQL", "Python", ("R", r"\bR(?= (?:programming|language|Studio)|Studio\b)|\bR,(?= ?Python)|(?<=Python, )R\b|(?<=Python and )R\b"), "Tableau", "Power BI", "Looker", "Snowflake", "dbt", "Databricks", "Google Analytics",
+          "JavaScript", "TypeScript", "React", "Node.js", "Java", "C#", "C++", ("Go", r"\bGolang\b|\bGo(?= (?:programming|language))"), "Ruby", "PHP", "Swift", "Kotlin", "HTML", "CSS", "GraphQL", ("APIs", r"\bAPIs?\b|\bREST\b"),
+          "AWS", "Azure", "GCP", "Docker", "Kubernetes", "Terraform", "Linux", "Git",
+          "Figma", "Sketch", "Photoshop", "Illustrator", "InDesign", "Premiere", "After Effects", "Canva", "Maya", "Houdini", "Nuke", "Blender", "Unreal",
+          ("Articulate", r"\bArticulate (?:360|Storyline|Rise)\b|\bStoryline\b|\bRise 360\b"), "SCORM", "LMS", "Camtasia",
+          "AutoCAD", "Revit", "Civil 3D", "SolidWorks", "MATLAB", "GIS", "ArcGIS",
+          "WHMIS", "First Aid", "CPR", "FOODSAFE", "Food Handler", "Smart Serve", ("Forklift", r"\b[Ff]orklift\b"), ("G licence", r"\bG[ -]?(?:class )?licen[cs]e\b|\bClass G\b"), ("Class 1", r"\bClass 1\b|\bAZ licen[cs]e\b"),
+          "CRM", "ERP", "SaaS", "B2B", "Agile", "Scrum", "ITIL", "SOX", "GAAP", "IFRS", "PMP", ("Lean", r"\bLean (?:manufacturing|Six Sigma|principles|methodolog)"), "Six Sigma", "GMP", "ISO 17025"]
+SKILL_RE = [(k, re.compile(r"(?<![\w.+#])" + re.escape(k) + r"(?![\w+#])")) if isinstance(k, str) else (k[0], re.compile(k[1])) for k in SKILLS]
+
+def skills_of(text):
+    return [k for k, rx in SKILL_RE if rx.search(text)][:10]
+
 ROLES = [
     ("Risk and compliance", r"\brisk\b|fraud"),
     ("Implementation and onboarding", r"implementation|onboarding|adoption specialist|solutions specialist"),
@@ -450,6 +466,7 @@ def build_company(c):
             "pay_unit": unit,
             "fits": note_of(yrs, blockers, elig, entry_title),
             "url": raw["url"],
+            "skills": skills_of(text),
             "posted": raw["posted"],
             "checked": TODAY,
         })
