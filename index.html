@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Real entry-level jobs in Canada</title>
-<meta name="claude:search" content="A job board that lists entry-level jobs in Canada and shows what each ad hides: the real years of experience asked for, blockers like a second language, a driver's licence, on-site days or a sales quota, the pay, and a plain note on who the job fits. Visitors filter by remote, role type and province, then open the original posting. Each card shows whether work permit holders can apply and how many days ago it was checked; jobs older than 30 days are hidden. It looks like a clean job list with bold cards on a pale ice background.">
+<meta name="claude:search" content="A job board that lists entry-level jobs in Canada, pulled each morning from company career pages, and shows what each ad hides: the real years of experience asked for, blockers like a second language, a driver's licence, on-site days or a sales quota, the pay, and a plain note on who the job fits. Visitors filter by remote, role type and province, then open the original posting. Each card shows whether work permit holders can apply and how many days ago it was checked; jobs older than 30 days are hidden. It looks like a clean job list with bold cards on a pale ice background.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap">
 <style>
@@ -30,12 +30,12 @@ header b{color:var(--hot)}
 <header>
   <div class="wrap">
     <h1>Real entry-level jobs in Canada</h1>
-    <p>Every job here is checked by hand. Each card shows <b>what the ad hides</b>: the years they really want, the blockers, the pay, and who it actually fits.</p>
+    <p>Jobs come straight from company career pages every morning. Each card shows <b>what the ad hides</b>: the years they really want, the blockers, the pay, and who can apply.</p>
   </div>
 </header>
 
 <style>
-.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line);padding:14px 0}
+.bar{background:var(--bg);border-bottom:2px solid var(--line);padding:14px 0}
 .bar .wrap{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end}
 .f{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--soft);font-weight:600}
 select,input[type=search]{font:16px Inter,system-ui,sans-serif;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:10px;padding:0 12px;height:44px;min-width:150px}
@@ -45,6 +45,7 @@ select:focus-visible,input:focus-visible,button:focus-visible,a:focus-visible{ou
 .chk input{width:20px;height:20px;accent-color:var(--hot)}
 button{font:600 15px Inter,system-ui,sans-serif;height:44px;padding:0 16px;border-radius:10px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
 .count{margin-left:auto;font-family:"Space Grotesk",sans-serif;font-size:18px;align-self:center}
+@media(min-width:701px){.bar{position:sticky;top:0;z-index:5}}
 @media(max-width:700px){.f{flex:1 1 45%}select,input[type=search]{width:100%;min-width:0}.count{margin-left:0;width:100%}}
 </style>
 <div class="bar">
@@ -85,6 +86,7 @@ main{padding:22px 0 48px}
 .go[aria-disabled=true]{opacity:.45;pointer-events:none}
 .ex{font-size:12px;font-weight:600;color:var(--hot)}
 .empty{padding:40px 0;font-size:18px}
+.src{font-size:12px;font-weight:700;border-radius:6px;padding:2px 7px;background:var(--bg);color:var(--soft)}.src.v{background:var(--ok);color:var(--card)}
 .el{font-weight:600}.el.ok{color:var(--ok)}.el.no{color:var(--hot)}.el.q{color:var(--soft)}
 .old{color:var(--hot);font-weight:600}
 </style>
@@ -103,7 +105,7 @@ footer p{margin:0;font-size:14px;color:light-dark(#b8dbe7,#3d5a66)}
 </style>
 <footer>
   <div class="wrap">
-    <div><h3>How a job gets on here</h3><p>A person reads the full posting, checks the duties against the title, and writes down what the ad hides. If a job asks for 3+ years, it is flagged, not hidden.</p></div>
+    <div><h3>How a job gets on here</h3><p>Every morning a script reads the open jobs at Canadian employers, keeps the entry-level ones, and reads each full ad for years, blockers, pay and who can apply. Jobs that ask for 3+ years are flagged, not hidden. Some jobs are then checked by a person and marked Verified.</p></div>
     <div><h3>What "years really asked" means</h3><p>The ad may say "entry level". If the duties or the fine print need two years, the card says two.</p></div>
     <div><h3>Always fresh</h3><p>Jobs not checked in the last 30 days drop off the list on their own. After 14 days a card says it may be closing soon.</p></div>
     <div><h3>On a work permit?</h3><p>Tick "Open to work permits" to hide jobs that need citizenship, PR or a security clearance. "Not stated" jobs stay in, so read those ads closely.</p></div>
@@ -120,7 +122,7 @@ const ELIG={open:["ok","Anyone allowed to work in Canada"],"citizen-pr":["no","C
 const MAXDAYS=30,SOON=14;
 function daysAgo(s){const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||"");if(!m)return 999;const d=new Date(+m[1],m[2]-1,+m[3]),t=new Date();t.setHours(0,0,0,0);return Math.round((t-d)/864e5)}
 function elig(j){const e=ELIG[j.eligibility]||ELIG.unstated;return `<span class="el ${e[0]}">${e[1]}</span>`}
-function age(j){const n=daysAgo(j.checked);const t=n<=0?"Checked today":n===1?"Checked yesterday":"Checked "+n+" days ago";return n>SOON?`${t} · <span class="old">May be closing soon</span>`:t}
+function age(j){const n=daysAgo(j.checked);const t=n<=0?"checked today":n===1?"checked yesterday":"checked "+n+" days ago";return n>SOON?`${t} · <span class="old">May be closing soon</span>`:t}
 let jobs=[];
 
 const money=n=>"$"+Number(n).toLocaleString("en-CA");
@@ -130,19 +132,19 @@ function pay(j){
   return esc(r)+" / "+esc(j.pay_unit||"year");
 }
 function card(j){
-  const yrs=Number(j.true_years)||0;
+  const known=j.true_years!=null&&j.true_years!=="";const yrs=Number(j.true_years)||0;
   const bl=(j.blockers||[]).length?'<div class="bl">'+j.blockers.map(b=>"<span>"+esc(b)+"</span>").join("")+"</div>":'<span class="none">None found</span>';
   const link=/^https?:\/\//.test(j.url||"");
   return `<article class="job">
     <div class="top"><div><h2>${esc(j.title)}</h2><div class="co">${esc(j.company)} · ${esc(j.city)}, ${esc(j.province)}</div></div><span class="tag">${esc(j.work)}</span></div>
     <dl class="hide">
-      <dt>Years really asked</dt><dd><span class="yrs${yrs>=2?" up":""}">${yrs===0?"None":yrs+(yrs===1?" year":" years")}</span><br><span class="ad">Ad says: ${esc(j.ad_says)}</span></dd>
+      <dt>Years really asked</dt><dd><span class="yrs${known&&yrs>=2?" up":""}">${!known?"Not stated":yrs===0?"None":yrs+(yrs===1?" year":" years")}</span><br><span class="ad">Ad says: ${esc(j.ad_says)}</span></dd>
       <dt>Blockers</dt><dd>${bl}</dd>
       <dt>Pay</dt><dd>${pay(j)}</dd>
       <dt>Who can apply</dt><dd>${elig(j)}</dd>
     </dl>
-    <p class="fits"><b>Who it fits:</b> ${esc(j.fits)}</p>
-    <div class="foot"><span>${j.example?'<span class="ex">Example entry</span> · ':""}${age(j)}</span>
+    <p class="fits"><b>${j.source==="verified"?"Who it fits":"Quick read"}:</b> ${esc(j.fits)}</p>
+    <div class="foot"><span>${j.example?'<span class="ex">Example entry</span> · ':""}${j.source==="verified"?'<span class="src v">Verified</span>':'<span class="src">Auto-read</span>'} · ${age(j)}</span>
       <a class="go" ${link?`href="${esc(j.url)}" target="_blank" rel="noopener"`:'aria-disabled="true"'}>${link?"Original posting":"No link yet"}</a></div>
   </article>`;
 }
@@ -167,7 +169,7 @@ fetch("jobs.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   fill(els.role,[...new Set(jobs.map(j=>j.role))].sort());
   fill(els.prov,[...new Set(jobs.map(j=>j.province))].sort(),v=>PROV[v]||v);
   const ex=jobs.filter(j=>j.example).length;
-  $("note").innerHTML="List updated "+esc(d.updated)+"."+(ex?" <b>"+ex+" example entries</b> show how a card works. They are not real postings.":"");
+  $("note").innerHTML="List updated "+esc(d.updated)+". <b>Auto-read</b> cards were read by a script from the company's own posting, so check the ad before you apply. <b>Verified</b> cards were read by a person."+(ex?" <b>"+ex+" example entries</b> show how a card works. They are not real postings.":"");
   const stale=jobs.filter(j=>daysAgo(j.checked)>MAXDAYS).length;
   if(stale)$("note").innerHTML+=" "+stale+(stale===1?" job was":" jobs were")+" hidden because "+(stale===1?"it was":"they were")+" last checked over "+MAXDAYS+" days ago.";
   try{const s=JSON.parse(localStorage.getItem("elj-filters")||"{}");for(const k in s){if(!els[k])continue;if(k==="clean"||k==="permit")els[k].checked=!!s[k];else if([...(els[k].options||[{value:s[k]}])].some(o=>o.value===s[k]))els[k].value=s[k]}}catch(e){}

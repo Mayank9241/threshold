@@ -1,46 +1,52 @@
-# Real entry-level jobs in Canada (version 1)
+# Real entry-level jobs in Canada
 
-Two files run the whole site:
+A free job board that shows what each ad hides: the years really asked for, blockers, pay, and who can apply.
 
-- `index.html` is the page: filters, cards, layout.
-- `jobs.json` is the data. You only edit this to add or remove jobs.
+Live site: https://mayank9241.github.io/entry-level-jobs/
 
-## Adding a job
+## How it works
 
-Copy one entry in `jobs.json`, change the fields, and save. Delete the example entries (the ones with `"example": true`) once you have real ones.
+Every morning a GitHub Action runs `scripts/build_jobs.py`. It:
 
-| Field | What to put |
-|---|---|
-| `id` | Any unique short code, like `on-014` |
-| `title`, `company`, `city` | From the posting |
-| `province` | Two-letter code (ON, QC, BC...) or `Canada-wide` |
-| `work` | `remote`, `hybrid` or `on-site` |
-| `role` | Your own role type, like `Design`, `IT support`, `Data`. The filter builds itself from these |
-| `ad_says` | What the ad claims, like "Entry level" |
-| `true_years` | The years the duties really need. 0 means none |
-| `blockers` | A list, like `["French required", "Driver's licence (G)"]`. Empty list `[]` if none |
-| `eligibility` | `open` (any work permit is fine), `citizen-pr`, `clearance`, or `unstated` |
-| `pay_min`, `pay_max` | Numbers. Use `null` if the ad has no pay |
-| `pay_unit` | `year`, `hour`, `year base` |
-| `fits` | One or two plain sentences on who should apply |
-| `url` | The original posting link |
-| `checked` | The date you checked it, like `2026-12-14` |
+1. Reads the open jobs of every company in `companies.json` from their free public job feeds (Greenhouse, Lever, Ashby). No keys, no cost.
+2. Keeps jobs in Canada with an entry-level title, or with no level in the title that ask for 1 year or less. Drops senior, manager, intern and co-op roles, and anything asking 5+ years.
+3. Reads each full ad for years of experience, blockers (French, licence, on-site, quota, shifts, travel), who can apply (work permit, citizens/PR only, clearance) and pay.
+4. Adds your hand-checked jobs from `verified.json` on top, marked Verified.
+5. Writes `jobs.json`, which the page loads.
 
-Also update `"updated"` at the top of the file.
+You can also run it by hand: Actions tab, "Update jobs", Run workflow.
 
-Freshness: a job disappears from the site 30 days after its `checked` date, and shows "May be closing soon" after 14 days. To keep a job up, check the posting is still open and change its `checked` date to today. To change the limits, edit `MAXDAYS` and `SOON` near the top of the script in `index.html`.
+## Files
 
-If the page shows "Could not load jobs.json", the file probably has a typo, like a missing comma. Paste it into jsonlint.com to find it.
+| File | What it is | Do you edit it? |
+|---|---|---|
+| `index.html` | The page | Rarely |
+| `jobs.json` | All jobs, rebuilt every morning | No, it gets overwritten |
+| `verified.json` | Jobs you checked by hand | Yes |
+| `companies.json` | Companies the script reads | Yes, to add more |
+| `scripts/build_jobs.py` | The script | No |
+| `.github/workflows/update-jobs.yml` | The daily schedule | No |
 
-## Free hosting on GitHub Pages
+## Adding a company
 
-1. Make a free GitHub account and create a new public repository.
-2. Upload `index.html` and `jobs.json` (Add file, Upload files).
-3. Go to Settings, then Pages. Under "Branch", pick `main` and `/ (root)`, then Save.
-4. After a minute the site is live at `https://YOUR-NAME.github.io/REPO-NAME/`.
+Find the company's careers page. If its job links go to `boards.greenhouse.io/NAME`, `jobs.lever.co/NAME` or `jobs.ashbyhq.com/NAME`, add a line to `companies.json`:
 
-To add jobs later, edit `jobs.json` right on GitHub (the pencil icon) and commit. The site updates in about a minute.
+```json
+{"ats": "greenhouse", "slug": "NAME", "name": "Company Name"},
+```
 
-Netlify and Cloudflare Pages also work for free: drag the folder onto their deploy page.
+Use `greenhouse`, `lever` or `ashby` for `ats`.
 
-Note: opening `index.html` by double-clicking it will not load the jobs, because browsers block reading local files. Use GitHub Pages, or run `python3 -m http.server` in the folder and open `localhost:8000`.
+## Verifying a job by hand
+
+Copy the job's entry from `jobs.json` into `verified.json` (which is a list, so keep the `[` and `]`). Then fix anything the script got wrong, rewrite `fits` in your own words, and set `checked` to today's date. Verified jobs stay on the site for 30 days from `checked`. To keep one up longer, check it is still open and update the date.
+
+Fields: `title`, `company`, `city`, `province` (ON, QC, BC... or Canada-wide), `work` (remote, hybrid, on-site), `role`, `ad_says`, `true_years` (a number, or null if the ad doesn't say), `blockers` (a list), `eligibility` (open, citizen-pr, clearance, unstated), `pay_min`, `pay_max` (numbers or null), `pay_unit` (year or hour), `fits`, `url`, `checked`.
+
+If the site shows "Could not load jobs.json", a file has a typo, usually a missing comma. Paste it into jsonlint.com to find it.
+
+## Limits to know
+
+- The script reads ads with simple rules, so it will sometimes be wrong. That is why cards say Auto-read, and why Verified exists.
+- It only covers companies listed in `companies.json`. Big banks, governments and retailers use other systems and are not included yet.
+- Freshness: Verified jobs hide 30 days after their `checked` date and show "May be closing soon" after 14. Auto-read jobs are re-checked every morning, and a job disappears once the company closes it.
