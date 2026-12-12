@@ -8,7 +8,7 @@ Live site: https://mayank9241.github.io/entry-level-jobs/
 
 Every hour from about 6 am to 10 pm Ottawa time, a GitHub Action runs `scripts/build_jobs.py`, so new jobs show up within about an hour of being posted. It:
 
-1. Reads the open jobs of every company in `companies.json` from their free public job feeds (Greenhouse, Lever, Ashby). No keys, no cost.
+1. Reads the open jobs of every company in `companies.json` from their free public job feeds (Greenhouse, Lever, Ashby, SmartRecruiters, BambooHR, Recruitee, Breezy). No keys, no cost. Full ads that need an extra download are cached between runs in `.cache/`, so each ad is downloaded once.
 2. Keeps jobs in Canada with an entry-level title, or with no level in the title that ask for 2 years or less. Drops senior, intermediate, manager, intern and co-op roles, and anything asking 5+ years.
 3. Reads each full ad for years of experience, blockers (French, licence, on-site, quota, shifts, travel), who can apply (work permit, citizens/PR only, clearance) and pay.
 4. Adds your hand-checked jobs from `verified.json` on top, marked Verified.
@@ -32,13 +32,13 @@ You can also run it by hand: Actions tab, "Update jobs", Run workflow. Tick "Als
 
 ## Adding a company
 
-Find the company's careers page. If its job links go to `boards.greenhouse.io/NAME`, `jobs.lever.co/NAME` or `jobs.ashbyhq.com/NAME`, add a line to `companies.json`:
+Find the company's careers page. If its job links go to `boards.greenhouse.io/NAME`, `jobs.lever.co/NAME`, `jobs.ashbyhq.com/NAME`, `jobs.smartrecruiters.com/NAME`, `NAME.bamboohr.com`, `NAME.recruitee.com` or `NAME.breezy.hr`, add a line to `companies.json`:
 
 ```json
 {"ats": "greenhouse", "slug": "NAME", "name": "Company Name"},
 ```
 
-Use `greenhouse`, `lever` or `ashby` for `ats`.
+Use `greenhouse`, `lever`, `ashby`, `smartrecruiters`, `bamboohr`, `recruitee` or `breezy` for `ats`. For SmartRecruiters the slug is the part after `jobs.smartrecruiters.com/`; for the others it is the part before `.bamboohr.com`, `.recruitee.com` or `.breezy.hr`.
 
 ## Verifying a job by hand
 
@@ -51,5 +51,6 @@ If the site shows "Could not load jobs.json", a file has a typo, usually a missi
 ## Limits to know
 
 - The script reads ads with simple rules, so it will sometimes be wrong. That is why cards say Auto-read, and why Verified exists.
-- It only covers companies listed in `companies.json`. Big banks, governments and retailers use other systems and are not included yet.
+- It only covers companies listed in `companies.json`. Employers on Workday, SAP SuccessFactors, Taleo or their own websites (most banks, telecoms, governments and big retailers) are not included: those systems have no free public feed. Workable is also left out for now because it rate-limits.
+- Postings open for more than a year are dropped, since those are usually always-open listings rather than real openings.
 - Freshness: Verified jobs hide 30 days after their `checked` date and show "May be closing soon" after 14. Auto-read jobs are re-checked every hour, and a job disappears once the company closes it.

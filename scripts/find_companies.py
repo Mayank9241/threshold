@@ -1,7 +1,8 @@
 """Find new companies for companies.json.
 
 Reads public new-grad and internship lists on GitHub (SimplifyJobs), collects
-every Greenhouse, Lever and Ashby job board they link to, and adds any board
+every Greenhouse, Lever, Ashby, SmartRecruiters, BambooHR, Recruitee and Breezy
+job board they link to, and adds any board
 with 3 or more jobs in Canada that is not in companies.json yet.
 Standard library only. Run: python scripts/find_companies.py
 """
@@ -17,15 +18,16 @@ LISTS = [
     "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json",
     "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/.github/scripts/listings.json",
 ]
-BOARD = re.compile(r"(?:boards|job-boards)\.greenhouse\.io/([A-Za-z0-9_-]+)|jobs\.lever\.co/([A-Za-z0-9_.-]+)|jobs\.ashbyhq\.com/([A-Za-z0-9_.%-]+)")
+BOARD = re.compile(r"(?:boards|job-boards)\.greenhouse\.io/(?P<greenhouse>[A-Za-z0-9_-]+)|jobs\.lever\.co/(?P<lever>[A-Za-z0-9_.-]+)|jobs\.ashbyhq\.com/(?P<ashby>[A-Za-z0-9_.%-]+)"
+                   r"|(?:jobs|careers)\.smartrecruiters\.com/(?P<smartrecruiters>[A-Za-z0-9_-]+)|(?P<bamboohr>[A-Za-z0-9-]+)\.bamboohr\.com|(?P<recruitee>[A-Za-z0-9-]+)\.recruitee\.com|(?P<breezy>[A-Za-z0-9-]+)\.breezy\.hr")
 CA = re.compile(r"\bcanada\b|ontario|toronto|ottawa|montr[eé]al|vancouver|calgary|edmonton|waterloo|qu[eé]bec|winnipeg|halifax|british columbia|alberta|saskat|manitoba|nova scotia|new brunswick|kitchener|mississauga|burnaby|markham|,\s*(ON|BC|AB|QC|MB|SK|NS)\b", re.I)
-SKIP = {"embed", "jobs", "v1"}
-BLOCK = ("immiland", "welo")  # not real employers
+SKIP = {"embed", "jobs", "v1", "www", "app", "api"}
+BLOCK = ("immiland", "welo", "infoways", "info-ways", "collabera", "jobsforhumanity", "lifted", "krgtech", "arthurgrand", "encepta", "avnan", "stemxpert", "prosidian")  # staffing agencies and job aggregators, not employers
 
 
 def get(url):
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "entry-level-jobs-canada/1.0"})
+        req = urllib.request.Request(url, headers={"User-Agent": "entry-level-jobs-canada/1.0", "Accept": "application/json"})
         with urllib.request.urlopen(req, timeout=30) as r:
             return json.load(r)
     except Exception:
@@ -40,6 +42,18 @@ def canada_count(ats, slug):
         jobs = get(f"https://api.lever.co/v0/postings/{slug}?mode=json")
         jobs = jobs if isinstance(jobs, list) else []
         locs = [json.dumps(j.get("categories") or {}) for j in jobs]
+    elif ats == "smartrecruiters":
+        return (get(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings?country=ca&limit=1") or {}).get("totalFound") or 0
+    elif ats == "bamboohr":
+        jobs = (get(f"https://{slug}.bamboohr.com/careers/list") or {}).get("result") or []
+        locs = [json.dumps(j.get("location") or {}) + json.dumps(j.get("atsLocation") or {}) for j in jobs]
+    elif ats == "recruitee":
+        jobs = (get(f"https://{slug}.recruitee.com/api/offers/") or {}).get("offers") or []
+        locs = [(j.get("location") or "") + " " + (j.get("country") or "") + json.dumps(j.get("locations") or []) for j in jobs]
+    elif ats == "breezy":
+        jobs = get(f"https://{slug}.breezy.hr/json")
+        jobs = jobs if isinstance(jobs, list) else []
+        locs = [json.dumps(j.get("location") or {}) for j in jobs]
     else:
         jobs = (get(f"https://api.ashbyhq.com/posting-api/job-board/{urllib.parse.quote(slug)}") or {}).get("jobs") or []
         locs = [(j.get("location") or "") + json.dumps(j.get("secondaryLocations") or []) + json.dumps(j.get("address") or {}) for j in jobs]
@@ -56,8 +70,8 @@ def main():
             m = BOARD.search(item.get("url") or "")
             if not m:
                 continue
-            ats = "greenhouse" if m.group(1) else "lever" if m.group(2) else "ashby"
-            slug = urllib.parse.unquote(m.group(1) or m.group(2) or m.group(3))
+            ats = next(k for k, v in m.groupdict().items() if v)
+            slug = urllib.parse.unquote(m.group(ats))
             key = (ats, slug.lower())
             if slug.lower() in SKIP or key in have or any(b in slug.lower() for b in BLOCK):
                 continue
@@ -67,7 +81,7 @@ def main():
     with cf.ThreadPoolExecutor(12) as ex:
         results = ex.map(lambda v: (v, canada_count(v[0], v[1])), found.values())
         for (ats, slug, name), n in results:
-            if n >= 3:
+            if n >= (1 if ats in ("smartrecruiters", "bamboohr", "recruitee", "breezy") else 3):
                 added.append({"ats": ats, "slug": slug, "name": name})
     if added:
         companies += sorted(added, key=lambda c: c["name"].lower())

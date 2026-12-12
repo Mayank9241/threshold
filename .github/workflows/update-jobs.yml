@@ -26,6 +26,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Restore saved job ads
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: job-ads-${{ github.run_id }}
+          restore-keys: job-ads-
       - name: Find new companies (weekly)
         if: github.event.schedule == '43 9 * * 1' || inputs.find_companies
         run: python scripts/find_companies.py

@@ -24,8 +24,25 @@ def get(url):
     with urllib.request.urlopen(req, timeout=40) as r:
         return json.load(r)
 
+def get_text(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "entry-level-jobs-canada/1.0"})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        return r.read().decode("utf-8", "replace")
+
+# Full ads that need one extra request each are cached between runs (.cache/details.json),
+# so each ad is downloaded once, not every hour.
+CACHE_PATH = ROOT / ".cache" / "details.json"
+CACHE, SEEN = {}, set()
+
+def cached(key, fn):
+    SEEN.add(key)
+    if key not in CACHE:
+        CACHE[key] = fn()
+    return CACHE[key]
+
 def strip_html(s):
-    s = html.unescape(s or "")
+    s = re.sub(r"<(script|style|noscript)[^>]*>.*?</\1>", " ", s or "", flags=re.S | re.I)
+    s = html.unescape(s)
     s = re.sub(r"<(br|/p|/li|/h\d|/div)[^>]*>", "\n", s, flags=re.I)
     s = re.sub(r"<[^>]+>", " ", s)
     s = html.unescape(s)
@@ -88,7 +105,107 @@ def from_ashby(c):
             "pay_text": comp if ("CA$" in comp or "CAD" in comp) else "",
         }
 
-FETCH = {"greenhouse": from_greenhouse, "lever": from_lever, "ashby": from_ashby}
+def worth_reading(title):
+    """Cheap title check before spending a request on the full ad."""
+    return bool(title) and not NOT_A_JOB.search(title) and not SENIOR_TITLE.search(title)
+
+def from_smartrecruiters(c):
+    base = f"https://api.smartrecruiters.com/v1/companies/{c['slug']}/postings"
+    offset = 0
+    while True:
+        d = get(f"{base}?country=ca&limit=100&offset={offset}")
+        items = d.get("content") or []
+        for p in items:
+            level = (p.get("experienceLevel") or {}).get("id", "")
+            title = p.get("name") or ""
+            if level in ("mid_senior_level", "director", "executive", "internship") or not worth_reading(title):
+                continue
+            def detail(p=p):
+                x = get(f"{base}/{p['id']}")
+                secs = (x.get("jobAd") or {}).get("sections") or {}
+                text = "\n".join(strip_html((secs.get(k) or {}).get("text", "")) for k in ("jobDescription", "qualifications", "additionalInformation"))
+                return {"text": text, "url": x.get("postingUrl") or ""}
+            dd = cached(f"sr:{c['slug']}:{p['id']}:{p.get('releasedDate', '')}", detail)
+            loc = p.get("location") or {}
+            yield {
+                "title": title,
+                "location": loc.get("fullLocation") or "Canada",
+                "url": dd["url"] or f"https://jobs.smartrecruiters.com/{c['slug']}/{p['id']}",
+                "text": dd["text"],
+                "posted": (p.get("releasedDate") or "")[:10],
+                "remote_flag": "remote" if loc.get("remote") else ("hybrid" if loc.get("hybrid") else "on-site"),
+                "pay_text": "",
+                "level": level,
+            }
+        offset += len(items)
+        if not items or offset >= (d.get("totalFound") or 0) or offset >= 1000:
+            break
+
+BAMBOO_WORK = {"0": "on-site", "1": "remote", "2": "hybrid"}
+
+def from_bamboohr(c):
+    base = f"https://{c['slug']}.bamboohr.com/careers"
+    for j in get(f"{base}/list").get("result") or []:
+        locs = [j.get("location") or {}, j.get("atsLocation") or {}]
+        loc = ", ".join(str(v) for l in locs for v in l.values() if v)
+        title = j.get("jobOpeningName") or ""
+        if not in_canada(loc) or not worth_reading(title):
+            continue
+        def detail(j=j):
+            x = (get(f"{base}/{j['id']}/detail").get("result") or {}).get("jobOpening") or {}
+            return {"text": strip_html(x.get("description", "")), "posted": x.get("datePosted") or "",
+                    "pay": str(x.get("compensation") or ""), "url": x.get("jobOpeningShareUrl") or f"{base}/{j['id']}"}
+        dd = cached(f"bh:{c['slug']}:{j['id']}", detail)
+        yield {
+            "title": title,
+            "location": loc,
+            "url": dd["url"],
+            "text": dd["text"],
+            "posted": dd["posted"][:10],
+            "remote_flag": "remote" if j.get("isRemote") else BAMBOO_WORK.get(str(j.get("locationType"))),
+            "pay_text": dd["pay"] if re.search(r"CA\$|CAD|\$", dd["pay"]) else "",
+        }
+
+def from_recruitee(c):
+    for o in get(f"https://{c['slug']}.recruitee.com/api/offers/").get("offers") or []:
+        locs = [o.get("location") or "", o.get("country") or ""]
+        locs += [", ".join(x for x in (l.get("city"), l.get("state_name") or l.get("state"), l.get("country")) if x) for l in o.get("locations") or []]
+        sal = o.get("salary") or {}
+        pay = ""
+        if sal.get("min") and (sal.get("currency") or "CAD") == "CAD":
+            pay = f"${sal['min']}-${sal.get('max') or sal['min']}"
+        yield {
+            "title": o.get("title") or "",
+            "location": " / ".join(x for x in locs if x),
+            "url": o.get("careers_url") or "",
+            "text": strip_html(o.get("description", "")) + "\n" + strip_html(o.get("requirements", "")),
+            "posted": (o.get("published_at") or o.get("created_at") or "")[:10],
+            "remote_flag": "remote" if o.get("remote") else ("hybrid" if o.get("hybrid") else ("on-site" if o.get("on_site") else None)),
+            "pay_text": pay,
+            "level": "entry_level" if o.get("experience_code") == "entry_level" else "",
+        }
+
+def from_breezy(c):
+    d = get(f"https://{c['slug']}.breezy.hr/json")
+    for j in d if isinstance(d, list) else []:
+        l = j.get("location") or {}
+        loc = ", ".join(x for x in (l.get("name"), (l.get("country") or {}).get("name")) if x)
+        title = j.get("name") or ""
+        if not in_canada(loc) or not worth_reading(title) or not j.get("url"):
+            continue
+        text = cached(f"bz:{c['slug']}:{j.get('id')}", lambda j=j: strip_html(get_text(j["url"])))
+        yield {
+            "title": title,
+            "location": loc,
+            "url": j["url"],
+            "text": text,
+            "posted": (j.get("published_date") or "")[:10],
+            "remote_flag": "remote" if l.get("is_remote") else None,
+            "pay_text": j.get("salary") or "",
+        }
+
+FETCH = {"greenhouse": from_greenhouse, "lever": from_lever, "ashby": from_ashby,
+         "smartrecruiters": from_smartrecruiters, "bamboohr": from_bamboohr, "recruitee": from_recruitee, "breezy": from_breezy}
 
 # ---------- Canada and province ----------
 
@@ -134,7 +251,7 @@ SENIOR_TITLE = re.compile(r"\b(senior|sr\.?|intermediate|mid-level|staff|lead|pr
 # kept if the title is not senior and the ad asks for 3 years or less (or does not say).
 TARGET = re.compile(r"implementation|onboarding|adoption specialist|solutions specialist|customer success|client success|success (?:associate|specialist|coordinator)|instructional design|learning (?:designer|experience|specialist|coordinator|consultant|and development)|customer education|training (?:specialist|coordinator|consultant)|\btrainer\b|enablement", re.I)
 NOT_TARGET = re.compile(r"machine learning|training contributor|engineer.{0,4}in.training|\bEIT\b|engineer", re.I)
-NOT_A_JOB = re.compile(r"\b(intern(ship)?|co-?op|student|summer)\b", re.I)
+NOT_A_JOB = re.compile(r"\b(intern(ship)?|co-?op|student|summer|extern(ship)?|stagiaire|stage)\b", re.I)
 
 # ---------- reading the ad ----------
 
@@ -197,7 +314,7 @@ def work_of(flag, loc, text):
         return "remote"
     if re.search(r"\bon-?site\b|in office five days|5 days (?:a|per) week in (?:the )?office", text, re.I):
         return "on-site"
-    return "hybrid"
+    return ""
 
 def eligibility_of(text):
     if re.search(r"security clearance|reliability status|secret clearance|controlled goods", text, re.I):
@@ -233,21 +350,27 @@ ROLES = [
     ("Implementation and onboarding", r"implementation|onboarding|adoption specialist|solutions specialist"),
     ("Customer success", r"customer success|client success|success (associate|specialist|coordinator|manager)"),
     ("Learning and training", r"instructional design|learning (designer|experience|specialist|coordinator|consultant|and development)|customer education|training (specialist|coordinator|consultant)|\btrainer\b|enablement"),
-    ("Sales", r"sales|account specialist|retail advisor|solutions consultant|account executive|business development|\bsdr\b|\bbdr\b|account manager|acquisition"),
-    ("Customer support", r"customer|support coach|support specialist|support associate|client success|client service|client support|success associate|technical support|help ?desk|service desk"),
-    ("Healthcare", r"nurse|pharmac|clinic|health care|physician|therapist"),
-    ("Trades and warehouse", r"vehicle|shuttler|driver|mechanic|parts associate|production associate|warehouse|last mile|vehicle delivery|\bdent\b|paintless|apprentice|field specialist|carpenter|framer|labour|building operator|distribution centre|general associate|quality inspector|shift supervisor|condition report|materials planning|sourcing|traceability|gnss"),
+    ("Sales", r"vente|repr[ée]sentant|dealer|sales|account specialist|retail advisor|solutions consultant|account executive|business development|\bsdr\b|\bbdr\b|account manager|acquisition"),
+    ("Customer support", r"pr[ée]pos[ée]|client[èe]le|baggage|customer|support coach|support specialist|support associate|client success|client service|client support|success associate|technical support|help ?desk|service desk"),
+    ("Healthcare", r"personal support worker|\bpsw\b|medic\b|nurse|pharmac|clinic|health care|physician|therapist"),
+    ("Retail", r"cashier|caissi|grocery|store clerk|retail|sales associate|merchandis|stock associate"),
+    ("Food and hospitality", r"alimentaire|\bcook|chef|cuisin|kitchen|deli\b|food service|server|dishwasher|barista|hospitality|front desk|guest|baker|sandwich|catering|restaurant|\bhost\b"),
+    ("Cleaning and facilities", r"janitor|custodia|clean|housekeep|environmental services|facilit|maintenance|porter|caretaker|camp attendant|entretien"),
+    ("Lab and science", r"quality control|contr[ôo]le qualit|geolog|ecolog|biolog|laborator|laboratoire|\blab\b|assay|microbiolog|chemist|analyst i \(|scientist|technologist|inspector|inspect|sampler|sampling|xrf|\baas\b|metallurg"),
+    ("Engineering", r"surveyor|planner|proc[ée]d[ée]s|ing[ée]nieur|automatisation|automation technician|\beit\b|engineer.in.training|civil|structural|water resources|geotechnical|environmental engineer|mechanical|electrical engineer|process engineer|manufacturing engineer|instrumentation|designer/eit"),
+    ("Manufacturing and production", r"machine operator|\boperator\b|production|assembl|manufactur|exp[ée]dition|r[ée]ception|commis|shipping|receiving|packag|forklift|grain|journalier|op[ée]rateur"),
+    ("Trades and warehouse", r"vehicle|shuttler|driver|mechanic|parts associate|production associate|warehouse|last mile|vehicle delivery|\bdent\b|paintless|apprentice|field specialist|carpenter|framer|labour|laborer|millwright|painter|detailer|lot attendant|sorter|field service|pi[eè]ces|helper|aide g[ée]n[ée]rale|material handler|parts|shipper|d[ée]bardeur|manoeuvre|m[ée]canicien|chauffeur|livreur|dispatch|r[ée]partit|driver|escorte|automotive|fumigat|pipefitter|technicien de cour|technician|electrician|plumber|welder|building operator|distribution centre|general associate|quality inspector|shift supervisor|condition report|materials planning|sourcing|traceability|gnss"),
     ("Risk and compliance", r"fraud|risk|credit|compliance|chargeback|screening|transaction monitoring|privacy|securities"),
-    ("Design", r"design|\bux\b|\bui\b|researcher"),
+    ("Design", r"design|\bux\b|\bui\b"),
     ("Data", r"\bdata\b|assurance qualit|linguistic|annotation|analytics|machine learning|\bml\b|\bai\b|scientist"),
-    ("Development", r"engineer|developer|software|devops|\bsre\b|\bqa\b|test|programmer"),
-    ("IT support", r"\bit\b|cyber|security|technician|systems administrator|desktop"),
+    ("Development", r"erp analyst|engineer|developer|software|devops|\bsre\b|\bqa\b|test|programmer"),
+    ("IT support", r"\bit\b|cyber|security|systems administrator|desktop|network|technical support technician"),
     ("Art and animation", r"animat|artist|modeler|rigger|compositor|compositeur|matte|layout|texture|pipeline td|technique de pipeline|creative|vfx|\bfx\b"),
-    ("Consulting and research", r"consult|economic|economist|research|valuation|damages|advisory|capital markets|strategist"),
+    ("Consulting and research", r"recherch|intelligence analyst|conseill|changement|researcher|consult|economic|economist|research|valuation|damages|advisory|capital markets|strategist"),
     ("Legal", r"counsel|legal|paralegal|lawyer|law clerk"),
-    ("Marketing", r"marketing|programmatic|activation|\bgtm\b|content|social media|brand|communications|growth"),
-    ("Finance", r"accounts payable|account(ant|ing)|underwriter|pricing|commission|finance|financial|tax|payroll|audit|treasury|billing"),
-    ("Operations", r"operations|strategy|delivery|resource|logistics|supply|procurement|buyer|coordinator|project"),
+    ("Marketing", r"paid social|marketing|programmatic|activation|\bgtm\b|content|social media|brand|communications|growth"),
+    ("Finance", r"clerk|cash application|financi|co[uû]ts?\b|accounts payable|account(ant|ing)|underwriter|pricing|commission|finance|financial|tax|payroll|audit|treasury|billing"),
+    ("Operations", r"op[ée]rations|approvision|coordonnat|adjoint|gestionnaire de projet|projets?\b|permis|process specialist|gestion de produits|gestion des prix|document generation|operations|strategy|delivery|resource|logistics|supply|procurement|buyer|coordinator|project"),
     ("People and admin", r"recruit|talent|people|\bhr\b|human resources|admin|assistant|business partner|office|legal|paralegal|compliance"),
 ]
 
@@ -286,7 +409,8 @@ def build_company(c):
         loc = raw["location"]
         if not title or not raw["url"] or not in_canada(loc) or NOT_A_JOB.search(title):
             continue
-        entry_title = bool(ENTRY_TITLE.search(title))
+        listed_entry = raw.get("level") == "entry_level"
+        entry_title = bool(ENTRY_TITLE.search(title)) or listed_entry
         senior = bool(SENIOR_TITLE.search(title))
         text = raw["text"]
         yrs = years_asked(text)
@@ -300,6 +424,8 @@ def build_company(c):
             continue
         if yrs is not None and yrs >= 5:
             continue
+        if raw["posted"] and raw["posted"] < (dt.date.today() - dt.timedelta(days=365)).isoformat():
+            continue  # open for over a year: usually an always-open listing, not a real opening
         work = work_of(raw["remote_flag"], loc, text)
         provs = provinces_of(loc)
         province = "Canada-wide" if work == "remote" and (len(provs) != 1 or re.search(r"remote.{0,15}canada|canada.{0,15}remote", loc + " " + text[:3000], re.I)) else (provs[0] if provs else "Canada-wide")
@@ -307,7 +433,7 @@ def build_company(c):
         elig = eligibility_of(text)
         pmin, pmax, unit = pay_of(raw["pay_text"], text)
         jobs.append({
-            "id": f"{c['ats'][:2]}-{c['slug']}-{hashlib.md5(raw['url'].encode()).hexdigest()[:8]}",
+            "id": f"{c['ats'][:3]}-{c['slug']}-{hashlib.md5(raw['url'].encode()).hexdigest()[:8]}",
             "source": "auto",
             "title": title,
             "company": c["name"],
@@ -315,7 +441,7 @@ def build_company(c):
             "province": province,
             "work": work,
             "role": role_of(title),
-            "ad_says": "Entry-level title" if entry_title else "No level in title",
+            "ad_says": ("Entry-level title" if ENTRY_TITLE.search(title) else "Listed as entry level") if entry_title else "No level in title",
             "true_years": yrs,
             "blockers": blockers,
             "eligibility": elig,
@@ -330,6 +456,11 @@ def build_company(c):
     return jobs
 
 def main():
+    if CACHE_PATH.exists():
+        try:
+            CACHE.update(json.loads(CACHE_PATH.read_text()))
+        except Exception:
+            pass
     companies = json.loads((ROOT / "companies.json").read_text())
     auto, failed = [], []
     with cf.ThreadPoolExecutor(8) as ex:
@@ -356,6 +487,8 @@ def main():
     jobs = verified + [j for j in deduped if j["url"] not in vurls]
     if not jobs:
         sys.exit("No jobs found; keeping the old jobs.json")
+    CACHE_PATH.parent.mkdir(exist_ok=True)
+    CACHE_PATH.write_text(json.dumps({k: v for k, v in CACHE.items() if k in SEEN}))
     out = {"updated": TODAY, "jobs": jobs}
     (ROOT / "jobs.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
     print(f"{len(jobs)} jobs ({len(verified)} verified, {len(jobs) - len(verified)} auto) from {len(companies) - len(failed)} companies")

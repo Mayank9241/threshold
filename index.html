@@ -204,7 +204,7 @@ function card(j){
   const [pv,pu]=pay(j);
   const bl=(j.blockers||[]).length?j.blockers.map(b=>`<span class="bad">${esc(b)}</span>`).join(""):'<span class="good">No blockers found</span>';
   return `<article class="job glass">
-    <div class="who"><span class="av" style="background:${hue(j.company)}">${esc(String(j.company||"?").trim().charAt(0).toUpperCase())}</span><div><b>${esc(j.company)}</b><span>${place(j)}</span></div><span class="tag">${esc(j.work)}</span></div>
+    <div class="who"><span class="av" style="background:${hue(j.company)}">${esc(String(j.company||"?").trim().charAt(0).toUpperCase())}</span><div><b>${esc(j.company)}</b><span>${place(j)}</span></div>${j.work?`<span class="tag">${esc(j.work)}</span>`:""}</div>
     <h3>${esc(j.title)}</h3>
     <div class="stats">
       <div class="st"><small>Experience</small>${years(j)[0]}<i>${esc(j.ad_says)}</i></div>
