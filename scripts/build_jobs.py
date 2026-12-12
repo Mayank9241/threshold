@@ -141,22 +141,35 @@ NOT_A_JOB = re.compile(r"\b(intern(ship)?|co-?op|student|summer)\b", re.I)
 NUM = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "ten": 10}
 YEARS = re.compile(r"(\d{1,2}|one|two|three|four|five|six|seven|eight|ten)\s*(?:\+|plus)?\s*(?:(?:-|–|to)\s*\d{1,2}\s*)?\+?\s*(?:years?|yrs?)", re.I)
 
+# "2-4+ years in a software implementation role" or "5+ years designing courses" have no word
+# "experience", so also accept a years figure followed by words that describe work.
+REQ = re.compile(YEARS.pattern + r"[’']?\s+(?:of|in|as|with|within|working|doing|related|relevant|professional|hands-on|direct|progressive|industry|\w+ing)\b", re.I)
+NOT_WORK = re.compile(r"\bago\b|years? (?:of age|old)|anniversar|founded|legacy|for (?:over|more than) \d+ years|over the (?:past|last)|exercise window|per year|a year\b|fiscal year", re.I)
+SOFT = re.compile(r"preferred|nice to have|nice-to-have|bonus|an asset|is a plus|considered a plus", re.I)
+
 def years_asked(text):
     """Years the ad really needs: the largest 'N years' minimum among required lines
-    (requirements stack up). Lines marked preferred or nice-to-have are skipped.
-    None if the ad gives no figure."""
-    best = None
+    (requirements stack up). Lines that only prefer years count only when the ad has no
+    required figure at all. None if the ad gives no figure."""
+    need, nice = [], []
     for sent in re.split(r"(?<=[.;!?\n])\s+", text):
-        if not re.search(r"experience|background|working in|track record", sent, re.I):
+        if NOT_WORK.search(sent) and not REQ.search(sent):
             continue
-        if re.search(r"preferred|nice to have|nice-to-have|bonus|an asset|is a plus|ideally", sent, re.I):
+        if not (re.search(r"experience|background|working in|track record", sent, re.I) or REQ.search(sent)):
             continue
+        soft = bool(SOFT.search(re.sub(r"\([^)]*\)", "", sent)))  # "(Big 4 preferred)" is about the employer, not the years
         for m in YEARS.finditer(sent):
+            if re.match(r"\s*(?:of age|old)", sent[m.end():], re.I):
+                continue
             n = m.group(1).lower()
             n = NUM.get(n) if not n.isdigit() else int(n)
+            if re.search(r"(?:up to|less than|under|no more than)\s*$", sent[:m.start()], re.I):
+                n = 0  # "up to 3 years" is a ceiling, not a minimum
             if n is not None and n <= 15:
-                best = n if best is None else max(best, n)
-    return best
+                (nice if soft else need).append(n)
+    if need:
+        return max(need)
+    return max(nice) if nice else None
 
 BLOCKERS = [
     ("French required", r"\b(bilingual|fluent in french|french (?:is )?(?:required|essential|mandatory)|french and english|english and french|fran[cç]ais)\b"),
@@ -253,9 +266,9 @@ def note_of(yrs, blockers, elig, entry_title):
     elif yrs <= 1:
         bits.append("Asks for about a year. Co-op, part-time or related work should count.")
     elif yrs == 2:
-        bits.append("Says junior but asks for 2 years. Co-op terms and real projects may count.")
+        bits.append(("Says entry level but asks" if entry_title else "Asks") + " for 2 years. Co-op terms and real projects may count.")
     else:
-        bits.append(f"Titled entry level but asks for {yrs} years. Probably not a first job.")
+        bits.append(f"{'Titled entry level but asks' if entry_title else 'Asks'} for {yrs} years. Probably not a first job.")
     if blockers:
         bits.append("Check before you apply: " + ", ".join(blockers) + ".")
     if elig == "citizen-pr":
