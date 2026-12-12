@@ -124,7 +124,7 @@ def city_of(loc):
 # ---------- entry-level filter ----------
 
 ENTRY_TITLE = re.compile(r"\b(junior|jr\.?|entry[- ]level|new grad(uate)?|graduate|early career|associate|apprentice|trainee|level i|analyst i|engineer i|developer i|specialist i)\b|\b(I|1)\s*$", re.I)
-SENIOR_TITLE = re.compile(r"\b(senior|sr\.?|staff|lead|principal|manager|director|head|vp|vice president|chief|architect|expert|distinguished|II|III|IV|2|3|4)\b", re.I)
+SENIOR_TITLE = re.compile(r"\b(senior|sr\.?|intermediate|mid-level|staff|lead|principal|manager|director|head|vp|vice president|chief|architect|expert|distinguished|II|III|IV|2|3|4)\b", re.I)
 NOT_A_JOB = re.compile(r"\b(intern(ship)?|co-?op|student|summer)\b", re.I)
 
 # ---------- reading the ad ----------
@@ -155,6 +155,7 @@ BLOCKERS = [
     ("Sales quota", r"\bquota\b|\bOTE\b|on-target earnings|commission"),
     ("Shift work", r"evening shifts?|night shifts?|overnight|weekend shifts?|rotating shifts?|on-call rotation"),
     ("Travel required", r"travel (?:up to )?\d{2}%|frequent travel|extensive travel"),
+    ("Professional licence", r"nurse practitioner|registered nurse|\bRN\b|\bRPN\b|licensed pharmacist|\bCPA designation|\bP\.?Eng\b|professional engineer licen|licensed (?:insurance|mortgage)|mortgage agent licen|LLQP"),
 ]
 
 def blockers_of(text, work):
@@ -206,17 +207,19 @@ def pay_of(pay_text, text):
     return int(lo), int(hi), "year"
 
 ROLES = [
-    ("Sales", r"sales|account executive|business development|\bsdr\b|\bbdr\b|account manager|acquisition"),
-    ("Customer support", r"customer|support specialist|support associate|client success|client service|client support|success associate|technical support|help ?desk|service desk"),
+    ("Sales", r"sales|account specialist|retail advisor|solutions consultant|account executive|business development|\bsdr\b|\bbdr\b|account manager|acquisition"),
+    ("Customer support", r"customer|support coach|support specialist|support associate|client success|client service|client support|success associate|technical support|help ?desk|service desk"),
+    ("Healthcare", r"nurse|pharmac|clinic|health care|physician|therapist"),
+    ("Automotive and trades", r"vehicle|shuttler|driver|mechanic|parts associate|production associate|warehouse|last mile|delivery|dent|apprentice|field specialist"),
     ("Risk and compliance", r"fraud|risk|credit|compliance|chargeback|screening|transaction monitoring|privacy|securities"),
     ("Design", r"design|\bux\b|\bui\b|researcher"),
     ("Data", r"\bdata\b|annotation|analytics|machine learning|\bml\b|\bai\b|scientist"),
     ("Development", r"engineer|developer|software|devops|\bsre\b|\bqa\b|test|programmer"),
     ("IT support", r"\bit\b|cyber|security|technician|systems administrator|desktop"),
     ("Marketing", r"marketing|content|social media|brand|communications|growth"),
-    ("Finance", r"account(ant|ing)|commission|finance|financial|tax|payroll|audit|treasury|billing"),
+    ("Finance", r"account(ant|ing)|underwriter|pricing|commission|finance|financial|tax|payroll|audit|treasury|billing"),
     ("Operations", r"operations|strategy|delivery|resource|logistics|supply|procurement|buyer|coordinator|project"),
-    ("People and admin", r"recruit|talent|people|\bhr\b|human resources|admin|assistant|office|legal|paralegal|compliance"),
+    ("People and admin", r"recruit|talent|people|\bhr\b|human resources|admin|assistant|business partner|office|legal|paralegal|compliance"),
 ]
 
 def role_of(title):
@@ -260,7 +263,7 @@ def build_company(c):
         yrs = years_asked(text)
         if senior:
             continue
-        if not entry_title and not (yrs is not None and yrs <= 1):
+        if not entry_title and not (yrs is not None and yrs <= 2):
             continue
         if yrs is not None and yrs >= 5:
             continue

@@ -9,7 +9,7 @@ Live site: https://mayank9241.github.io/entry-level-jobs/
 Every morning a GitHub Action runs `scripts/build_jobs.py`. It:
 
 1. Reads the open jobs of every company in `companies.json` from their free public job feeds (Greenhouse, Lever, Ashby). No keys, no cost.
-2. Keeps jobs in Canada with an entry-level title, or with no level in the title that ask for 1 year or less. Drops senior, manager, intern and co-op roles, and anything asking 5+ years.
+2. Keeps jobs in Canada with an entry-level title, or with no level in the title that ask for 2 years or less. Drops senior, intermediate, manager, intern and co-op roles, and anything asking 5+ years.
 3. Reads each full ad for years of experience, blockers (French, licence, on-site, quota, shifts, travel), who can apply (work permit, citizens/PR only, clearance) and pay.
 4. Adds your hand-checked jobs from `verified.json` on top, marked Verified.
 5. Writes `jobs.json`, which the page loads.
