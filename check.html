@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Check a job ad: No Fine Print</title>
+<title>Check a job ad: Threshold</title>
 <meta name="description" content="Paste any job ad and see what it hides: real years of experience asked, blockers like French or Canadian experience, pay, tools and who can apply.">
-<meta name="claude:search" content="A job ad checker from No Fine Print. A person pastes any job posting, from LinkedIn, Indeed or anywhere else, and sees what it really asks: years of experience, blockers such as French, a licence, on-site work or Canadian experience, pay, tools and whether work permit holders can apply. It runs in the browser and looks like a frosted glass phone app.">
+<meta name="claude:search" content="A job ad checker from Threshold. A person pastes any job posting, from LinkedIn, Indeed or anywhere else, and sees what it really asks: years of experience, blockers such as French, a licence, on-site work or Canadian experience, pay, tools and whether work permit holders can apply. It runs in the browser and looks like a frosted glass phone app.">
 <style>
 :root{color-scheme:light;
 --bg:#eef1f8;--card:rgba(255,255,255,.62);--ink:#1d1d1f;--sub:#6e6e73;--line:rgba(60,60,67,.12);
@@ -44,7 +44,7 @@ filter:blur(30px)}
 <header class="hero">
   <div class="wrap">
     <nav class="top" aria-label="Site">
-      <a class="brand" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a8cff"/><stop offset="1" stop-color="#5856d6"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#lg)"/><path d="M16 6.5 22.5 24 16 20.2 9.5 24Z" fill="#fff"/></svg>No Fine Print</a>
+      <a class="brand" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a8cff"/><stop offset="1" stop-color="#5856d6"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#lg)"/><path d="M11.5 23V12.5a4.5 4.5 0 0 1 9 0V23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><path d="M7.5 24.5h17" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>Threshold</a>
       <a href="./">Browse jobs</a>
     </nav>
     <h1>Check a job ad</h1>
@@ -177,7 +177,7 @@ function check(title,text){
   let v;
   if(senior)v=["r","Not entry level","The title says senior, lead or manager level."];
   else if(yr.y==null)v=["s","Years not stated",entryTitle?"The title says entry level, but the ad gives no number. Read the duties to judge the level.":"The ad gives no number of years. Read the duties to judge the level."];
-  else if(yr.y>=3)v=["r","Not entry level",`It asks for ${yr.y} years${entryTitle?" even though the title sounds entry level":""}. This would not be listed on No Fine Print.`];
+  else if(yr.y>=3)v=["r","Not entry level",`It asks for ${yr.y} years${entryTitle?" even though the title sounds entry level":""}. This would not be listed on Threshold.`];
   else if(yr.y===2)v=["o","A stretch","It asks for 2 years. Co-op terms, part-time work and real projects may count, so it can be worth applying."];
   else v=["g",blockers.length?"Entry level, with blockers":"A real first job",yr.y===0?"No experience asked for.":"About a year asked for. Co-op, part-time or related work should count."];
   if(v[0]==="g"&&blockers.length)v[0]="o";

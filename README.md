@@ -1,8 +1,8 @@
-# No Fine Print: entry-level jobs in Canada
+# Threshold: entry-level jobs in Canada
 
 A free job board of jobs in Canada that ask for 2 years of experience or less, showing what each ad hides: the years really asked for, blockers (French, licence, on-site, quota, Canadian experience), pay, tools and who can apply.
 
-Live site: https://mayank9241.github.io/no-fine-print/
+Live site: https://mayank9241.github.io/threshold/
 
 ## How it works
 
