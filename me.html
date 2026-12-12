@@ -71,19 +71,16 @@ details ul{margin:10px 0 0;padding-left:18px;color:var(--sub)}
 <header><div class="wrap"><img src="favicon.svg" alt=""><b>My shortlist</b><a class="back" href="./">All of Threshold ›</a></div></header>
 <main class="wrap">
   <h1>Jobs picked for me</h1>
-  <p class="lede">Implementation, customer success, onboarding and learning roles in Ottawa, the GTA or remote in Canada. French, sales quotas, clearance, ERP-heavy and coding-heavy jobs are already taken out. Updates every hour.</p>
+  <p class="lede">Only jobs where the full ad was read and checked against my resume. Everything else is left out.</p>
 
   <div class="tabs" id="tabs" role="group" aria-label="Show">
-    <button data-t="apply" aria-pressed="true">Should apply<i></i></button>
-    <button data-t="1" aria-pressed="false">Implementation and CS<i></i></button>
-    <button data-t="2" aria-pressed="false">Learning<i></i></button>
-    <button data-t="3" aria-pressed="false">Also worth a look<i></i></button>
+    <button data-t="apply" aria-pressed="true">Apply<i></i></button>
+    <button data-t="try" aria-pressed="false">Worth a shot<i></i></button>
     <button data-t="saved" aria-pressed="false">Saved<i></i></button>
     <button data-t="applied" aria-pressed="false">Applied<i></i></button>
   </div>
 
   <div class="bar">
-    <button class="chip" id="fNew" aria-pressed="false">New since last visit</button>
     <button class="chip" id="fOtt" aria-pressed="false">Ottawa only</button>
     <button class="chip" id="fRem" aria-pressed="false">Remote only</button>
     <button class="chip" id="fHid" aria-pressed="false">Show hidden</button>
@@ -115,7 +112,7 @@ let saved=new Set(LS.get("saved",[])),applied=new Set(LS.get("applied",[])),hidd
 const lastVisit=LS.get("visit",null);
 let PICKS={},REVIEWED="";const VL={apply:"Apply",try:"Worth a shot",backup:"Backup",skip:"Skip"},VO={apply:0,try:1,backup:2,skip:4};
 const vrank=j=>{const p=PICKS[j.id];return p?VO[p[0]]:3};
-let tab=LS.get("tab2","apply"),fNew=false,fOtt=false,fRem=false,fHid=false,mine=[],out={};
+let tab=LS.get("tab3","apply"),fNew=false,fOtt=false,fRem=false,fHid=false,mine=[],out={};
 
 function tier(j){const t=j.title||"";
   if(NOPE.test(t)&&!PRIMARY.test(t))return 0;
@@ -170,22 +167,21 @@ function card(j){
 function render(){
   for(const b of $("tabs").children){b.setAttribute("aria-pressed",String(b.dataset.t===tab))}
   const vis=j=>fHid||!hidden.has(j.id);
-  const cnt={apply:0,1:0,2:0,3:0,saved:0,applied:0};
-  for(const j of mine){if(!vis(j))continue;cnt[j.tier]++;if(vrank(j)<3&&!applied.has(j.id))cnt.apply++;if(saved.has(j.id))cnt.saved++;if(applied.has(j.id))cnt.applied++}
+  const cnt={apply:0,try:0,saved:0,applied:0};
+  for(const j of mine){if(!vis(j))continue;const v=(PICKS[j.id]||[])[0];if((v==="apply"||v==="try")&&!applied.has(j.id))cnt[v]++;if(saved.has(j.id))cnt.saved++;if(applied.has(j.id))cnt.applied++}
   for(const b of $("tabs").children)b.querySelector("i").textContent=cnt[b.dataset.t];
-  let list=mine.filter(j=>tab==="apply"?vrank(j)<3&&!applied.has(j.id):tab==="saved"?saved.has(j.id):tab==="applied"?applied.has(j.id):String(j.tier)===tab&&!applied.has(j.id));
+  let list=mine.filter(j=>tab==="saved"?saved.has(j.id):tab==="applied"?applied.has(j.id):(PICKS[j.id]||[])[0]===tab&&!applied.has(j.id));
   list=list.filter(j=>(fHid?hidden.has(j.id):!hidden.has(j.id))&&(!fNew||isNew(j))&&(!fOtt||String(j.city).toLowerCase()==="ottawa")&&(!fRem||j.work==="remote"));
   list.sort((a,b)=>(vrank(a)-vrank(b))||(DREAM.test(b.company)-DREAM.test(a.company))||(isNew(b)-isNew(a))||(daysAgo(a.posted)-daysAgo(b.posted)));
   $("count").textContent=list.length+(list.length===1?" job":" jobs");
-  $("list").innerHTML=list.length?list.map(card).join(""):`<p class="empty">${tab==="saved"?"Nothing saved yet.":tab==="applied"?"Nothing marked as applied yet.":"Nothing here right now. Check back later, it updates every hour."}</p>`;
-  for(const id of["fNew","fOtt","fRem","fHid"])$(id).setAttribute("aria-pressed",String(eval(id)));
+  $("list").innerHTML=list.length?list.map(card).join(""):`<p class="empty">${tab==="saved"?"Nothing saved yet.":tab==="applied"?"Nothing marked as applied yet.":"Nothing here right now. Ask Claude to review the new jobs."}</p>`;
+  for(const id of["fOtt","fRem","fHid"])$(id).setAttribute("aria-pressed",String(eval(id)));
   const un=mine.filter(j=>!PICKS[j.id]&&!hidden.has(j.id)).length;
-  $("note").hidden=tab!=="apply";
-  $("note").textContent="Each ad read in full and checked against your resume on "+REVIEWED+". Apply first, then Worth a shot, then Backup."+(un?" "+un+(un===1?" newer job is":" newer jobs are")+" in the other tabs, not reviewed yet.":"");
-  LS.set("tab2",tab);
+  $("note").hidden=false;
+  $("note").textContent="Each ad read in full and checked against your resume on "+REVIEWED+"."+(un?" "+un+(un===1?" new job is":" new jobs are")+" waiting to be reviewed. Ask Claude to check them.":"");
+  LS.set("tab3",tab);
 }
 $("tabs").onclick=e=>{const b=e.target.closest("button");if(b){tab=b.dataset.t;render()}};
-$("fNew").onclick=()=>{fNew=!fNew;render()};
 $("fOtt").onclick=()=>{fOtt=!fOtt;if(fOtt)fRem=false;render()};
 $("fRem").onclick=()=>{fRem=!fRem;if(fRem)fOtt=false;render()};
 $("fHid").onclick=()=>{fHid=!fHid;render()};
