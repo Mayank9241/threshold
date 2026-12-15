@@ -26,26 +26,26 @@
    130000
   ],
   "Sales|ON": [
-   85000,
-   33,
+   87000,
+   32,
    46000,
    250000
   ],
   "Sales|all": [
-   77000,
-   72,
+   78000,
+   70,
    46000,
    250000
   ],
   "Engineering|BC": [
    109000,
-   5,
+   4,
    68000,
    118000
   ],
   "Engineering|all": [
-   85000,
-   10,
+   80000,
+   9,
    58000,
    118000
   ],
@@ -158,8 +158,8 @@
    125000
   ],
   "Risk and compliance|all": [
-   80000,
-   9,
+   78000,
+   8,
    58000,
    125000
   ],
@@ -199,12 +199,6 @@
    78000,
    110000
   ],
-  "Risk and compliance|Canada-wide": [
-   82000,
-   3,
-   80000,
-   83000
-  ],
   "Operations|Canada-wide": [
    45000,
    9,
@@ -224,8 +218,8 @@
    184000
   ],
   "Sales|Canada-wide": [
-   77000,
-   14,
+   78000,
+   13,
    52000,
    152000
   ],
@@ -2260,33 +2254,6 @@
    "reposted": false
   },
   {
-   "id": "gre-platacard-7ed85ecb",
-   "source": "auto",
-   "title": "Test",
-   "company": "Plata Card",
-   "city": "Remote",
-   "reach": "Worldwide",
-   "province": "Canada-wide",
-   "work": "remote",
-   "role": "Development",
-   "ad_says": "No level in title",
-   "true_years": 1,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for about a year. Co-op, part-time or related work should count.",
-   "url": "https://plata.careers/vacancy/details?id=5183985008&gh_jid=5183985008",
-   "skills": [
-    "Go"
-   ],
-   "posted": "2026-04-10",
-   "checked": "2026-12-15",
-   "first_seen": "2026-12-14",
-   "reposted": false
-  },
-  {
    "id": "ash-joinpogo-580da25a",
    "source": "auto",
    "title": "Insights Consultant",
@@ -3109,36 +3076,6 @@
    "reposted": false
   },
   {
-   "id": "sma-VeoliaEnvironnementSA-f44d9990",
-   "source": "auto",
-   "title": "Customer Fulfillment Representative",
-   "company": "Veolia",
-   "city": "Oakville",
-   "reach": "",
-   "province": "ON",
-   "work": "hybrid",
-   "role": "Customer support",
-   "ad_says": "No level in title",
-   "true_years": 0,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": 23.0,
-   "pay_max": 26.0,
-   "pay_unit": "hour",
-   "fits": "No experience asked for.",
-   "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000161570049-customer-fulfillment-representative",
-   "skills": [
-    "Salesforce",
-    "SAP",
-    "CRM",
-    "ERP"
-   ],
-   "posted": "2026-11-13",
-   "checked": "2026-12-15",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "gre-wppmedia-d1a02db2",
    "source": "auto",
    "title": "Account Executive, OOH",
@@ -3467,6 +3404,39 @@
    "posted": "2026-12-10",
    "checked": "2026-12-15",
    "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "gre-zyngacareers-12c0dcfd",
+   "source": "auto",
+   "title": "Software Developer 1",
+   "company": "Zynga",
+   "city": "Toronto",
+   "reach": "",
+   "province": "ON",
+   "work": "",
+   "role": "Development",
+   "ad_says": "Entry-level title",
+   "true_years": 1,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count.",
+   "url": "https://job-boards.greenhouse.io/zyngacareers/jobs/6240735004",
+   "skills": [
+    "SQL",
+    "Java",
+    "C#",
+    "C++",
+    "Swift",
+    "Kotlin",
+    "AWS"
+   ],
+   "posted": "2026-11-04",
+   "checked": "2026-12-15",
+   "first_seen": "2026-12-15",
    "reposted": false
   },
   {
@@ -3816,7 +3786,7 @@
    "reposted": false
   },
   {
-   "id": "gre-pulse-18a47d99",
+   "id": "gre-pulse-ebaf08f6",
    "source": "auto",
    "title": "Paediatric Occupational Therapist - Surrey",
    "company": "pulse",
@@ -3833,11 +3803,11 @@
    "pay_max": null,
    "pay_unit": "",
    "fits": "No experience asked for.",
-   "url": "https://job-boards.greenhouse.io/pulse/jobs/7528587003",
+   "url": "https://job-boards.greenhouse.io/pulse/jobs/7528599003",
    "skills": [],
    "posted": "2025-12-17",
    "checked": "2026-12-15",
-   "first_seen": "2026-12-14",
+   "first_seen": "2026-12-15",
    "reposted": false
   },
   {
@@ -4507,6 +4477,36 @@
    "posted": "2026-12-09",
    "checked": "2026-12-15",
    "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "gre-cision-c58719b5",
+   "source": "auto",
+   "title": "Bilingual Customer Content Specialist",
+   "company": "Cision",
+   "city": "Remote",
+   "reach": "",
+   "province": "Canada-wide",
+   "work": "remote",
+   "role": "Customer support",
+   "ad_says": "No level in title",
+   "true_years": 1,
+   "blockers": [
+    "Shift work"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Shift work.",
+   "url": "https://job-boards.eu.greenhouse.io/cision/jobs/5072753101",
+   "skills": [
+    "PowerPoint",
+    "Canva"
+   ],
+   "posted": "2026-12-14",
+   "checked": "2026-12-15",
+   "first_seen": "2026-12-15",
    "reposted": false
   },
   {
@@ -8800,34 +8800,6 @@
    "reposted": false
   },
   {
-   "id": "lev-evr-2c7425f1",
-   "source": "auto",
-   "title": "Engineer-in-Training, Drill & Blast",
-   "company": "Elk Valley Resources",
-   "city": "Elkford",
-   "reach": "",
-   "province": "BC",
-   "work": "on-site",
-   "role": "Engineering",
-   "ad_says": "No level in title",
-   "true_years": 0,
-   "blockers": [
-    "Professional licence",
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 91300,
-   "pay_max": 126800,
-   "pay_unit": "year",
-   "fits": "No experience asked for. Check before you apply: Professional licence, On-site every day.",
-   "url": "https://jobs.lever.co/evr/5c91732b-046e-4971-b4bc-96fa91f95ca0",
-   "skills": [],
-   "posted": "2026-11-26",
-   "checked": "2026-12-15",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "sma-Eurofins-501710bb",
    "source": "auto",
    "title": "Laboratory Technician (Micro) - Eurofins Experchem Laboratories, Inc.",
@@ -11391,33 +11363,6 @@
    "reposted": false
   },
   {
-   "id": "gre-fleetio-acef011c",
-   "source": "auto",
-   "title": "Associate Customer Support Specialist",
-   "company": "Fleetio",
-   "city": "Remote",
-   "reach": "",
-   "province": "Canada-wide",
-   "work": "remote",
-   "role": "Customer support",
-   "ad_says": "Entry-level title",
-   "true_years": null,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
-   "url": "https://job-boards.greenhouse.io/fleetio/jobs/5308396007",
-   "skills": [
-    "CRM"
-   ],
-   "posted": "2026-11-25",
-   "checked": "2026-12-15",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "bam-flexspring-f3778368",
    "source": "auto",
    "title": "AI Model Training and Deployment Developer - New Grad Opportunity",
@@ -12627,32 +12572,30 @@
    "reposted": false
   },
   {
-   "id": "ash-miovision-74917199",
+   "id": "ash-mistral.ai-6067af64",
    "source": "auto",
-   "title": "Business Development Representative",
-   "company": "Miovision",
-   "city": "Remote",
+   "title": "AI Scientist, Safety",
+   "company": "Mistral AI",
+   "city": "Montreal",
    "reach": "",
-   "province": "Canada-wide",
+   "province": "QC",
    "work": "remote",
-   "role": "Sales",
+   "role": "Lab and science",
    "ad_says": "No level in title",
    "true_years": null,
    "blockers": [],
    "eligibility": "unstated",
-   "pay_min": 55000,
-   "pay_max": 60000,
-   "pay_unit": "year",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
    "fits": "The ad gives no years of experience. Read the duties to judge the level.",
-   "url": "https://jobs.ashbyhq.com/miovision/f12a6c9d-546d-46ed-8b0a-e9a46fd072b1",
+   "url": "https://jobs.ashbyhq.com/mistral.ai/f20d30c4-28bd-445c-bd43-b9ddb65cbb24",
    "skills": [
-    "SQL",
-    "CRM",
-    "B2B"
+    "Python"
    ],
-   "posted": "2026-10-19",
+   "posted": "2026-12-09",
    "checked": "2026-12-15",
-   "first_seen": "2026-12-12",
+   "first_seen": "2026-12-15",
    "reposted": false
   },
   {
@@ -14551,31 +14494,6 @@
     "Salesforce"
    ],
    "posted": "2026-12-09",
-   "checked": "2026-12-15",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "lev-zeneducate-0324ba74",
-   "source": "auto",
-   "title": "Account Coordinator - Ontario",
-   "company": "Zen Educate",
-   "city": "Ontario",
-   "reach": "",
-   "province": "ON",
-   "work": "remote",
-   "role": "Operations",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
-   "url": "https://jobs.lever.co/zeneducate/e49b47f2-7815-40a8-b611-2f33686df967",
-   "skills": [],
-   "posted": "2026-11-26",
    "checked": "2026-12-15",
    "first_seen": "2026-12-12",
    "reposted": false
@@ -16834,7 +16752,7 @@
    "reposted": false
   },
   {
-   "id": "gre-datavant2-d6dba2a5",
+   "id": "gre-datavant2-e8e6c21d",
    "source": "auto",
    "title": "Health Information Specialist I",
    "company": "Datavant",
@@ -16853,11 +16771,11 @@
    "pay_max": null,
    "pay_unit": "",
    "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://www.datavant.com/about/careers/open-roles/job?gh_jid=5477254008",
+   "url": "https://www.datavant.com/about/careers/open-roles/job?gh_jid=5496105008",
    "skills": [],
    "posted": "2026-12-10",
    "checked": "2026-12-15",
-   "first_seen": "2026-12-14",
+   "first_seen": "2026-12-15",
    "reposted": false
   },
   {
@@ -18700,36 +18618,6 @@
    "url": "https://jobs.smartrecruiters.com/JYSKCanada/744000160941779-collegue-aux-ventes",
    "skills": [],
    "posted": "2026-11-10",
-   "checked": "2026-12-15",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "ash-jane-a3bea58c",
-   "source": "auto",
-   "title": "Privacy and Compliance Associate",
-   "company": "Jane",
-   "city": "Canada",
-   "reach": "",
-   "province": "Canada-wide",
-   "work": "remote",
-   "role": "Risk and compliance",
-   "ad_says": "Entry-level title",
-   "true_years": null,
-   "blockers": [
-    "Shift work"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 64000,
-   "pay_max": 96000,
-   "pay_unit": "year",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Shift work.",
-   "url": "https://jobs.ashbyhq.com/jane/fda1ed5d-334f-4e9b-9981-b318e326efd7",
-   "skills": [
-    "Notion",
-    "SaaS"
-   ],
-   "posted": "2026-12-09",
    "checked": "2026-12-15",
    "first_seen": "2026-12-12",
    "reposted": false
@@ -21162,36 +21050,6 @@
    "url": "https://jobs.smartrecruiters.com/SodexoCanadaLtd/744000125911017-coordonnateur-de-bureau-58955001-",
    "skills": [],
    "posted": "2026-05-11",
-   "checked": "2026-12-15",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "ash-solink-d28f55fe",
-   "source": "auto",
-   "title": "Business Development Representative - SMB",
-   "company": "Solink",
-   "city": "Ottawa",
-   "reach": "",
-   "province": "ON",
-   "work": "remote",
-   "role": "Sales",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [
-    "Sales quota"
-   ],
-   "eligibility": "citizen-pr",
-   "pay_min": 68500,
-   "pay_max": 85000,
-   "pay_unit": "year",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Sales quota. Not open to work permit holders.",
-   "url": "https://jobs.ashbyhq.com/solink/40383da3-17ef-4290-b823-633b680859dd",
-   "skills": [
-    "HubSpot",
-    "CRM"
-   ],
-   "posted": "2026-10-28",
    "checked": "2026-12-15",
    "first_seen": "2026-12-12",
    "reposted": false
@@ -24717,6 +24575,34 @@
    "reposted": false
   },
   {
+   "id": "sma-Sia-6d0bc38c",
+   "source": "auto",
+   "title": "Conseiller(ère) junior",
+   "company": "Sia Partners",
+   "city": "Montréal",
+   "reach": "",
+   "province": "QC",
+   "work": "on-site",
+   "role": "Consulting and research",
+   "ad_says": "Entry-level title",
+   "true_years": null,
+   "blockers": [
+    "French required",
+    "On-site every day"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: French required, On-site every day.",
+   "url": "https://jobs.smartrecruiters.com/Sia/744000167231564-conseiller-ere-junior",
+   "skills": [],
+   "posted": "2026-12-15",
+   "checked": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "reposted": false
+  },
+  {
    "id": "sma-SikaAG-41d659b4",
    "source": "auto",
    "title": "Analyste d'Opérations",
@@ -26696,6 +26582,66 @@
    "reposted": false
   },
   {
+   "id": "ash-ashby-697d6f12",
+   "source": "auto",
+   "title": "Startup Account Executive - Americas (East)",
+   "company": "Ashby",
+   "city": "Remote",
+   "reach": "",
+   "province": "Canada-wide",
+   "work": "remote",
+   "role": "Sales",
+   "ad_says": "No level in title",
+   "true_years": 2,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for 2 years. Co-op terms and real projects may count.",
+   "url": "https://jobs.ashbyhq.com/Ashby/0a7a0535-6c37-4905-bc23-d523dceb8797",
+   "skills": [
+    "Notion",
+    "Snowflake",
+    "CRM",
+    "SaaS"
+   ],
+   "posted": "2026-12-15",
+   "checked": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "reposted": false
+  },
+  {
+   "id": "ash-ashby-c66560fa",
+   "source": "auto",
+   "title": "Startup Account Executive - Americas (West)",
+   "company": "Ashby",
+   "city": "Remote",
+   "reach": "",
+   "province": "Canada-wide",
+   "work": "remote",
+   "role": "Sales",
+   "ad_says": "No level in title",
+   "true_years": 2,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for 2 years. Co-op terms and real projects may count.",
+   "url": "https://jobs.ashbyhq.com/Ashby/aeab359a-8cb5-4bcc-8cc0-1b521f99ea12",
+   "skills": [
+    "Notion",
+    "Snowflake",
+    "CRM",
+    "SaaS"
+   ],
+   "posted": "2026-12-15",
+   "checked": "2026-12-15",
+   "first_seen": "2026-12-15",
+   "reposted": false
+  },
+  {
    "id": "gre-atomiccartoons-256b058c",
    "source": "auto",
    "title": "CG Storyboard Artist",
@@ -27061,39 +27007,6 @@
    "url": "https://www.bursonglobal.com/careers/jobs?gh_jid=5367650008",
    "skills": [],
    "posted": "2026-07-22",
-   "checked": "2026-12-15",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "gre-immersive-9ae92482",
-   "source": "auto",
-   "title": "AI Workflow Specialist",
-   "company": "CGS Immersive",
-   "city": "Canada",
-   "reach": "",
-   "province": "Canada-wide",
-   "work": "",
-   "role": "Data",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count.",
-   "url": "https://job-boards.greenhouse.io/immersive/jobs/5495237008",
-   "skills": [
-    "Salesforce",
-    "HubSpot",
-    "Python",
-    "JavaScript",
-    "APIs",
-    "CRM",
-    "B2B"
-   ],
-   "posted": "2026-11-26",
    "checked": "2026-12-15",
    "first_seen": "2026-12-12",
    "reposted": false
@@ -29414,94 +29327,6 @@
    "reposted": false
   },
   {
-   "id": "lev-pigment-eb10a315",
-   "source": "auto",
-   "title": "AI Deployment Strategist",
-   "company": "Pigment",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "remote",
-   "role": "Data",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count.",
-   "url": "https://jobs.lever.co/pigment/27d0415e-b9fe-446f-bf45-aa95c660b0a8",
-   "skills": [
-    "SQL",
-    "Python",
-    "Snowflake",
-    "APIs",
-    "SaaS"
-   ],
-   "posted": "2026-06-08",
-   "checked": "2026-12-15",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "lev-pigment-947d0b42",
-   "source": "auto",
-   "title": "Mid Market Account Executive",
-   "company": "Pigment",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "hybrid",
-   "role": "Sales",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count.",
-   "url": "https://jobs.lever.co/pigment/3ce95d71-0891-4a00-84b5-b8d1ecb87bfa",
-   "skills": [
-    "Salesforce",
-    "Snowflake",
-    "SaaS"
-   ],
-   "posted": "2026-11-13",
-   "checked": "2026-12-15",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "lev-pigment-a190ca5e",
-   "source": "auto",
-   "title": "Product Support Specialist",
-   "company": "Pigment",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "hybrid",
-   "role": "Customer support",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count.",
-   "url": "https://jobs.lever.co/pigment/c25dcd38-af0a-45af-8d98-120a18abdd30",
-   "skills": [
-    "Snowflake",
-    "SaaS"
-   ],
-   "posted": "2026-07-22",
-   "checked": "2026-12-15",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "gre-planetlabs-ea2eecb2",
    "source": "auto",
    "title": "Software Engineer, Missions Software",
@@ -29531,33 +29356,6 @@
     "Linux"
    ],
    "posted": "2026-12-03",
-   "checked": "2026-12-15",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "gre-platacard-972d1828",
-   "source": "auto",
-   "title": "Product Designer Junior+",
-   "company": "Plata Card",
-   "city": "Remote",
-   "reach": "Worldwide",
-   "province": "Canada-wide",
-   "work": "remote",
-   "role": "Design",
-   "ad_says": "Entry-level title",
-   "true_years": 2,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Says entry level but asks for 2 years. Co-op terms and real projects may count.",
-   "url": "https://plata.careers/vacancy/details?id=5365489008&gh_jid=5365489008",
-   "skills": [
-    "Figma"
-   ],
-   "posted": "2026-07-24",
    "checked": "2026-12-15",
    "first_seen": "2026-12-12",
    "reposted": false
@@ -39351,38 +39149,6 @@
     "Forklift"
    ],
    "posted": "2026-10-22",
-   "checked": "2026-12-15",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "lev-pigment-b458e9eb",
-   "source": "auto",
-   "title": "Business Development Representative",
-   "company": "Pigment",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Sales",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [
-    "Sales quota",
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: Sales quota, On-site every day.",
-   "url": "https://jobs.lever.co/pigment/52a58bf3-9d9b-46fe-ac7d-f86a3c42ef02",
-   "skills": [
-    "Salesforce",
-    "Snowflake",
-    "SaaS"
-   ],
-   "posted": "2026-06-16",
    "checked": "2026-12-15",
    "first_seen": "2026-12-12",
    "reposted": false
