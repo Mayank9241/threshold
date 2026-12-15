@@ -1549,5 +1549,11 @@
   {"ats": "lever", "slug": "wepclinical", "name": "WEP Clinical"},
   {"ats": "lever", "slug": "zeeco", "name": "Zeeco"},
   {"ats": "lever", "slug": "zensurance", "name": "Zensurance"},
-  {"ats": "lever", "slug": "zimperium", "name": "Zimperium"}
+  {"ats": "lever", "slug": "zimperium", "name": "Zimperium"},
+  {"ats": "ashby", "slug": "binance.us", "name": "Binance"},
+  {"ats": "bamboohr", "slug": "geekplus", "name": "Geek+"},
+  {"ats": "ashby", "slug": "illumio", "name": "Illumio"},
+  {"ats": "ashby", "slug": "Superhuman Platform Inc", "name": "Superhuman"},
+  {"ats": "ashby", "slug": "the browser company", "name": "The Browser Company"},
+  {"ats": "bamboohr", "slug": "xtractone", "name": "Xtract One"}
 ]
