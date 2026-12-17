@@ -8,8 +8,8 @@
    115000
   ],
   "Customer support|all": [
-   66000,
-   16,
+   62000,
+   17,
    40000,
    230000
   ],
@@ -27,13 +27,13 @@
   ],
   "Sales|ON": [
    90000,
-   31,
+   30,
    46000,
    250000
   ],
   "Sales|all": [
    80000,
-   69,
+   68,
    46000,
    250000
   ],
@@ -68,14 +68,14 @@
    125000
   ],
   "Operations|ON": [
-   64000,
-   26,
+   65000,
+   25,
    48000,
    108000
   ],
   "Operations|all": [
-   63000,
-   46,
+   62000,
+   45,
    45000,
    108000
   ],
@@ -128,9 +128,9 @@
    225000
   ],
   "Customer support|ON": [
-   74000,
-   8,
-   58000,
+   70000,
+   9,
+   51000,
    230000
   ],
   "Development|QC": [
@@ -140,7 +140,7 @@
    85000
   ],
   "Operations|BC": [
-   75000,
+   74000,
    7,
    50000,
    92000
@@ -334,62 +334,6 @@
    "posted": "2026-11-23",
    "checked": "2026-12-17",
    "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "sma-AECOM2-5afd08c3",
-   "source": "auto",
-   "title": "Geoscientist",
-   "company": "AECOM",
-   "city": "Burnaby",
-   "reach": "",
-   "province": "BC",
-   "work": "hybrid",
-   "role": "Lab and science",
-   "ad_says": "No level in title",
-   "true_years": 0,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "No experience asked for.",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000145777669-geoscientist",
-   "skills": [
-    "Excel",
-    "Word",
-    "GIS"
-   ],
-   "posted": "2026-08-26",
-   "checked": "2026-12-17",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "lev-aipconnect-05f5719a",
-   "source": "auto",
-   "title": "Staffing Coordinator",
-   "company": "AIP Connect",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "hybrid",
-   "role": "Operations",
-   "ad_says": "No level in title",
-   "true_years": 1,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for about a year. Co-op, part-time or related work should count.",
-   "url": "https://jobs.lever.co/aipconnect/f62d589e-2826-4692-a24d-2c3c433ff7c1",
-   "skills": [
-    "Excel"
-   ],
-   "posted": "2026-12-15",
-   "checked": "2026-12-17",
-   "first_seen": "2026-12-16",
    "reposted": false
   },
   {
@@ -1337,6 +1281,37 @@
    "reposted": false
   },
   {
+   "id": "gre-globalrelay-69966679",
+   "source": "auto",
+   "title": "Support Specialist, Technical Support - L1",
+   "company": "Global Relay",
+   "city": "Vancouver",
+   "reach": "",
+   "province": "BC",
+   "work": "",
+   "role": "Customer support",
+   "ad_says": "No level in title",
+   "true_years": 1,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count.",
+   "url": "https://www.globalrelay.com/careers/jobs?gh_jid=6299045004",
+   "skills": [
+    "Office 365",
+    "Jira",
+    "Salesforce",
+    "SQL",
+    "PMP"
+   ],
+   "posted": "2026-12-17",
+   "checked": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "reposted": false
+  },
+  {
    "id": "ash-goodstack-c38cec64",
    "source": "auto",
    "title": "Grant Operations Administrator",
@@ -1636,34 +1611,6 @@
     "CRM"
    ],
    "posted": "2026-12-04",
-   "checked": "2026-12-17",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "sma-Klick1-c90167e5",
-   "source": "auto",
-   "title": "Media Operations Coordinator",
-   "company": "Klick",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "hybrid",
-   "role": "Operations",
-   "ad_says": "Listed as entry level",
-   "true_years": 0,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": 50000,
-   "pay_max": 60000,
-   "pay_unit": "year",
-   "fits": "No experience asked for.",
-   "url": "https://jobs.smartrecruiters.com/Klick1/744000163762829-media-operations-coordinator",
-   "skills": [
-    "Excel",
-    "Google Sheets"
-   ],
-   "posted": "2026-11-25",
    "checked": "2026-12-17",
    "first_seen": "2026-12-12",
    "reposted": false
@@ -3866,6 +3813,34 @@
    "reposted": false
   },
   {
+   "id": "gre-moneymart-b8b4a5ab",
+   "source": "auto",
+   "title": "Financial Service Representative",
+   "company": "moneymart",
+   "city": "Charlottetown",
+   "reach": "",
+   "province": "PE",
+   "work": "",
+   "role": "Finance",
+   "ad_says": "No level in title",
+   "true_years": 1,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count.",
+   "url": "https://job-boards.greenhouse.io/moneymart/jobs/5513886008",
+   "skills": [
+    "First Aid",
+    "CPR"
+   ],
+   "posted": "2026-12-17",
+   "checked": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "reposted": false
+  },
+  {
    "id": "gre-pulse-ebaf08f6",
    "source": "auto",
    "title": "Paediatric Occupational Therapist - Surrey",
@@ -3945,6 +3920,35 @@
    "posted": "2026-09-04",
    "checked": "2026-12-17",
    "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "lev-aipconnect-05f5719a",
+   "source": "auto",
+   "title": "Staffing Coordinator",
+   "company": "AIP Connect",
+   "city": "Vancouver",
+   "reach": "",
+   "province": "BC",
+   "work": "on-site",
+   "role": "Operations",
+   "ad_says": "No level in title",
+   "true_years": 1,
+   "blockers": [
+    "On-site every day"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: On-site every day.",
+   "url": "https://jobs.lever.co/aipconnect/f62d589e-2826-4692-a24d-2c3c433ff7c1",
+   "skills": [
+    "Excel"
+   ],
+   "posted": "2026-12-15",
+   "checked": "2026-12-17",
+   "first_seen": "2026-12-16",
    "reposted": false
   },
   {
@@ -4087,6 +4091,39 @@
    "posted": "2026-10-21",
    "checked": "2026-12-17",
    "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "lev-arcteryx.com-47c4b31e",
+   "source": "auto",
+   "title": "ReBird Coordinator",
+   "company": "Arc'teryx Equipment",
+   "city": "New Westminster",
+   "reach": "",
+   "province": "BC",
+   "work": "on-site",
+   "role": "Operations",
+   "ad_says": "No level in title",
+   "true_years": 1,
+   "blockers": [
+    "On-site every day"
+   ],
+   "eligibility": "unstated",
+   "pay_min": 52000,
+   "pay_max": 66000,
+   "pay_unit": "year",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: On-site every day.",
+   "url": "https://jobs.lever.co/arcteryx.com/6d6ef9d1-0d33-4e46-8234-bbbe5c3cc7d0",
+   "skills": [
+    "Excel",
+    "Smartsheet",
+    "SAP",
+    "Power BI",
+    "ERP"
+   ],
+   "posted": "2026-12-17",
+   "checked": "2026-12-17",
+   "first_seen": "2026-12-17",
    "reposted": false
   },
   {
@@ -4469,36 +4506,6 @@
    "posted": "2026-12-09",
    "checked": "2026-12-17",
    "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "gre-cision-c58719b5",
-   "source": "auto",
-   "title": "Bilingual Customer Content Specialist",
-   "company": "Cision",
-   "city": "Remote",
-   "reach": "",
-   "province": "Canada-wide",
-   "work": "remote",
-   "role": "Customer support",
-   "ad_says": "No level in title",
-   "true_years": 1,
-   "blockers": [
-    "Shift work"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Shift work.",
-   "url": "https://job-boards.eu.greenhouse.io/cision/jobs/5072753101",
-   "skills": [
-    "PowerPoint",
-    "Canva"
-   ],
-   "posted": "2026-12-14",
-   "checked": "2026-12-17",
-   "first_seen": "2026-12-15",
    "reposted": false
   },
   {
@@ -5081,36 +5088,6 @@
     "Power BI"
    ],
    "posted": "2026-12-09",
-   "checked": "2026-12-17",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "lev-eqbank-b9c1b191",
-   "source": "auto",
-   "title": "Financial Analyst, Accounting Operations",
-   "company": "Equitable Bank",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "hybrid",
-   "role": "Finance",
-   "ad_says": "No level in title",
-   "true_years": 1,
-   "blockers": [
-    "Professional licence"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Professional licence.",
-   "url": "https://jobs.lever.co/eqbank/0232b855-6577-44b7-b946-59a2aa3e6276",
-   "skills": [
-    "Excel",
-    "SAP"
-   ],
-   "posted": "2026-12-08",
    "checked": "2026-12-17",
    "first_seen": "2026-12-12",
    "reposted": false
@@ -5793,6 +5770,33 @@
    "posted": "2026-12-15",
    "checked": "2026-12-17",
    "first_seen": "2026-12-16",
+   "reposted": false
+  },
+  {
+   "id": "gre-hellofresh-66c3cefc",
+   "source": "auto",
+   "title": "Health and Safety Administrator",
+   "company": "HelloFresh",
+   "city": "Mississauga",
+   "reach": "",
+   "province": "ON",
+   "work": "",
+   "role": "People and admin",
+   "ad_says": "No level in title",
+   "true_years": 1,
+   "blockers": [
+    "Shift work"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Shift work.",
+   "url": "https://careers.hellofresh.com/global/en/job/8498599?gh_jid=8498599",
+   "skills": [],
+   "posted": "2026-12-17",
+   "checked": "2026-12-17",
+   "first_seen": "2026-12-17",
    "reposted": false
   },
   {
@@ -7601,7 +7605,7 @@
    "reposted": false
   },
   {
-   "id": "gre-tailscale-39fc4631",
+   "id": "gre-tailscale-df6177db",
    "source": "auto",
    "title": "Partner Development Specialist",
    "company": "Tailscale",
@@ -7620,7 +7624,7 @@
    "pay_max": null,
    "pay_unit": "",
    "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
-   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4764869005",
+   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4764861005",
    "skills": [
     "Salesforce",
     "SaaS",
@@ -8770,34 +8774,6 @@
    "reposted": false
   },
   {
-   "id": "sma-FLINTCorp1-2f5642d1",
-   "source": "auto",
-   "title": "Environmental Professional",
-   "company": "FLINTCorp",
-   "city": "Prince George",
-   "reach": "",
-   "province": "BC",
-   "work": "on-site",
-   "role": "Other",
-   "ad_says": "No level in title",
-   "true_years": 1,
-   "blockers": [
-    "Driver's licence",
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 30.32,
-   "pay_max": 42.45,
-   "pay_unit": "hour",
-   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Driver's licence, On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/FLINTCorp1/3743990015971536-environmental-professional",
-   "skills": [],
-   "posted": "2026-10-07",
-   "checked": "2026-12-17",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "bre-gastronomous-technologies-inc-5dcec45f",
    "source": "auto",
    "title": "Junior Sales (Growth) Representative",
@@ -8881,6 +8857,34 @@
    "posted": "2026-12-10",
    "checked": "2026-12-17",
    "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "sma-HaltonHealthcare1-7936af86",
+   "source": "auto",
+   "title": "Registered Nurse — Program Based Float Pool - Critical Care",
+   "company": "Halton Healthcare",
+   "city": "Oakville",
+   "reach": "",
+   "province": "ON",
+   "work": "on-site",
+   "role": "Healthcare",
+   "ad_says": "Listed as entry level",
+   "true_years": 1,
+   "blockers": [
+    "Professional licence",
+    "On-site every day"
+   ],
+   "eligibility": "unstated",
+   "pay_min": 41.15,
+   "pay_max": 58.98,
+   "pay_unit": "hour",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Professional licence, On-site every day.",
+   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017514776-registered-nurse-program-based-float-pool-critical-care",
+   "skills": [],
+   "posted": "2026-12-17",
+   "checked": "2026-12-17",
+   "first_seen": "2026-12-17",
    "reposted": false
   },
   {
@@ -9740,7 +9744,7 @@
    "reposted": false
   },
   {
-   "id": "gre-chargepoint-8531d78e",
+   "id": "gre-chargepoint-d481bf4b",
    "source": "auto",
    "title": "Metro Field Engineer",
    "company": "ChargePoint",
@@ -9761,7 +9765,7 @@
    "pay_max": 40.19,
    "pay_unit": "hour",
    "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Driver's licence, Sales quota, Shift work.",
-   "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970029002",
+   "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970042002",
    "skills": [
     "Salesforce",
     "Zendesk",
@@ -9771,7 +9775,7 @@
    ],
    "posted": "2026-12-02",
    "checked": "2026-12-17",
-   "first_seen": "2026-12-16",
+   "first_seen": "2026-12-17",
    "reposted": false
   },
   {
@@ -12324,35 +12328,6 @@
    "reposted": false
   },
   {
-   "id": "gre-mediabrands-807f2f0c",
-   "source": "auto",
-   "title": "Media Experts - Buyer, Investments",
-   "company": "Mediabrands",
-   "city": "Montréal",
-   "reach": "",
-   "province": "QC",
-   "work": "hybrid",
-   "role": "Operations",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": 45000,
-   "pay_max": 50000,
-   "pay_unit": "year",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
-   "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5148325007",
-   "skills": [
-    "Excel",
-    "PowerPoint",
-    "Word"
-   ],
-   "posted": "2026-06-10",
-   "checked": "2026-12-17",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "gre-mediabrands-81d51001",
    "source": "auto",
    "title": "Media Experts - Buyer, Investments",
@@ -12371,6 +12346,35 @@
    "pay_unit": "year",
    "fits": "The ad gives no years of experience. Read the duties to judge the level.",
    "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5159868007",
+   "skills": [
+    "Excel",
+    "PowerPoint",
+    "Word"
+   ],
+   "posted": "2026-06-10",
+   "checked": "2026-12-17",
+   "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "gre-mediabrands-807f2f0c",
+   "source": "auto",
+   "title": "Media Experts - Buyer, Investments",
+   "company": "Mediabrands",
+   "city": "Montréal",
+   "reach": "",
+   "province": "QC",
+   "work": "hybrid",
+   "role": "Operations",
+   "ad_says": "No level in title",
+   "true_years": null,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": 45000,
+   "pay_max": 50000,
+   "pay_unit": "year",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
+   "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5148325007",
    "skills": [
     "Excel",
     "PowerPoint",
@@ -12506,36 +12510,6 @@
    "url": "https://jobs.ashbyhq.com/NPX/d9ced0fc-c761-4bfa-b8eb-278a30de958a",
    "skills": [],
    "posted": "2026-11-27",
-   "checked": "2026-12-17",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "gre-oldcastlebuildingenvelope-695c225f",
-   "source": "auto",
-   "title": "Customer Service Representative",
-   "company": "OBE",
-   "city": "Calgary",
-   "reach": "",
-   "province": "AB",
-   "work": "",
-   "role": "Customer support",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
-   "url": "https://job-boards.greenhouse.io/oldcastlebuildingenvelope/jobs/4526239009",
-   "skills": [
-    "Excel",
-    "Outlook",
-    "SAP",
-    "ERP"
-   ],
-   "posted": "2026-11-30",
    "checked": "2026-12-17",
    "first_seen": "2026-12-12",
    "reposted": false
@@ -12892,7 +12866,7 @@
    "reposted": false
   },
   {
-   "id": "ash-sailorhealth-910537f1",
+   "id": "ash-sailorhealth-a8d8cfdf",
    "source": "auto",
    "title": "Credentialing Onboarding Specialist (CAQH)",
    "company": "Sailor Health",
@@ -12909,13 +12883,13 @@
    "pay_max": null,
    "pay_unit": "",
    "fits": "The ad gives no years of experience. Read the duties to judge the level.",
-   "url": "https://jobs.ashbyhq.com/sailorhealth/00cabcba-ed9d-42ee-bae0-221e0d2a7f0f",
+   "url": "https://jobs.ashbyhq.com/sailorhealth/28004e05-639d-4372-beb9-11f08566bfee",
    "skills": [
     "Slack"
    ],
-   "posted": "2026-11-10",
+   "posted": "2026-12-17",
    "checked": "2026-12-17",
-   "first_seen": "2026-12-12",
+   "first_seen": "2026-12-17",
    "reposted": false
   },
   {
@@ -13152,7 +13126,7 @@
    "reposted": false
   },
   {
-   "id": "ash-sailorhealth-477c4bae",
+   "id": "ash-sailorhealth-e19e7cf8",
    "source": "auto",
    "title": "Provider Onboarding Coordinator (Credentialing)",
    "company": "Sailor Health",
@@ -13169,13 +13143,13 @@
    "pay_max": null,
    "pay_unit": "",
    "fits": "The ad gives no years of experience. Read the duties to judge the level.",
-   "url": "https://jobs.ashbyhq.com/sailorhealth/fdc80007-654f-4bf4-ba0a-56c205715780",
+   "url": "https://jobs.ashbyhq.com/sailorhealth/f3437098-49bd-497c-bfe0-b57a5be06785",
    "skills": [
     "Slack"
    ],
-   "posted": "2026-11-10",
+   "posted": "2026-12-17",
    "checked": "2026-12-17",
-   "first_seen": "2026-12-12",
+   "first_seen": "2026-12-17",
    "reposted": false
   },
   {
@@ -16674,33 +16648,6 @@
    "reposted": false
   },
   {
-   "id": "bre-destination-auto-group-4029f7a6",
-   "source": "auto",
-   "title": "Auction Buyer - Destination Honda Burnaby",
-   "company": "Destination Auto Group",
-   "city": "Burnaby",
-   "reach": "",
-   "province": "BC",
-   "work": "remote",
-   "role": "Operations",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [
-    "Driver's licence"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 60000,
-   "pay_max": 120000,
-   "pay_unit": "year",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Driver's licence.",
-   "url": "https://destination-auto-group.breezy.hr/p/726c431ec69e-auction-buyer-destination-honda-burnaby",
-   "skills": [],
-   "posted": "2026-12-04",
-   "checked": "2026-12-17",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "sma-Dexterra-30ed4f04",
    "source": "auto",
    "title": "Administrative Assistant",
@@ -17042,35 +16989,6 @@
     "WHMIS"
    ],
    "posted": "2026-09-08",
-   "checked": "2026-12-17",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "sma-Eurofins-0e834b49",
-   "source": "auto",
-   "title": "Microbiology Analyst I - Eurofins BioPharma Product Testing Toronto, Inc.",
-   "company": "Eurofins",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Lab and science",
-   "ad_says": "Entry-level title",
-   "true_years": null,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/Eurofins/744000114139637-microbiology-analyst-i-eurofins-biopharma-product-testing-toronto-inc-",
-   "skills": [
-    "GMP"
-   ],
-   "posted": "2026-03-11",
    "checked": "2026-12-17",
    "first_seen": "2026-12-12",
    "reposted": false
@@ -18599,11 +18517,11 @@
    "reposted": false
   },
   {
-   "id": "sma-JYSKCanada-83e867a7",
+   "id": "sma-JYSKCanada-b9b29ceb",
    "source": "auto",
    "title": "Collègue aux Ventes",
    "company": "JYSKCanada",
-   "city": "Saint-Jérôme",
+   "city": "Granby",
    "reach": "",
    "province": "QC",
    "work": "on-site",
@@ -18618,11 +18536,11 @@
    "pay_max": null,
    "pay_unit": "",
    "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/JYSKCanada/744000160941779-collegue-aux-ventes",
+   "url": "https://jobs.smartrecruiters.com/JYSKCanada/744000166304769-collegue-aux-ventes",
    "skills": [],
-   "posted": "2026-11-10",
+   "posted": "2026-12-09",
    "checked": "2026-12-17",
-   "first_seen": "2026-12-12",
+   "first_seen": "2026-12-17",
    "reposted": false
   },
   {
@@ -21668,35 +21586,6 @@
    "reposted": false
   },
   {
-   "id": "sma-UAPInc-820a3a60",
-   "source": "auto",
-   "title": "Technicien.ne, gestion des prix",
-   "company": "UAP",
-   "city": "Longueuil",
-   "reach": "",
-   "province": "QC",
-   "work": "hybrid",
-   "role": "Operations",
-   "ad_says": "Listed as entry level",
-   "true_years": null,
-   "blockers": [
-    "French required"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: French required.",
-   "url": "https://jobs.smartrecruiters.com/UAPInc/744000159484960-technicien-ne-gestion-des-prix",
-   "skills": [
-    "Excel"
-   ],
-   "posted": "2026-11-03",
-   "checked": "2026-12-17",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "sma-UniversityHealthNetwork-ff2b0624",
    "source": "auto",
    "title": "Administrative Assistant I",
@@ -21951,6 +21840,33 @@
    "posted": "2026-11-13",
    "checked": "2026-12-17",
    "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "sma-UniversityHealthNetwork-49dd5710",
+   "source": "auto",
+   "title": "Physiotherapist",
+   "company": "University Health Network",
+   "city": "Toronto",
+   "reach": "",
+   "province": "ON",
+   "work": "on-site",
+   "role": "Healthcare",
+   "ad_says": "Listed as entry level",
+   "true_years": null,
+   "blockers": [
+    "On-site every day"
+   ],
+   "eligibility": "unstated",
+   "pay_min": 44.47,
+   "pay_max": 55.57,
+   "pay_unit": "hour",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
+   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000167737259-physiotherapist",
+   "skills": [],
+   "posted": "2026-12-17",
+   "checked": "2026-12-17",
+   "first_seen": "2026-12-17",
    "reposted": false
   },
   {
@@ -23577,7 +23493,7 @@
    "source": "auto",
    "title": "Coordonnateur.trice, Opérations et projets – Produits et Technologies | Administrative Coordinator, Operations and Projects – Products and Technology",
    "company": "Cirque du Soleil Entertainment Group",
-   "city": "Montréal",
+   "city": "Montreal",
    "reach": "",
    "province": "QC",
    "work": "on-site",
@@ -23695,6 +23611,36 @@
    "posted": "2026-04-20",
    "checked": "2026-12-17",
    "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "sma-Eurofins-1b70e457",
+   "source": "auto",
+   "title": "Microbiology Analyst I - Eurofins BioPharma Product Testing Toronto, Inc.",
+   "company": "Eurofins",
+   "city": "Toronto",
+   "reach": "",
+   "province": "ON",
+   "work": "on-site",
+   "role": "Lab and science",
+   "ad_says": "Entry-level title",
+   "true_years": null,
+   "blockers": [
+    "Shift work",
+    "On-site every day"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Shift work, On-site every day.",
+   "url": "https://jobs.smartrecruiters.com/Eurofins/744000167735919-microbiology-analyst-i-eurofins-biopharma-product-testing-toronto-inc-",
+   "skills": [
+    "GMP"
+   ],
+   "posted": "2026-12-17",
+   "checked": "2026-12-17",
+   "first_seen": "2026-12-17",
    "reposted": false
   },
   {
@@ -23931,6 +23877,34 @@
    "posted": "2026-11-12",
    "checked": "2026-12-17",
    "first_seen": "2026-12-15",
+   "reposted": false
+  },
+  {
+   "id": "sma-HaltonHealthcare1-02844d39",
+   "source": "auto",
+   "title": "Renal Assistant",
+   "company": "Halton Healthcare",
+   "city": "Oakville",
+   "reach": "",
+   "province": "ON",
+   "work": "on-site",
+   "role": "People and admin",
+   "ad_says": "Listed as entry level",
+   "true_years": null,
+   "blockers": [
+    "Shift work",
+    "On-site every day"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Shift work, On-site every day.",
+   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017514586-renal-assistant",
+   "skills": [],
+   "posted": "2026-12-17",
+   "checked": "2026-12-17",
+   "first_seen": "2026-12-17",
    "reposted": false
   },
   {
@@ -24688,34 +24662,6 @@
    "reposted": false
   },
   {
-   "id": "sma-Sia-6d0bc38c",
-   "source": "auto",
-   "title": "Conseiller(ère) junior",
-   "company": "Sia Partners",
-   "city": "Montréal",
-   "reach": "",
-   "province": "QC",
-   "work": "on-site",
-   "role": "Consulting and research",
-   "ad_says": "Entry-level title",
-   "true_years": null,
-   "blockers": [
-    "French required",
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: French required, On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/Sia/744000167231564-conseiller-ere-junior",
-   "skills": [],
-   "posted": "2026-12-15",
-   "checked": "2026-12-17",
-   "first_seen": "2026-12-15",
-   "reposted": false
-  },
-  {
    "id": "sma-SikaAG-41d659b4",
    "source": "auto",
    "title": "Analyste d'Opérations",
@@ -25354,15 +25300,15 @@
    "reposted": false
   },
   {
-   "id": "sma-UAPInc-a4ca0a61",
+   "id": "sma-UAPInc-6bfd87b7",
    "source": "auto",
-   "title": "Internal Sales Advisor",
+   "title": "Customer Service Clerk",
    "company": "UAP",
    "city": "Mississauga",
    "reach": "",
    "province": "ON",
    "work": "on-site",
-   "role": "Sales",
+   "role": "Customer support",
    "ad_says": "Listed as entry level",
    "true_years": null,
    "blockers": [
@@ -25370,15 +25316,15 @@
     "On-site every day"
    ],
    "eligibility": "unstated",
-   "pay_min": 63700,
-   "pay_max": 79600,
+   "pay_min": 49100,
+   "pay_max": 53300,
    "pay_unit": "year",
    "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: French required, On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/UAPInc/744000165128869-internal-sales-advisor",
+   "url": "https://jobs.smartrecruiters.com/UAPInc/744000167742329--customer-service-clerk",
    "skills": [],
-   "posted": "2026-12-03",
+   "posted": "2026-12-17",
    "checked": "2026-12-17",
-   "first_seen": "2026-12-12",
+   "first_seen": "2026-12-17",
    "reposted": false
   },
   {
@@ -25779,6 +25725,34 @@
    "reposted": false
   },
   {
+   "id": "sma-Videotron-a004ba6f",
+   "source": "auto",
+   "title": "Agent·e de ventes, Fleur de Lys",
+   "company": "Videotron",
+   "city": "Québec",
+   "reach": "",
+   "province": "QC",
+   "work": "on-site",
+   "role": "Sales",
+   "ad_says": "No level in title",
+   "true_years": null,
+   "blockers": [
+    "Sales quota",
+    "On-site every day"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Sales quota, On-site every day.",
+   "url": "https://jobs.smartrecruiters.com/Videotron/744000167749172-agent-e-de-ventes-fleur-de-lys",
+   "skills": [],
+   "posted": "2026-12-17",
+   "checked": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "reposted": false
+  },
+  {
    "id": "sma-Videotron-d44a4318",
    "source": "auto",
    "title": "Agent·e de ventes, Place Laurier",
@@ -25830,34 +25804,6 @@
    "url": "https://jobs.smartrecruiters.com/Videotron/744000123467641-agent-e-de-ventes-place-ste-foy",
    "skills": [],
    "posted": "2026-04-28",
-   "checked": "2026-12-17",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "sma-Videotron-79e1a4ab",
-   "source": "auto",
-   "title": "Agent·e de ventes, Saint-Bruno",
-   "company": "Videotron",
-   "city": "Saint-Bruno-de-Montarville",
-   "reach": "",
-   "province": "QC",
-   "work": "on-site",
-   "role": "Sales",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [
-    "Sales quota",
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Sales quota, On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/Videotron/744000144611029-agent-e-de-ventes-saint-bruno",
-   "skills": [],
-   "posted": "2026-08-20",
    "checked": "2026-12-17",
    "first_seen": "2026-12-12",
    "reposted": false
@@ -25981,6 +25927,64 @@
    "posted": "2026-08-26",
    "checked": "2026-12-17",
    "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "sma-HaltonHealthcare1-6c4b3d3d",
+   "source": "auto",
+   "title": "Registered Practical Nurse - Home Dialysis Assistance Program",
+   "company": "Halton Healthcare",
+   "city": "Oakville",
+   "reach": "",
+   "province": "ON",
+   "work": "on-site",
+   "role": "Healthcare",
+   "ad_says": "Listed as entry level",
+   "true_years": null,
+   "blockers": [
+    "Driver's licence",
+    "Professional licence",
+    "On-site every day"
+   ],
+   "eligibility": "unstated",
+   "pay_min": 36.81,
+   "pay_max": 39.8,
+   "pay_unit": "hour",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Driver's licence, Professional licence, On-site every day.",
+   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017513701-registered-practical-nurse-home-dialysis-assistance-program",
+   "skills": [],
+   "posted": "2026-12-17",
+   "checked": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "reposted": false
+  },
+  {
+   "id": "sma-HaltonHealthcare1-93bb1a0e",
+   "source": "auto",
+   "title": "Registered Practical Nurse - Independent Dialysis",
+   "company": "Halton Healthcare",
+   "city": "Oakville",
+   "reach": "",
+   "province": "ON",
+   "work": "on-site",
+   "role": "Healthcare",
+   "ad_says": "Listed as entry level",
+   "true_years": null,
+   "blockers": [
+    "Driver's licence",
+    "Professional licence",
+    "On-site every day"
+   ],
+   "eligibility": "unstated",
+   "pay_min": 36.81,
+   "pay_max": 39.8,
+   "pay_unit": "hour",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Driver's licence, Professional licence, On-site every day.",
+   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017514526-registered-practical-nurse-independent-dialysis",
+   "skills": [],
+   "posted": "2026-12-17",
+   "checked": "2026-12-17",
+   "first_seen": "2026-12-17",
    "reposted": false
   },
   {
@@ -26266,34 +26270,6 @@
    "posted": "2026-12-16",
    "checked": "2026-12-17",
    "first_seen": "2026-12-16",
-   "reposted": false
-  },
-  {
-   "id": "sma-AECOM2-c0543297",
-   "source": "auto",
-   "title": "Landscape Architecture Designer",
-   "company": "AECOM",
-   "city": "Calgary",
-   "reach": "",
-   "province": "AB",
-   "work": "hybrid",
-   "role": "Design",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count.",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000143145919-landscape-architecture-designer",
-   "skills": [
-    "Revit",
-    "Civil 3D"
-   ],
-   "posted": "2026-08-12",
-   "checked": "2026-12-17",
-   "first_seen": "2026-12-12",
    "reposted": false
   },
   {
@@ -26731,38 +26707,6 @@
     "Git"
    ],
    "posted": "2026-10-21",
-   "checked": "2026-12-17",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "gre-applovin-998d6ad4",
-   "source": "auto",
-   "title": "Growth and CRM Analyst",
-   "company": "AppLovin",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "",
-   "role": "Marketing",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count.",
-   "url": "https://boards.greenhouse.io/applovin/jobs/4728116006?gh_jid=4728116006",
-   "skills": [
-    "Salesforce",
-    "HubSpot",
-    "SQL",
-    "CRM",
-    "SaaS",
-    "B2B"
-   ],
-   "posted": "2026-11-08",
    "checked": "2026-12-17",
    "first_seen": "2026-12-12",
    "reposted": false
@@ -31513,6 +31457,33 @@
    "reposted": false
   },
   {
+   "id": "gre-testlio-dcf143a1",
+   "source": "auto",
+   "title": "Data Quality Analyst, Measurement Operations",
+   "company": "Testlio",
+   "city": "Remote",
+   "reach": "North America",
+   "province": "Canada-wide",
+   "work": "remote",
+   "role": "Data",
+   "ad_says": "No level in title",
+   "true_years": 2,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for 2 years. Co-op terms and real projects may count.",
+   "url": "https://job-boards.greenhouse.io/testlio/jobs/8471257",
+   "skills": [
+    "APIs"
+   ],
+   "posted": "2026-12-17",
+   "checked": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "reposted": false
+  },
+  {
    "id": "ash-voleon-471fa3e7",
    "source": "auto",
    "title": "Software Engineer, FinOps Automation Engineering",
@@ -32912,7 +32883,7 @@
    "reposted": false
   },
   {
-   "id": "bam-armstrongfluidtechnology-6fd1cf99",
+   "id": "bam-armstrongfluidtechnology-d6942de3",
    "source": "auto",
    "title": "Quality Control Inspector - Night Shift",
    "company": "Armstrong Fluid Technology",
@@ -32931,11 +32902,11 @@
    "pay_max": 25.0,
    "pay_unit": "hour",
    "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: On-site every day.",
-   "url": "https://armstrongfluidtechnology.bamboohr.com/careers/859",
+   "url": "https://armstrongfluidtechnology.bamboohr.com/careers/1169",
    "skills": [],
-   "posted": "2026-06-25",
+   "posted": "2026-12-17",
    "checked": "2026-12-17",
-   "first_seen": "2026-12-12",
+   "first_seen": "2026-12-17",
    "reposted": false
   },
   {
@@ -33935,7 +33906,7 @@
    "source": "auto",
    "title": "Conseiller.ère juridique, Droit commercial | Legal Counsel, Commercial Law",
    "company": "Cirque du Soleil Entertainment Group",
-   "city": "Montréal",
+   "city": "Montreal",
    "reach": "",
    "province": "QC",
    "work": "hybrid",
@@ -35106,6 +35077,33 @@
    "reposted": false
   },
   {
+   "id": "sma-HaltonHealthcare1-91a9345a",
+   "source": "auto",
+   "title": "Registered Nurse - Birthing Suite",
+   "company": "Halton Healthcare",
+   "city": "Oakville",
+   "reach": "",
+   "province": "ON",
+   "work": "on-site",
+   "role": "Healthcare",
+   "ad_says": "Listed as entry level",
+   "true_years": 2,
+   "blockers": [
+    "On-site every day"
+   ],
+   "eligibility": "unstated",
+   "pay_min": 41.15,
+   "pay_max": 58.98,
+   "pay_unit": "hour",
+   "fits": "Says entry level but asks for 2 years. Co-op terms and real projects may count. Check before you apply: On-site every day.",
+   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017514226-registered-nurse-birthing-suite",
+   "skills": [],
+   "posted": "2026-12-17",
+   "checked": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "reposted": false
+  },
+  {
    "id": "gre-hellofresh-e749ad76",
    "source": "auto",
    "title": "Product Operations Specialist (Editorial)",
@@ -36160,44 +36158,6 @@
    "reposted": false
   },
   {
-   "id": "gre-questrade-e1c2dbe9",
-   "source": "auto",
-   "title": "Software Engineer",
-   "company": "Questrade",
-   "city": "Calgary",
-   "reach": "",
-   "province": "AB",
-   "work": "hybrid",
-   "role": "Development",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [
-    "Shift work"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 80000,
-   "pay_max": 120000,
-   "pay_unit": "year",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: Shift work.",
-   "url": "https://job-boards.greenhouse.io/questrade/jobs/4487835009",
-   "skills": [
-    "JavaScript",
-    "TypeScript",
-    "React",
-    "Node.js",
-    "APIs",
-    "AWS",
-    "Azure",
-    "GCP",
-    "Kubernetes",
-    "Terraform"
-   ],
-   "posted": "2026-11-13",
-   "checked": "2026-12-17",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "gre-questrade-19eb37fb",
    "source": "auto",
    "title": "Software Engineer",
@@ -36218,6 +36178,44 @@
    "pay_unit": "",
    "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: Shift work.",
    "url": "https://job-boards.greenhouse.io/questrade/jobs/4488185009",
+   "skills": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Node.js",
+    "APIs",
+    "AWS",
+    "Azure",
+    "GCP",
+    "Kubernetes",
+    "Terraform"
+   ],
+   "posted": "2026-11-13",
+   "checked": "2026-12-17",
+   "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "gre-questrade-e1c2dbe9",
+   "source": "auto",
+   "title": "Software Engineer",
+   "company": "Questrade",
+   "city": "Calgary",
+   "reach": "",
+   "province": "AB",
+   "work": "hybrid",
+   "role": "Development",
+   "ad_says": "No level in title",
+   "true_years": 2,
+   "blockers": [
+    "Shift work"
+   ],
+   "eligibility": "unstated",
+   "pay_min": 80000,
+   "pay_max": 120000,
+   "pay_unit": "year",
+   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: Shift work.",
+   "url": "https://job-boards.greenhouse.io/questrade/jobs/4487835009",
    "skills": [
     "JavaScript",
     "TypeScript",
