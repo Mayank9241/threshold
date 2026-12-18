@@ -557,7 +557,7 @@
 "alan|account executive canada|ON": {
 "first": "2026-12-12",
 "last": "2026-12-18",
-"url": "https://jobs.ashbyhq.com/alan/2176f845-de37-4ad6-a464-87a1cd3a3fb7"
+"url": "https://jobs.ashbyhq.com/alan/e360b57d-3577-4e43-8c05-e51a81cd18bf"
 },
 "alayacare|associate people business partner|ON": {
 "first": "2026-12-12",
@@ -1692,7 +1692,7 @@
 "canonical|graduate software engineer open source and linux canonical ubuntu|Canada-wide": {
 "first": "2026-12-12",
 "last": "2026-12-18",
-"url": "https://job-boards.greenhouse.io/canonical/jobs/8379825"
+"url": "https://job-boards.greenhouse.io/canonical/jobs/8456286"
 },
 "canonical|organisational development associate|Canada-wide": {
 "first": "2026-12-12",
@@ -1872,7 +1872,7 @@
 "chargepoint|metro field engineer|Canada-wide": {
 "first": "2026-12-12",
 "last": "2026-12-18",
-"url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970029002"
+"url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970048002"
 },
 "charles river associates (cra)|2027 bachelor s master s graduates cyber forensic technology consulting analyst associate|ON": {
 "first": "2026-12-12",
@@ -3557,7 +3557,7 @@
 "empireroofing|project coordinator roofing projects|ON": {
 "first": "2026-12-12",
 "last": "2026-12-18",
-"url": "https://empireroofing.bamboohr.com/careers/463"
+"url": "https://empireroofing.bamboohr.com/careers/467"
 },
 "emplifi|business development representative north america|ON": {
 "first": "2026-12-12",
@@ -4038,6 +4038,11 @@
 "first": "2026-12-12",
 "last": "2026-12-17",
 "url": "https://jobs.smartrecruiters.com/FLINTCorp1/3743990015971536-environmental-professional"
+},
+"flintcorp|environmental professional|SK": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"url": "https://jobs.smartrecruiters.com/FLINTCorp1/3743990017537196-environmental-professional"
 },
 "flintcorp|field coordinator|AB": {
 "first": "2026-12-12",
@@ -6779,6 +6784,11 @@
 "last": "2026-12-18",
 "url": "https://jobs.lever.co/okanagan/0a678af6-8f3a-4043-8248-af6a3860404f"
 },
+"okaneconsultants|junior consultant geochemistry|SK": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"url": "https://okaneconsultants.bamboohr.com/careers/390"
+},
 "oliver bonacini|bartender o b blue mountain|ON": {
 "first": "2026-12-12",
 "last": "2026-12-12",
@@ -7233,6 +7243,11 @@
 "first": "2026-12-12",
 "last": "2026-12-15",
 "url": "https://plata.careers/vacancy/details?id=5365489008&gh_jid=5365489008"
+},
+"plata card|product security engineer junior|Canada-wide": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"url": "https://plata.careers/vacancy/details?id=5514729008&gh_jid=5514729008"
 },
 "plata card|risk analyst junior junior integrated risk management|Canada-wide": {
 "first": "2026-12-12",
@@ -9544,6 +9559,16 @@
 "last": "2026-12-18",
 "url": "https://jobs.ashbyhq.com/tilthq/19a7abc8-58cf-4867-85de-e7119d4a0d72"
 },
+"toast|hotel franchise account executive|BC": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8500814"
+},
+"toast|hotel franchise account executive|ON": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8500880"
+},
 "toast|software engineer embedded finance|Canada-wide": {
 "first": "2026-12-12",
 "last": "2026-12-18",
@@ -10179,6 +10204,11 @@
 "last": "2026-12-15",
 "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000164947488-marketing-communications-associate"
 },
+"university health network|medical imaging research mri technologist crania and prisma|ON": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000167893659-medical-imaging-research-mri-technologist-crania-and-prisma-"
+},
 "university health network|medical laboratory technologist genetics|ON": {
 "first": "2026-12-12",
 "last": "2026-12-18",
@@ -10306,8 +10336,8 @@
 },
 "university health network|registered massage therapist|ON": {
 "first": "2026-12-12",
-"last": "2026-12-15",
-"url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000164945829-registered-massage-therapist"
+"last": "2026-12-18",
+"url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000167911159-registered-massage-therapist"
 },
 "university health network|registered nurse bariatric program|ON": {
 "first": "2026-12-17",
@@ -10558,6 +10588,11 @@
 "first": "2026-12-17",
 "last": "2026-12-18",
 "url": "https://jobs.smartrecruiters.com/Videotron/744000167749172-agent-e-de-ventes-fleur-de-lys"
+},
+"videotron|agent e de ventes galeries de la capitale|QC": {
+"first": "2026-12-18",
+"last": "2026-12-18",
+"url": "https://jobs.smartrecruiters.com/Videotron/744000167932679-agent-e-de-ventes-galeries-de-la-capitale"
 },
 "videotron|agent e de ventes gatineau|QC": {
 "first": "2026-12-12",
