@@ -13,18 +13,6 @@
    40000,
    230000
   ],
-  "Lab and science|BC": [
-   66000,
-   4,
-   56000,
-   78000
-  ],
-  "Lab and science|all": [
-   78000,
-   9,
-   56000,
-   130000
-  ],
   "Sales|ON": [
    90000,
    29,
@@ -62,20 +50,20 @@
    125000
   ],
   "Finance|all": [
-   66000,
-   18,
+   65000,
+   17,
    52000,
    125000
   ],
   "Operations|ON": [
-   65000,
-   25,
+   64000,
+   24,
    48000,
    108000
   ],
   "Operations|all": [
    62000,
-   45,
+   44,
    45000,
    108000
   ],
@@ -193,12 +181,6 @@
    43000,
    95000
   ],
-  "Finance|Canada-wide": [
-   78000,
-   3,
-   78000,
-   103000
-  ],
   "Operations|Canada-wide": [
    45000,
    9,
@@ -210,6 +192,18 @@
    4,
    82000,
    184000
+  ],
+  "Lab and science|BC": [
+   75000,
+   3,
+   58000,
+   78000
+  ],
+  "Lab and science|all": [
+   84000,
+   8,
+   58000,
+   130000
   ],
   "Sales|Canada-wide": [
    78000,
@@ -386,31 +380,6 @@
     "Civil 3D"
    ],
    "posted": "2026-09-24",
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "gre-abcellera-efe99df4",
-   "source": "auto",
-   "title": "Lab Operations Assistant",
-   "company": "AbCellera",
-   "city": "Vancouver",
-   "reach": "",
-   "province": "BC",
-   "work": "",
-   "role": "Lab and science",
-   "ad_says": "No level in title",
-   "true_years": 1,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": 50000,
-   "pay_max": 61600,
-   "pay_unit": "year",
-   "fits": "Asks for about a year. Co-op, part-time or related work should count.",
-   "url": "https://job-boards.greenhouse.io/abcellera/jobs/8230068003",
-   "skills": [],
-   "posted": "2026-12-09",
    "checked": "2026-12-18",
    "first_seen": "2026-12-12",
    "reposted": false
@@ -3025,9 +2994,9 @@
    "reposted": false
   },
   {
-   "id": "ash-super.com-7f472538",
+   "id": "ash-super.com-1b085bfd",
    "source": "auto",
-   "title": "Corporate Finance Analyst",
+   "title": "Corporate Finance Specialist",
    "company": "Super",
    "city": "Canada",
    "reach": "",
@@ -3038,11 +3007,11 @@
    "true_years": 1,
    "blockers": [],
    "eligibility": "unstated",
-   "pay_min": 85000,
-   "pay_max": 121000,
-   "pay_unit": "year",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
    "fits": "Asks for about a year. Co-op, part-time or related work should count.",
-   "url": "https://jobs.ashbyhq.com/super.com/0d54b561-8dc5-4cc9-ab52-1d4522c4b122",
+   "url": "https://jobs.ashbyhq.com/super.com/133dadb6-440e-4854-9659-67696f0377a5",
    "skills": [
     "Excel",
     "Google Sheets",
@@ -3050,9 +3019,9 @@
     "Looker",
     "Snowflake"
    ],
-   "posted": "2026-12-01",
+   "posted": "2026-12-18",
    "checked": "2026-12-18",
-   "first_seen": "2026-12-12",
+   "first_seen": "2026-12-18",
    "reposted": false
   },
   {
@@ -7786,6 +7755,33 @@
    "reposted": false
   },
   {
+   "id": "sma-UniversityHealthNetwork-8e709963",
+   "source": "auto",
+   "title": "Administrative Assistant I",
+   "company": "University Health Network",
+   "city": "Toronto",
+   "reach": "",
+   "province": "ON",
+   "work": "on-site",
+   "role": "People and admin",
+   "ad_says": "Entry-level title",
+   "true_years": 1,
+   "blockers": [
+    "On-site every day"
+   ],
+   "eligibility": "unstated",
+   "pay_min": 23.66,
+   "pay_max": 29.57,
+   "pay_unit": "hour",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: On-site every day.",
+   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000167297029-administrative-assistant-i",
+   "skills": [],
+   "posted": "2026-12-15",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "reposted": false
+  },
+  {
    "id": "sma-UniversityHealthNetwork-da201530",
    "source": "auto",
    "title": "Clinical Research Analyst",
@@ -8546,6 +8542,37 @@
    "reposted": false
   },
   {
+   "id": "gre-cision-84e4300c",
+   "source": "auto",
+   "title": "Bilingual Customer Content Specialist",
+   "company": "Cision",
+   "city": "Remote",
+   "reach": "",
+   "province": "Canada-wide",
+   "work": "remote",
+   "role": "Customer support",
+   "ad_says": "No level in title",
+   "true_years": 1,
+   "blockers": [
+    "French required",
+    "Shift work"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: French required, Shift work.",
+   "url": "https://job-boards.eu.greenhouse.io/cision/jobs/5082076101",
+   "skills": [
+    "PowerPoint",
+    "Canva"
+   ],
+   "posted": "2026-12-17",
+   "checked": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "reposted": false
+  },
+  {
    "id": "bam-conetec-14c5c8f0",
    "source": "auto",
    "title": "Geotechnical Drill Assistant",
@@ -8804,34 +8831,6 @@
    "posted": "2026-12-15",
    "checked": "2026-12-18",
    "first_seen": "2026-12-16",
-   "reposted": false
-  },
-  {
-   "id": "sma-HaltonHealthcare1-4d7d8d53",
-   "source": "auto",
-   "title": "Registered Nurse - Mental Health Unit 1",
-   "company": "Halton Healthcare",
-   "city": "Oakville",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Healthcare",
-   "ad_says": "Entry-level title",
-   "true_years": 1,
-   "blockers": [
-    "Professional licence",
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 41.15,
-   "pay_max": 58.98,
-   "pay_unit": "hour",
-   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Professional licence, On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017382161-registered-nurse-mental-health-unit-1",
-   "skills": [],
-   "posted": "2026-12-10",
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-12",
    "reposted": false
   },
   {
@@ -16653,33 +16652,6 @@
    "reposted": false
   },
   {
-   "id": "ash-Dominion Dynamics-6bf2d61e",
-   "source": "auto",
-   "title": "Front Office Coordinator",
-   "company": "Dominion Dynamics",
-   "city": "Ottawa",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Operations",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.ashbyhq.com/Dominion%20Dynamics/3b0853a5-6397-4104-88d7-0b8ce4d454aa",
-   "skills": [],
-   "posted": "2026-12-02",
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "ash-Dominion Dynamics-20431191",
    "source": "auto",
    "title": "New Grads and Early Talent- General Interest Form",
@@ -17597,33 +17569,6 @@
    "reposted": false
   },
   {
-   "id": "sma-HaltonHealthcare1-69887501",
-   "source": "auto",
-   "title": "Medical Radiation Technologist - CT/XRAY",
-   "company": "Halton Healthcare",
-   "city": "Oakville",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Lab and science",
-   "ad_says": "Listed as entry level",
-   "true_years": null,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017382507-medical-radiation-technologist-ct-xray",
-   "skills": [],
-   "posted": "2026-12-10",
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "sma-HaltonHealthcare1-4f9be45f",
    "source": "auto",
    "title": "Orthopaedic Technologist",
@@ -17786,7 +17731,7 @@
    "reposted": false
   },
   {
-   "id": "sma-HaltonHealthcare1-bbe5b9f1",
+   "id": "sma-HaltonHealthcare1-6c1d5cbe",
    "source": "auto",
    "title": "Registered Nurse",
    "company": "Halton Healthcare",
@@ -17805,92 +17750,11 @@
    "pay_max": 58.98,
    "pay_unit": "hour",
    "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017371816-registered-nurse",
+   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017517026-registered-nurse",
    "skills": [],
-   "posted": "2026-12-10",
+   "posted": "2026-12-17",
    "checked": "2026-12-18",
-   "first_seen": "2026-12-16",
-   "reposted": false
-  },
-  {
-   "id": "sma-HaltonHealthcare1-941fc3bf",
-   "source": "auto",
-   "title": "Registered Nurse - Operating Room",
-   "company": "Halton Healthcare",
-   "city": "Halton Hills",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Healthcare",
-   "ad_says": "Listed as entry level",
-   "true_years": null,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 41.15,
-   "pay_max": 58.98,
-   "pay_unit": "hour",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017372256-registered-nurse-operating-room",
-   "skills": [],
-   "posted": "2026-12-10",
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "sma-HaltonHealthcare1-394ae505",
-   "source": "auto",
-   "title": "Registered Practical Nurse",
-   "company": "Halton Healthcare",
-   "city": "Halton Hills",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Healthcare",
-   "ad_says": "Listed as entry level",
-   "true_years": null,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017382636-registered-practical-nurse",
-   "skills": [],
-   "posted": "2026-12-10",
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-16",
-   "reposted": false
-  },
-  {
-   "id": "sma-HaltonHealthcare1-963543bd",
-   "source": "auto",
-   "title": "Social Worker",
-   "company": "Halton Healthcare",
-   "city": "Halton Hills",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Other",
-   "ad_says": "Listed as entry level",
-   "true_years": null,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017374096-social-worker",
-   "skills": [],
-   "posted": "2026-12-10",
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-12",
+   "first_seen": "2026-12-18",
    "reposted": false
   },
   {
@@ -21502,37 +21366,6 @@
    "reposted": false
   },
   {
-   "id": "sma-UniversityHealthNetwork-ff2b0624",
-   "source": "auto",
-   "title": "Administrative Assistant I",
-   "company": "University Health Network",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "People and admin",
-   "ad_says": "Entry-level title",
-   "true_years": null,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 23.66,
-   "pay_max": 29.57,
-   "pay_unit": "hour",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000166477404-administrative-assistant-i",
-   "skills": [
-    "Excel",
-    "Outlook",
-    "SharePoint"
-   ],
-   "posted": "2026-12-10",
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "sma-UniversityHealthNetwork-27e59f2e",
    "source": "auto",
    "title": "Clinical Research Coordinator I",
@@ -21558,65 +21391,6 @@
     "PowerPoint",
     "Outlook",
     "GCP"
-   ],
-   "posted": "2026-12-10",
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "sma-UniversityHealthNetwork-b5f68845",
-   "source": "auto",
-   "title": "ECG Technician/Lab Assistant",
-   "company": "University Health Network",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Lab and science",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 34.32,
-   "pay_max": 39.24,
-   "pay_unit": "hour",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000166460911-ecg-technician-lab-assistant",
-   "skills": [],
-   "posted": "2026-12-10",
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "sma-UniversityHealthNetwork-b704d1aa",
-   "source": "auto",
-   "title": "Education Coordinator I",
-   "company": "University Health Network",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Operations",
-   "ad_says": "Entry-level title",
-   "true_years": null,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 58249,
-   "pay_max": 72812,
-   "pay_unit": "year",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000166494009-education-coordinator-i",
-   "skills": [
-    "Excel",
-    "PowerPoint",
-    "Word",
-    "Outlook"
    ],
    "posted": "2026-12-10",
    "checked": "2026-12-18",
@@ -21705,7 +21479,7 @@
    "reposted": false
   },
   {
-   "id": "sma-UniversityHealthNetwork-2c9c66f3",
+   "id": "sma-UniversityHealthNetwork-c9d2b431",
    "source": "auto",
    "title": "Patient Flow Coordinator",
    "company": "University Health Network",
@@ -21724,11 +21498,11 @@
    "pay_max": 29.84,
    "pay_unit": "hour",
    "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000166458597-patient-flow-coordinator",
+   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000167670854-patient-flow-coordinator",
    "skills": [],
-   "posted": "2026-12-10",
+   "posted": "2026-12-17",
    "checked": "2026-12-18",
-   "first_seen": "2026-12-15",
+   "first_seen": "2026-12-18",
    "reposted": false
   },
   {
@@ -21845,7 +21619,7 @@
    "reposted": false
   },
   {
-   "id": "sma-UniversityHealthNetwork-6483115e",
+   "id": "sma-UniversityHealthNetwork-a174e850",
    "source": "auto",
    "title": "Respiratory Therapist",
    "company": "University Health Network",
@@ -21864,11 +21638,11 @@
    "pay_max": 51.56,
    "pay_unit": "hour",
    "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000166517002-respiratory-therapist",
+   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000167423687-respiratory-therapist",
    "skills": [],
-   "posted": "2026-12-10",
+   "posted": "2026-12-16",
    "checked": "2026-12-18",
-   "first_seen": "2026-12-12",
+   "first_seen": "2026-12-18",
    "reposted": false
   },
   {
@@ -25309,36 +25083,6 @@
     "PowerPoint"
    ],
    "posted": "2026-12-11",
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "sma-UniversityHealthNetwork-a3d9f9d1",
-   "source": "auto",
-   "title": "Hemodialysis Assistant - Nephrology",
-   "company": "University Health Network",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "remote",
-   "role": "People and admin",
-   "ad_says": "Listed as entry level",
-   "true_years": null,
-   "blockers": [
-    "Shift work",
-    "Professional licence"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 30.04,
-   "pay_max": 30.97,
-   "pay_unit": "hour",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Shift work, Professional licence.",
-   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000166454494-hemodialysis-assistant-nephrology",
-   "skills": [
-    "CPR"
-   ],
-   "posted": "2026-12-10",
    "checked": "2026-12-18",
    "first_seen": "2026-12-12",
    "reposted": false
@@ -34924,11 +34668,11 @@
    "reposted": false
   },
   {
-   "id": "sma-HaltonHealthcare1-04c263fa",
+   "id": "sma-HaltonHealthcare1-b95990cf",
    "source": "auto",
    "title": "Discharge Planner",
    "company": "Halton Healthcare",
-   "city": "Oakville",
+   "city": "Halton Hills",
    "reach": "",
    "province": "ON",
    "work": "on-site",
@@ -34943,11 +34687,11 @@
    "pay_max": null,
    "pay_unit": "",
    "fits": "Says entry level but asks for 2 years. Co-op terms and real projects may count. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017374166-discharge-planner-",
+   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017517686-discharge-planner-",
    "skills": [],
-   "posted": "2026-12-10",
+   "posted": "2026-12-17",
    "checked": "2026-12-18",
-   "first_seen": "2026-12-12",
+   "first_seen": "2026-12-18",
    "reposted": false
   },
   {
@@ -37656,60 +37400,6 @@
    "reposted": false
   },
   {
-   "id": "sma-UniversityHealthNetwork-1e065dde",
-   "source": "auto",
-   "title": "Pharmacy Technician - Inventory Services",
-   "company": "University Health Network",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Healthcare",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 34.04,
-   "pay_max": 39.24,
-   "pay_unit": "hour",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000166450550-pharmacy-technician-inventory-services",
-   "skills": [],
-   "posted": "2026-12-10",
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "sma-UniversityHealthNetwork-a2a59afa",
-   "source": "auto",
-   "title": "Pharmacy Technician - TW IP",
-   "company": "University Health Network",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Healthcare",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 34.04,
-   "pay_max": 39.24,
-   "pay_unit": "hour",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000166450186-pharmacy-technician-tw-ip",
-   "skills": [],
-   "posted": "2026-12-10",
-   "checked": "2026-12-18",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "sma-UniversityHealthNetwork-54bfcf66",
    "source": "auto",
    "title": "Social Worker - Neurovascular Stroke Unit",
@@ -39165,11 +38855,11 @@
    "reposted": false
   },
   {
-   "id": "sma-HaltonHealthcare1-a190d5bd",
+   "id": "sma-HaltonHealthcare1-096009ac",
    "source": "auto",
-   "title": "Registered Nurse Program Based Float Pool- Medicine",
+   "title": "Registered Practical Nurse",
    "company": "Halton Healthcare",
-   "city": "Halton Hills",
+   "city": "Milton",
    "reach": "",
    "province": "ON",
    "work": "on-site",
@@ -39181,15 +38871,15 @@
     "On-site every day"
    ],
    "eligibility": "unstated",
-   "pay_min": 41.15,
-   "pay_max": 58.98,
+   "pay_min": 36.81,
+   "pay_max": 39.8,
    "pay_unit": "hour",
    "fits": "Says entry level but asks for 2 years. Co-op terms and real projects may count. Check before you apply: Professional licence, On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017372156-registered-nurse-program-based-float-pool-medicine",
+   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017459876-registered-practical-nurse",
    "skills": [],
-   "posted": "2026-12-10",
+   "posted": "2026-12-15",
    "checked": "2026-12-18",
-   "first_seen": "2026-12-12",
+   "first_seen": "2026-12-18",
    "reposted": false
   },
   {
