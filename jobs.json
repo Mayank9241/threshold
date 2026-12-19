@@ -51,13 +51,13 @@
   ],
   "Finance|ON": [
    62000,
-   13,
+   12,
    52000,
    125000
   ],
   "Finance|all": [
-   64000,
-   18,
+   62000,
+   17,
    52000,
    125000
   ],
@@ -240,18 +240,6 @@
    10,
    46000,
    148000
-  ],
-  "Cybersecurity|ON": [
-   181000,
-   3,
-   95000,
-   181000
-  ],
-  "Cybersecurity|all": [
-   181000,
-   3,
-   95000,
-   181000
   ],
   "Operations|QC": [
    69000,
@@ -7603,33 +7591,6 @@
    "reposted": false
   },
   {
-   "id": "sma-UniversityHealthNetwork-8e709963",
-   "source": "auto",
-   "title": "Administrative Assistant I",
-   "company": "University Health Network",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "People and admin",
-   "ad_says": "Entry-level title",
-   "true_years": 1,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 23.66,
-   "pay_max": 29.57,
-   "pay_unit": "hour",
-   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000167297029-administrative-assistant-i",
-   "skills": [],
-   "posted": "2026-12-15",
-   "checked": "2026-12-19",
-   "first_seen": "2026-12-18",
-   "reposted": false
-  },
-  {
    "id": "sma-UniversityHealthNetwork-da201530",
    "source": "auto",
    "title": "Clinical Research Analyst",
@@ -8068,36 +8029,6 @@
    "reposted": false
   },
   {
-   "id": "gre-toast-316e2cb2",
-   "source": "auto",
-   "title": "Hotel Franchise Account Executive",
-   "company": "toast",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "hybrid",
-   "role": "Sales",
-   "ad_says": "No level in title",
-   "true_years": 1,
-   "blockers": [
-    "Sales quota"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
-   "url": "https://careers.toasttab.com/jobs?gh_jid=8500880",
-   "skills": [
-    "Salesforce",
-    "CRM"
-   ],
-   "posted": "2026-12-18",
-   "checked": "2026-12-19",
-   "first_seen": "2026-12-18",
-   "reposted": false
-  },
-  {
    "id": "gre-toast-a12d6d58",
    "source": "auto",
    "title": "Hotel Franchise Account Executive",
@@ -8118,6 +8049,36 @@
    "pay_unit": "",
    "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8500814",
+   "skills": [
+    "Salesforce",
+    "CRM"
+   ],
+   "posted": "2026-12-18",
+   "checked": "2026-12-19",
+   "first_seen": "2026-12-18",
+   "reposted": false
+  },
+  {
+   "id": "gre-toast-316e2cb2",
+   "source": "auto",
+   "title": "Hotel Franchise Account Executive",
+   "company": "toast",
+   "city": "Toronto",
+   "reach": "",
+   "province": "ON",
+   "work": "hybrid",
+   "role": "Sales",
+   "ad_says": "No level in title",
+   "true_years": 1,
+   "blockers": [
+    "Sales quota"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8500880",
    "skills": [
     "Salesforce",
     "CRM"
@@ -12263,35 +12224,6 @@
    "reposted": false
   },
   {
-   "id": "gre-mediabrands-807f2f0c",
-   "source": "auto",
-   "title": "Media Experts - Buyer, Investments",
-   "company": "Mediabrands",
-   "city": "Montréal",
-   "reach": "",
-   "province": "QC",
-   "work": "hybrid",
-   "role": "Operations",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": 45000,
-   "pay_max": 50000,
-   "pay_unit": "year",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
-   "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5148325007",
-   "skills": [
-    "Excel",
-    "PowerPoint",
-    "Word"
-   ],
-   "posted": "2026-06-10",
-   "checked": "2026-12-19",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "gre-mediabrands-81d51001",
    "source": "auto",
    "title": "Media Experts - Buyer, Investments",
@@ -12310,6 +12242,35 @@
    "pay_unit": "year",
    "fits": "The ad gives no years of experience. Read the duties to judge the level.",
    "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5159868007",
+   "skills": [
+    "Excel",
+    "PowerPoint",
+    "Word"
+   ],
+   "posted": "2026-06-10",
+   "checked": "2026-12-19",
+   "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "gre-mediabrands-807f2f0c",
+   "source": "auto",
+   "title": "Media Experts - Buyer, Investments",
+   "company": "Mediabrands",
+   "city": "Montréal",
+   "reach": "",
+   "province": "QC",
+   "work": "hybrid",
+   "role": "Operations",
+   "ad_says": "No level in title",
+   "true_years": null,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": 45000,
+   "pay_max": 50000,
+   "pay_unit": "year",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
+   "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5148325007",
    "skills": [
     "Excel",
     "PowerPoint",
@@ -13878,33 +13839,6 @@
    "reposted": false
   },
   {
-   "id": "sma-UniversityHealthNetwork-d48a4f16",
-   "source": "auto",
-   "title": "Financial Analyst I",
-   "company": "University Health Network",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "hybrid",
-   "role": "Finance",
-   "ad_says": "Entry-level title",
-   "true_years": null,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": 64074,
-   "pay_max": 80093,
-   "pay_unit": "year",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
-   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000166255407-financial-analyst-i",
-   "skills": [
-    "Excel"
-   ],
-   "posted": "2026-12-09",
-   "checked": "2026-12-19",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "sma-UniversityHealthNetwork-4733df81",
    "source": "auto",
    "title": "Research Associate I",
@@ -15090,38 +15024,6 @@
     "Blender"
    ],
    "posted": "2026-11-09",
-   "checked": "2026-12-19",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "sma-AbbVie-e0436ae5",
-   "source": "auto",
-   "title": "Coordonnateur, Spécialités",
-   "company": "AbbVie",
-   "city": "Montreal",
-   "reach": "",
-   "province": "QC",
-   "work": "hybrid",
-   "role": "Operations",
-   "ad_says": "Listed as entry level",
-   "true_years": null,
-   "blockers": [
-    "French required"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: French required.",
-   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017203786-coordonnateur-specialites",
-   "skills": [
-    "Excel",
-    "PowerPoint",
-    "Outlook",
-    "SAP"
-   ],
-   "posted": "2026-12-02",
    "checked": "2026-12-19",
    "first_seen": "2026-12-12",
    "reposted": false
@@ -21247,33 +21149,6 @@
     "GCP"
    ],
    "posted": "2026-12-10",
-   "checked": "2026-12-19",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "sma-UniversityHealthNetwork-f6933cf5",
-   "source": "auto",
-   "title": "Hemodialysis Inventory Coordinator",
-   "company": "University Health Network",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Operations",
-   "ad_says": "Listed as entry level",
-   "true_years": null,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 32.86,
-   "pay_max": 41.07,
-   "pay_unit": "hour",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000166742049-hemodialysis-inventory-coordinator",
-   "skills": [],
-   "posted": "2026-12-11",
    "checked": "2026-12-19",
    "first_seen": "2026-12-12",
    "reposted": false
@@ -28266,7 +28141,7 @@
    "reposted": false
   },
   {
-   "id": "ash-jerry.ai-0b4402da",
+   "id": "ash-jerry.ai-ec669b41",
    "source": "auto",
    "title": "HR Generalist",
    "company": "Jerry",
@@ -28283,11 +28158,11 @@
    "pay_max": null,
    "pay_unit": "",
    "fits": "Asks for 2 years. Co-op terms and real projects may count.",
-   "url": "https://jobs.ashbyhq.com/Jerry.ai/a8ed8cb2-47ba-4ccf-86e9-763dce26d92e",
+   "url": "https://jobs.ashbyhq.com/Jerry.ai/7a6502de-d500-40ee-b4a0-df55e2719eb5",
    "skills": [],
-   "posted": "2026-12-14",
+   "posted": "2026-12-19",
    "checked": "2026-12-19",
-   "first_seen": "2026-12-14",
+   "first_seen": "2026-12-19",
    "reposted": false
   },
   {
@@ -30169,39 +30044,6 @@
    "pay_unit": "year",
    "fits": "Asks for 2 years. Co-op terms and real projects may count.",
    "url": "https://jobs.ashbyhq.com/sentry/67f20449-6b01-4cfa-92ca-bace58c10684",
-   "skills": [
-    "Python",
-    "AWS",
-    "Azure",
-    "GCP",
-    "Docker",
-    "Kubernetes",
-    "Terraform"
-   ],
-   "posted": "2026-08-26",
-   "checked": "2026-12-19",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "ash-sentry-4dded9d6",
-   "source": "auto",
-   "title": "Security Engineer, Detection & Response",
-   "company": "Sentry",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "remote",
-   "role": "Cybersecurity",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": 162000,
-   "pay_max": 200000,
-   "pay_unit": "year",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count.",
-   "url": "https://jobs.ashbyhq.com/sentry/ac8fd540-f3a2-4306-b52c-195fdbd2b998",
    "skills": [
     "Python",
     "AWS",
@@ -35541,44 +35383,6 @@
    "reposted": false
   },
   {
-   "id": "gre-questrade-e1c2dbe9",
-   "source": "auto",
-   "title": "Software Engineer",
-   "company": "Questrade",
-   "city": "Calgary",
-   "reach": "",
-   "province": "AB",
-   "work": "hybrid",
-   "role": "Development",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [
-    "Shift work"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 80000,
-   "pay_max": 120000,
-   "pay_unit": "year",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: Shift work.",
-   "url": "https://job-boards.greenhouse.io/questrade/jobs/4487835009",
-   "skills": [
-    "JavaScript",
-    "TypeScript",
-    "React",
-    "Node.js",
-    "APIs",
-    "AWS",
-    "Azure",
-    "GCP",
-    "Kubernetes",
-    "Terraform"
-   ],
-   "posted": "2026-11-13",
-   "checked": "2026-12-19",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "gre-questrade-19eb37fb",
    "source": "auto",
    "title": "Software Engineer",
@@ -35599,6 +35403,44 @@
    "pay_unit": "",
    "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: Shift work.",
    "url": "https://job-boards.greenhouse.io/questrade/jobs/4488185009",
+   "skills": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Node.js",
+    "APIs",
+    "AWS",
+    "Azure",
+    "GCP",
+    "Kubernetes",
+    "Terraform"
+   ],
+   "posted": "2026-11-13",
+   "checked": "2026-12-19",
+   "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "gre-questrade-e1c2dbe9",
+   "source": "auto",
+   "title": "Software Engineer",
+   "company": "Questrade",
+   "city": "Calgary",
+   "reach": "",
+   "province": "AB",
+   "work": "hybrid",
+   "role": "Development",
+   "ad_says": "No level in title",
+   "true_years": 2,
+   "blockers": [
+    "Shift work"
+   ],
+   "eligibility": "unstated",
+   "pay_min": 80000,
+   "pay_max": 120000,
+   "pay_unit": "year",
+   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: Shift work.",
+   "url": "https://job-boards.greenhouse.io/questrade/jobs/4487835009",
    "skills": [
     "JavaScript",
     "TypeScript",
