@@ -8029,36 +8029,6 @@
    "reposted": false
   },
   {
-   "id": "gre-toast-a12d6d58",
-   "source": "auto",
-   "title": "Hotel Franchise Account Executive",
-   "company": "toast",
-   "city": "Vancouver",
-   "reach": "",
-   "province": "BC",
-   "work": "hybrid",
-   "role": "Sales",
-   "ad_says": "No level in title",
-   "true_years": 1,
-   "blockers": [
-    "Sales quota"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
-   "url": "https://careers.toasttab.com/jobs?gh_jid=8500814",
-   "skills": [
-    "Salesforce",
-    "CRM"
-   ],
-   "posted": "2026-12-18",
-   "checked": "2026-12-19",
-   "first_seen": "2026-12-18",
-   "reposted": false
-  },
-  {
    "id": "gre-toast-316e2cb2",
    "source": "auto",
    "title": "Hotel Franchise Account Executive",
@@ -8079,6 +8049,36 @@
    "pay_unit": "",
    "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8500880",
+   "skills": [
+    "Salesforce",
+    "CRM"
+   ],
+   "posted": "2026-12-18",
+   "checked": "2026-12-19",
+   "first_seen": "2026-12-18",
+   "reposted": false
+  },
+  {
+   "id": "gre-toast-a12d6d58",
+   "source": "auto",
+   "title": "Hotel Franchise Account Executive",
+   "company": "toast",
+   "city": "Vancouver",
+   "reach": "",
+   "province": "BC",
+   "work": "hybrid",
+   "role": "Sales",
+   "ad_says": "No level in title",
+   "true_years": 1,
+   "blockers": [
+    "Sales quota"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8500814",
    "skills": [
     "Salesforce",
     "CRM"
@@ -12224,35 +12224,6 @@
    "reposted": false
   },
   {
-   "id": "gre-mediabrands-81d51001",
-   "source": "auto",
-   "title": "Media Experts - Buyer, Investments",
-   "company": "Mediabrands",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "hybrid",
-   "role": "Operations",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": 45000,
-   "pay_max": 50000,
-   "pay_unit": "year",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
-   "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5159868007",
-   "skills": [
-    "Excel",
-    "PowerPoint",
-    "Word"
-   ],
-   "posted": "2026-06-10",
-   "checked": "2026-12-19",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "gre-mediabrands-807f2f0c",
    "source": "auto",
    "title": "Media Experts - Buyer, Investments",
@@ -12271,6 +12242,35 @@
    "pay_unit": "year",
    "fits": "The ad gives no years of experience. Read the duties to judge the level.",
    "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5148325007",
+   "skills": [
+    "Excel",
+    "PowerPoint",
+    "Word"
+   ],
+   "posted": "2026-06-10",
+   "checked": "2026-12-19",
+   "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "gre-mediabrands-81d51001",
+   "source": "auto",
+   "title": "Media Experts - Buyer, Investments",
+   "company": "Mediabrands",
+   "city": "Toronto",
+   "reach": "",
+   "province": "ON",
+   "work": "hybrid",
+   "role": "Operations",
+   "ad_says": "No level in title",
+   "true_years": null,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": 45000,
+   "pay_max": 50000,
+   "pay_unit": "year",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
+   "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5159868007",
    "skills": [
     "Excel",
     "PowerPoint",
@@ -35383,44 +35383,6 @@
    "reposted": false
   },
   {
-   "id": "gre-questrade-19eb37fb",
-   "source": "auto",
-   "title": "Software Engineer",
-   "company": "Questrade",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "hybrid",
-   "role": "Development",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [
-    "Shift work"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: Shift work.",
-   "url": "https://job-boards.greenhouse.io/questrade/jobs/4488185009",
-   "skills": [
-    "JavaScript",
-    "TypeScript",
-    "React",
-    "Node.js",
-    "APIs",
-    "AWS",
-    "Azure",
-    "GCP",
-    "Kubernetes",
-    "Terraform"
-   ],
-   "posted": "2026-11-13",
-   "checked": "2026-12-19",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "gre-questrade-e1c2dbe9",
    "source": "auto",
    "title": "Software Engineer",
@@ -35441,6 +35403,44 @@
    "pay_unit": "year",
    "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: Shift work.",
    "url": "https://job-boards.greenhouse.io/questrade/jobs/4487835009",
+   "skills": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Node.js",
+    "APIs",
+    "AWS",
+    "Azure",
+    "GCP",
+    "Kubernetes",
+    "Terraform"
+   ],
+   "posted": "2026-11-13",
+   "checked": "2026-12-19",
+   "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "gre-questrade-19eb37fb",
+   "source": "auto",
+   "title": "Software Engineer",
+   "company": "Questrade",
+   "city": "Toronto",
+   "reach": "",
+   "province": "ON",
+   "work": "hybrid",
+   "role": "Development",
+   "ad_says": "No level in title",
+   "true_years": 2,
+   "blockers": [
+    "Shift work"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: Shift work.",
+   "url": "https://job-boards.greenhouse.io/questrade/jobs/4488185009",
    "skills": [
     "JavaScript",
     "TypeScript",
