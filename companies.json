@@ -1555,5 +1555,16 @@
   {"ats": "ashby", "slug": "illumio", "name": "Illumio"},
   {"ats": "ashby", "slug": "Superhuman Platform Inc", "name": "Superhuman"},
   {"ats": "ashby", "slug": "the browser company", "name": "The Browser Company"},
-  {"ats": "bamboohr", "slug": "xtractone", "name": "Xtract One"}
+  {"ats": "bamboohr", "slug": "xtractone", "name": "Xtract One"},
+  {"ats": "smartrecruiters", "slug": "ASSYSTEM", "name": "ASSYSTEM"},
+  {"ats": "smartrecruiters", "slug": "Entain", "name": "Entain"},
+  {"ats": "greenhouse", "slug": "flexport", "name": "Flexport"},
+  {"ats": "bamboohr", "slug": "kashilab", "name": "Kashi Clinical Laboratories"},
+  {"ats": "greenhouse", "slug": "lovelytics", "name": "Lovelytics"},
+  {"ats": "smartrecruiters", "slug": "Mirantis", "name": "Mirantis"},
+  {"ats": "bamboohr", "slug": "ottawatourism", "name": "Ottawa Tourism"},
+  {"ats": "ashby", "slug": "revel", "name": "Revel"},
+  {"ats": "bamboohr", "slug": "rocscience", "name": "Rocscience"},
+  {"ats": "bamboohr", "slug": "tggaccounting", "name": "TGG Accounting"},
+  {"ats": "smartrecruiters", "slug": "Veolia", "name": "Veolia"}
 ]
