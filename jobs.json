@@ -15,13 +15,13 @@
   ],
   "Sales|ON": [
    90000,
-   31,
+   30,
    46000,
    250000
   ],
   "Sales|all": [
    80000,
-   69,
+   68,
    46000,
    250000
   ],
@@ -51,13 +51,13 @@
   ],
   "Finance|ON": [
    62000,
-   12,
+   11,
    52000,
    125000
   ],
   "Finance|all": [
-   62000,
-   17,
+   64000,
+   16,
    52000,
    125000
   ],
@@ -200,9 +200,9 @@
    78000
   ],
   "Lab and science|all": [
-   81000,
-   8,
-   58000,
+   78000,
+   9,
+   50000,
    130000
   ],
   "Sales|Canada-wide": [
@@ -241,6 +241,12 @@
    46000,
    148000
   ],
+  "Lab and science|ON": [
+   95000,
+   5,
+   50000,
+   130000
+  ],
   "Operations|QC": [
    69000,
    3,
@@ -252,12 +258,6 @@
    5,
    70000,
    131000
-  ],
-  "Lab and science|ON": [
-   108000,
-   4,
-   75000,
-   130000
   ],
   "People and admin|BC": [
    67000,
@@ -920,31 +920,6 @@
    "url": "https://jobs.ashbyhq.com/cohere/0cf19dbd-bfa9-425f-a357-e2bd874bb489",
    "skills": [],
    "posted": "2026-11-03",
-   "checked": "2026-12-21",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "lev-quenchwater-64c7fac4",
-   "source": "auto",
-   "title": "Customer Care Representative",
-   "company": "Culligan Quench",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "hybrid",
-   "role": "Customer support",
-   "ad_says": "No level in title",
-   "true_years": 1,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for about a year. Co-op, part-time or related work should count.",
-   "url": "https://jobs.lever.co/quenchwater/6f02cc1e-94cf-4ee9-827c-10e18a9b861d",
-   "skills": [],
-   "posted": "2026-11-04",
    "checked": "2026-12-21",
    "first_seen": "2026-12-12",
    "reposted": false
@@ -2001,34 +1976,6 @@
     "SaaS"
    ],
    "posted": "2026-07-01",
-   "checked": "2026-12-21",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "bam-minutebox-1f50bbea",
-   "source": "auto",
-   "title": "Marketing Coordinator",
-   "company": "MinuteBox",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "remote",
-   "role": "Marketing",
-   "ad_says": "No level in title",
-   "true_years": 0,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "No experience asked for.",
-   "url": "https://minutebox.bamboohr.com/careers/29",
-   "skills": [
-    "SaaS",
-    "B2B"
-   ],
-   "posted": "2026-11-12",
    "checked": "2026-12-21",
    "first_seen": "2026-12-12",
    "reposted": false
@@ -7383,7 +7330,7 @@
    "reposted": false
   },
   {
-   "id": "gre-tailscale-df6177db",
+   "id": "gre-tailscale-39fc4631",
    "source": "auto",
    "title": "Partner Development Specialist",
    "company": "Tailscale",
@@ -7402,7 +7349,7 @@
    "pay_max": null,
    "pay_unit": "",
    "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
-   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4764861005",
+   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4764869005",
    "skills": [
     "Salesforce",
     "SaaS",
@@ -7667,6 +7614,36 @@
    "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: On-site every day.",
    "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000168262378-physiotherapist-msk-outpatient",
    "skills": [],
+   "posted": "2026-12-21",
+   "checked": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "reposted": false
+  },
+  {
+   "id": "sma-UniversityHealthNetwork-f87c6a2f",
+   "source": "auto",
+   "title": "Quality Control (QC) Associate",
+   "company": "University Health Network",
+   "city": "Mississauga",
+   "reach": "",
+   "province": "ON",
+   "work": "on-site",
+   "role": "Lab and science",
+   "ad_says": "Entry-level title",
+   "true_years": 1,
+   "blockers": [
+    "On-site every day"
+   ],
+   "eligibility": "unstated",
+   "pay_min": 45000,
+   "pay_max": 55000,
+   "pay_unit": "year",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: On-site every day.",
+   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000168304928-quality-control-qc-associate-",
+   "skills": [
+    "Excel",
+    "SharePoint"
+   ],
    "posted": "2026-12-21",
    "checked": "2026-12-21",
    "first_seen": "2026-12-21",
@@ -9724,7 +9701,7 @@
    "reposted": false
   },
   {
-   "id": "gre-chargepoint-d481bf4b",
+   "id": "gre-chargepoint-8531d78e",
    "source": "auto",
    "title": "Metro Field Engineer",
    "company": "ChargePoint",
@@ -9745,7 +9722,7 @@
    "pay_max": 40.19,
    "pay_unit": "hour",
    "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Driver's licence, Sales quota, Shift work.",
-   "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970042002",
+   "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970029002",
    "skills": [
     "Salesforce",
     "Zendesk",
@@ -12363,35 +12340,6 @@
    "reposted": false
   },
   {
-   "id": "gre-mediabrands-81d51001",
-   "source": "auto",
-   "title": "Media Experts - Buyer, Investments",
-   "company": "Mediabrands",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "hybrid",
-   "role": "Operations",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": 45000,
-   "pay_max": 50000,
-   "pay_unit": "year",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
-   "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5159868007",
-   "skills": [
-    "Excel",
-    "PowerPoint",
-    "Word"
-   ],
-   "posted": "2026-06-10",
-   "checked": "2026-12-21",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "gre-mediabrands-807f2f0c",
    "source": "auto",
    "title": "Media Experts - Buyer, Investments",
@@ -12410,6 +12358,35 @@
    "pay_unit": "year",
    "fits": "The ad gives no years of experience. Read the duties to judge the level.",
    "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5148325007",
+   "skills": [
+    "Excel",
+    "PowerPoint",
+    "Word"
+   ],
+   "posted": "2026-06-10",
+   "checked": "2026-12-21",
+   "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "gre-mediabrands-81d51001",
+   "source": "auto",
+   "title": "Media Experts - Buyer, Investments",
+   "company": "Mediabrands",
+   "city": "Toronto",
+   "reach": "",
+   "province": "ON",
+   "work": "hybrid",
+   "role": "Operations",
+   "ad_says": "No level in title",
+   "true_years": null,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": 45000,
+   "pay_max": 50000,
+   "pay_unit": "year",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
+   "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5159868007",
    "skills": [
     "Excel",
     "PowerPoint",
@@ -14282,7 +14259,7 @@
    "reposted": false
   },
   {
-   "id": "gre-wppmedia-a224c31c",
+   "id": "gre-wppmedia-a0db478d",
    "source": "auto",
    "title": "Associate, Activation",
    "company": "WPP Media",
@@ -14299,7 +14276,7 @@
    "pay_max": null,
    "pay_unit": "",
    "fits": "The ad gives no years of experience. Read the duties to judge the level.",
-   "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5501059008",
+   "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5501057008",
    "skills": [
     "Excel",
     "PowerPoint"
@@ -15929,33 +15906,6 @@
    "reposted": false
   },
   {
-   "id": "gre-bestversionmedia-3ba7003c",
-   "source": "auto",
-   "title": "Advertising Sales Representative",
-   "company": "Best Version Media",
-   "city": "Edmonton",
-   "reach": "",
-   "province": "AB",
-   "work": "",
-   "role": "Sales",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [
-    "Sales quota"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Sales quota.",
-   "url": "https://job-boards.greenhouse.io/bestversionmedia/jobs/4374023009",
-   "skills": [],
-   "posted": "2026-08-18",
-   "checked": "2026-12-21",
-   "first_seen": "2026-12-21",
-   "reposted": false
-  },
-  {
    "id": "gre-bestversionmedia-23d526e3",
    "source": "auto",
    "title": "Advertising Sales Representative",
@@ -15980,6 +15930,33 @@
    "posted": "2026-08-18",
    "checked": "2026-12-21",
    "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "gre-bestversionmedia-3ba7003c",
+   "source": "auto",
+   "title": "Advertising Sales Representative",
+   "company": "Best Version Media",
+   "city": "Edmonton",
+   "reach": "",
+   "province": "AB",
+   "work": "",
+   "role": "Sales",
+   "ad_says": "No level in title",
+   "true_years": null,
+   "blockers": [
+    "Sales quota"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Sales quota.",
+   "url": "https://job-boards.greenhouse.io/bestversionmedia/jobs/4374023009",
+   "skills": [],
+   "posted": "2026-08-18",
+   "checked": "2026-12-21",
+   "first_seen": "2026-12-21",
    "reposted": false
   },
   {
@@ -21864,7 +21841,7 @@
   {
    "id": "ash-wealthsimple-7bfa5279",
    "source": "auto",
-   "title": "Agent(e), Opérations de l'expérience client - Toronto - Hybride (Contrat à durée déterminée)",
+   "title": "Agent(e), Opérations de l'expérience client - Toronto - Hybride (CDD)",
    "company": "Wealthsimple",
    "city": "Toronto",
    "reach": "",
@@ -22921,11 +22898,11 @@
    "reposted": false
   },
   {
-   "id": "gre-bestversionmedia-8ec836fa",
+   "id": "gre-bestversionmedia-d33d1d46",
    "source": "auto",
    "title": "Media Sales Representative",
    "company": "Best Version Media",
-   "city": "Newmarket",
+   "city": "Mississauga",
    "reach": "",
    "province": "ON",
    "work": "",
@@ -22941,7 +22918,7 @@
    "pay_max": null,
    "pay_unit": "",
    "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Driver's licence, Sales quota.",
-   "url": "https://job-boards.greenhouse.io/bestversionmedia/jobs/4366729009",
+   "url": "https://job-boards.greenhouse.io/bestversionmedia/jobs/4366726009",
    "skills": [],
    "posted": "2026-08-12",
    "checked": "2026-12-21",
@@ -27159,6 +27136,31 @@
    "reposted": false
   },
   {
+   "id": "lev-circlecareservices-a313b218",
+   "source": "auto",
+   "title": "BCBA (Board Certified Behavior Analyst)",
+   "company": "Circle Care Services",
+   "city": "New Brunswick",
+   "reach": "",
+   "province": "NB",
+   "work": "hybrid",
+   "role": "Other",
+   "ad_says": "No level in title",
+   "true_years": 2,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for 2 years. Co-op terms and real projects may count.",
+   "url": "https://jobs.lever.co/circlecareservices/772adcd0-02ca-446d-aee5-b1db3909dd8c",
+   "skills": [],
+   "posted": "2026-12-21",
+   "checked": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "reposted": false
+  },
+  {
    "id": "bam-circularmaterials-f13fb9dd",
    "source": "auto",
    "title": "Analyst, Commodity Revenue and Performance - Canada Remote",
@@ -28356,34 +28358,6 @@
    "posted": "2026-12-15",
    "checked": "2026-12-21",
    "first_seen": "2026-12-17",
-   "reposted": false
-  },
-  {
-   "id": "gre-inspiraeducation-55d6232b",
-   "source": "auto",
-   "title": "Junior Content Editor",
-   "company": "Inspira Education",
-   "city": "Remote",
-   "reach": "",
-   "province": "Canada-wide",
-   "work": "remote",
-   "role": "Marketing",
-   "ad_says": "Entry-level title",
-   "true_years": 2,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Says entry level but asks for 2 years. Co-op terms and real projects may count.",
-   "url": "https://job-boards.greenhouse.io/inspiraeducation/jobs/5450457008",
-   "skills": [
-    "Asana",
-    "Notion"
-   ],
-   "posted": "2026-10-13",
-   "checked": "2026-12-21",
-   "first_seen": "2026-12-12",
    "reposted": false
   },
   {
@@ -33731,38 +33705,6 @@
    "reposted": false
   },
   {
-   "id": "ash-docebo-e7f35a8a",
-   "source": "auto",
-   "title": "Account Executive, Mid-Market",
-   "company": "Docebo",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "remote",
-   "role": "Sales",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [
-    "Sales quota"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 168000,
-   "pay_max": 224000,
-   "pay_unit": "year",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: Sales quota.",
-   "url": "https://jobs.ashbyhq.com/docebo/f8f3a385-9e03-4913-97c8-54368f6b12c4",
-   "skills": [
-    "Salesforce",
-    "CRM",
-    "SaaS",
-    "Agile"
-   ],
-   "posted": "2026-12-08",
-   "checked": "2026-12-21",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "gre-elastic-5cdc80aa",
    "source": "auto",
    "title": "Field Marketing Coordinator",
@@ -37005,36 +36947,6 @@
    "reposted": false
   },
   {
-   "id": "lev-syntronic-14cea524",
-   "source": "auto",
-   "title": "Accounts Payable Clerk – Full-Time",
-   "company": "Syntronic",
-   "city": "Kanata",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Finance",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 55000,
-   "pay_max": 65000,
-   "pay_unit": "year",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: On-site every day.",
-   "url": "https://jobs.lever.co/syntronic/e9b0c8c4-eb61-4116-8904-d6b9db130f56",
-   "skills": [
-    "Excel",
-    "ERP"
-   ],
-   "posted": "2026-11-05",
-   "checked": "2026-12-21",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "lev-syntronic-2fe07aa0",
    "source": "auto",
    "title": "Quality Inspector",
@@ -37577,11 +37489,11 @@
    "reposted": false
   },
   {
-   "id": "bam-yorkgroup-4b892987",
+   "id": "bam-yorkgroup-788cae5c",
    "source": "auto",
    "title": "Project Coordinator",
    "company": "Yorkgroup",
-   "city": "Calgary",
+   "city": "Edmonton",
    "reach": "",
    "province": "AB",
    "work": "on-site",
@@ -37596,11 +37508,11 @@
    "pay_max": null,
    "pay_unit": "",
    "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: On-site every day.",
-   "url": "https://yorkgroup.bamboohr.com/careers/192",
+   "url": "https://yorkgroup.bamboohr.com/careers/212",
    "skills": [],
-   "posted": "2026-11-05",
+   "posted": "2026-12-18",
    "checked": "2026-12-21",
-   "first_seen": "2026-12-12",
+   "first_seen": "2026-12-21",
    "reposted": false
   },
   {
