@@ -74,14 +74,14 @@
    108000
   ],
   "Consulting and research|ON": [
-   91000,
-   9,
+   86000,
+   8,
    65000,
    131000
   ],
   "Consulting and research|all": [
-   91000,
-   9,
+   86000,
+   8,
    65000,
    131000
   ],
@@ -93,7 +93,7 @@
   ],
   "Development|all": [
    100000,
-   40,
+   39,
    71000,
    210000
   ],
@@ -164,8 +164,8 @@
    154000
   ],
   "Development|BC": [
-   110000,
-   6,
+   119000,
+   5,
    78000,
    140000
   ],
@@ -7943,36 +7943,6 @@
    "reposted": false
   },
   {
-   "id": "gre-toast-316e2cb2",
-   "source": "auto",
-   "title": "Hotel Franchise Account Executive",
-   "company": "toast",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "hybrid",
-   "role": "Sales",
-   "ad_says": "No level in title",
-   "true_years": 1,
-   "blockers": [
-    "Sales quota"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
-   "url": "https://careers.toasttab.com/jobs?gh_jid=8500880",
-   "skills": [
-    "Salesforce",
-    "CRM"
-   ],
-   "posted": "2026-12-18",
-   "checked": "2026-12-22",
-   "first_seen": "2026-12-20",
-   "reposted": false
-  },
-  {
    "id": "gre-toast-a12d6d58",
    "source": "auto",
    "title": "Hotel Franchise Account Executive",
@@ -7993,6 +7963,36 @@
    "pay_unit": "",
    "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8500814",
+   "skills": [
+    "Salesforce",
+    "CRM"
+   ],
+   "posted": "2026-12-18",
+   "checked": "2026-12-22",
+   "first_seen": "2026-12-20",
+   "reposted": false
+  },
+  {
+   "id": "gre-toast-316e2cb2",
+   "source": "auto",
+   "title": "Hotel Franchise Account Executive",
+   "company": "toast",
+   "city": "Toronto",
+   "reach": "",
+   "province": "ON",
+   "work": "hybrid",
+   "role": "Sales",
+   "ad_says": "No level in title",
+   "true_years": 1,
+   "blockers": [
+    "Sales quota"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8500880",
    "skills": [
     "Salesforce",
     "CRM"
@@ -9668,7 +9668,7 @@
    "reposted": false
   },
   {
-   "id": "gre-chargepoint-d481bf4b",
+   "id": "gre-chargepoint-f22eab80",
    "source": "auto",
    "title": "Metro Field Engineer",
    "company": "ChargePoint",
@@ -9685,11 +9685,11 @@
     "Shift work"
    ],
    "eligibility": "unstated",
-   "pay_min": 29.71,
-   "pay_max": 40.19,
+   "pay_min": 37.31,
+   "pay_max": 50.47,
    "pay_unit": "hour",
    "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Driver's licence, Sales quota, Shift work.",
-   "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970042002",
+   "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970008002",
    "skills": [
     "Salesforce",
     "Zendesk",
@@ -14254,7 +14254,7 @@
    "reposted": false
   },
   {
-   "id": "gre-wppmedia-a0db478d",
+   "id": "gre-wppmedia-a224c31c",
    "source": "auto",
    "title": "Associate, Activation",
    "company": "WPP Media",
@@ -14271,14 +14271,14 @@
    "pay_max": null,
    "pay_unit": "",
    "fits": "The ad gives no years of experience. Read the duties to judge the level.",
-   "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5501057008",
+   "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5501059008",
    "skills": [
     "Excel",
     "PowerPoint"
    ],
    "posted": "2026-12-18",
    "checked": "2026-12-22",
-   "first_seen": "2026-12-21",
+   "first_seen": "2026-12-22",
    "reposted": false
   },
   {
@@ -15901,6 +15901,33 @@
    "reposted": false
   },
   {
+   "id": "gre-bestversionmedia-3ba7003c",
+   "source": "auto",
+   "title": "Advertising Sales Representative",
+   "company": "Best Version Media",
+   "city": "Edmonton",
+   "reach": "",
+   "province": "AB",
+   "work": "",
+   "role": "Sales",
+   "ad_says": "No level in title",
+   "true_years": null,
+   "blockers": [
+    "Sales quota"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Sales quota.",
+   "url": "https://job-boards.greenhouse.io/bestversionmedia/jobs/4374023009",
+   "skills": [],
+   "posted": "2026-08-18",
+   "checked": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "reposted": false
+  },
+  {
    "id": "gre-bestversionmedia-23d526e3",
    "source": "auto",
    "title": "Advertising Sales Representative",
@@ -15925,33 +15952,6 @@
    "posted": "2026-08-18",
    "checked": "2026-12-22",
    "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "gre-bestversionmedia-e878f640",
-   "source": "auto",
-   "title": "Advertising Sales Representative",
-   "company": "Best Version Media",
-   "city": "Calgary",
-   "reach": "",
-   "province": "AB",
-   "work": "",
-   "role": "Sales",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [
-    "Sales quota"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Sales quota.",
-   "url": "https://job-boards.greenhouse.io/bestversionmedia/jobs/4373942009",
-   "skills": [],
-   "posted": "2026-08-18",
-   "checked": "2026-12-22",
-   "first_seen": "2026-12-22",
    "reposted": false
   },
   {
@@ -17402,36 +17402,6 @@
    "posted": "2026-11-24",
    "checked": "2026-12-22",
    "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "gre-granum-a2231c5f",
-   "source": "auto",
-   "title": "Sales Development Representative",
-   "company": "Granum",
-   "city": "Remote",
-   "reach": "North America",
-   "province": "Canada-wide",
-   "work": "remote",
-   "role": "Sales",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [
-    "Sales quota"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Sales quota.",
-   "url": "https://job-boards.greenhouse.io/granum/jobs/8987263002",
-   "skills": [
-    "CRM",
-    "B2B"
-   ],
-   "posted": "2026-12-15",
-   "checked": "2026-12-22",
-   "first_seen": "2026-12-16",
    "reposted": false
   },
   {
@@ -20675,6 +20645,33 @@
    "reposted": false
   },
   {
+   "id": "gre-stackadapt-0f1638fd",
+   "source": "auto",
+   "title": "RVP, Client Services - Central US",
+   "company": "StackAdapt",
+   "city": "Canada",
+   "reach": "",
+   "province": "Canada-wide",
+   "work": "remote",
+   "role": "Customer support",
+   "ad_says": "No level in title",
+   "true_years": null,
+   "blockers": [
+    "Sales quota"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Sales quota.",
+   "url": "https://job-boards.greenhouse.io/stackadapt/jobs/4560829009",
+   "skills": [],
+   "posted": "2026-12-21",
+   "checked": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "reposted": false
+  },
+  {
    "id": "lev-tsmg-4f394352",
    "source": "auto",
    "title": "Motion Capture Participant - Robotics Project",
@@ -21393,38 +21390,6 @@
    "posted": "2026-12-21",
    "checked": "2026-12-22",
    "first_seen": "2026-12-21",
-   "reposted": false
-  },
-  {
-   "id": "sma-UniversityHealthNetwork-ac962702",
-   "source": "auto",
-   "title": "Research Planning Associate",
-   "company": "University Health Network",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Consulting and research",
-   "ad_says": "Entry-level title",
-   "true_years": null,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 80730,
-   "pay_max": 100913,
-   "pay_unit": "year",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000164350149-research-planning-associate",
-   "skills": [
-    "Excel",
-    "PowerPoint",
-    "Outlook",
-    "SharePoint"
-   ],
-   "posted": "2026-11-30",
-   "checked": "2026-12-22",
-   "first_seen": "2026-12-12",
    "reposted": false
   },
   {
@@ -35720,35 +35685,6 @@
    "reposted": false
   },
   {
-   "id": "ash-rivianvw.tech-a83ef1c5",
-   "source": "auto",
-   "title": "Controls Engineer, Body Controls",
-   "company": "Rivian and Volkswagen Group Technologies",
-   "city": "Vancouver",
-   "reach": "",
-   "province": "BC",
-   "work": "remote",
-   "role": "Development",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [
-    "Travel required"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 86200,
-   "pay_max": 114280,
-   "pay_unit": "year",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: Travel required.",
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/3532a794-2c2d-4b96-abdb-585e6b45f26c",
-   "skills": [
-    "Python"
-   ],
-   "posted": "2026-10-01",
-   "checked": "2026-12-22",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "gre-robinhood-f55caa31",
    "source": "auto",
    "title": "Software Engineer, Crypto Expansion",
@@ -35861,6 +35797,36 @@
    "posted": "2026-12-14",
    "checked": "2026-12-22",
    "first_seen": "2026-12-20",
+   "reposted": false
+  },
+  {
+   "id": "gre-samsara-0305ce2a",
+   "source": "auto",
+   "title": "Implementation Consultant",
+   "company": "Samsara",
+   "city": "Toronto",
+   "reach": "",
+   "province": "Canada-wide",
+   "work": "remote",
+   "role": "Implementation and onboarding",
+   "ad_says": "No level in title",
+   "true_years": 2,
+   "blockers": [
+    "French required"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: French required.",
+   "url": "https://www.samsara.com/company/careers/roles/8236004?gh_jid=8236004",
+   "skills": [
+    "SaaS",
+    "B2B"
+   ],
+   "posted": "2026-10-07",
+   "checked": "2026-12-22",
+   "first_seen": "2026-12-22",
    "reposted": false
   },
   {
@@ -36751,33 +36717,6 @@
     "PMP"
    ],
    "posted": "2026-09-04",
-   "checked": "2026-12-22",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "sma-UniversityHealthNetwork-53677772",
-   "source": "auto",
-   "title": "Pharmacy Technician - Clinical Trials PM",
-   "company": "University Health Network",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Healthcare",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 34.04,
-   "pay_max": 39.24,
-   "pay_unit": "hour",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000165842589-pharmacy-technician-clinical-trials-pm",
-   "skills": [],
-   "posted": "2026-12-07",
    "checked": "2026-12-22",
    "first_seen": "2026-12-12",
    "reposted": false
