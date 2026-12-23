@@ -254,6 +254,11 @@
 "last": "2026-12-18",
 "url": "https://job-boards.greenhouse.io/abcellera/jobs/8230068003"
 },
+"absorb|recruitment operations systems specialist|AB": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"url": "https://jobs.ashbyhq.com/absorblms/642dbdc8-77e3-4853-9908-7ff11661f6f7"
+},
 "absorb|salesforce administrator|AB": {
 "first": "2026-12-22",
 "last": "2026-12-23",
@@ -684,6 +689,11 @@
 "last": "2026-12-12",
 "url": "https://amacon.bamboohr.com/careers/503"
 },
+"amacon|maintenance worker construction customer care 12 month contract|BC": {
+"first": "2026-12-12",
+"last": "2026-12-23",
+"url": "https://amacon.bamboohr.com/careers/486"
+},
 "amacon|maintenance worker construction customer care site|BC": {
 "first": "2026-12-12",
 "last": "2026-12-23",
@@ -853,6 +863,16 @@
 "first": "2026-12-16",
 "last": "2026-12-23",
 "url": "https://amii.bamboohr.com/careers/259"
+},
+"amii|machine learning scientist|AB": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"url": "https://amii.bamboohr.com/careers/265"
+},
+"amii|quality assurance engineer|AB": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"url": "https://amii.bamboohr.com/careers/264"
 },
 "amplitude|software engineer i session replay infrastructure|BC": {
 "first": "2026-12-15",
@@ -4119,10 +4139,20 @@
 "last": "2026-12-12",
 "url": "https://firmacontracting.bamboohr.com/careers/1490"
 },
+"fivetran|account executive commercial austin|Canada-wide": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"url": "https://www.fivetran.com/careers/job?gh_jid=8215273003"
+},
 "fivetran|account executive commercial oakland|Canada-wide": {
 "first": "2026-12-12",
 "last": "2026-12-23",
 "url": "https://www.fivetran.com/careers/job?gh_jid=8215275003"
+},
+"fivetran|business development representative austin|Canada-wide": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"url": "https://www.fivetran.com/careers/job?gh_jid=7792160003"
 },
 "fivetran|business development representative denver|Canada-wide": {
 "first": "2026-12-12",
@@ -4544,6 +4574,11 @@
 "last": "2026-12-23",
 "url": "https://job-boards.greenhouse.io/goremutualinsurance/jobs/4730099006"
 },
+"goremutualinsurance|total rewards analyst 18 month contract|ON": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"url": "https://job-boards.greenhouse.io/goremutualinsurance/jobs/4738199006"
+},
 "gradient msp|junior full stack developer|Canada-wide": {
 "first": "2026-12-12",
 "last": "2026-12-23",
@@ -4838,6 +4873,11 @@
 "first": "2026-12-12",
 "last": "2026-12-21",
 "url": "https://careers.hellofresh.com/global/en/job/8372034?gh_jid=8372034"
+},
+"hellofresh|quality control associate 15 months contract|BC": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"url": "https://careers.hellofresh.com/global/en/job/8499409?gh_jid=8499409"
 },
 "hellofresh|quality control associate am shift|AB": {
 "first": "2026-12-12",
@@ -6374,6 +6414,11 @@
 "last": "2026-12-23",
 "url": "https://jobs.smartrecruiters.com/Medfar/744000162357889-sales-development-representative-ottawa"
 },
+"medfar|sales development representative|ON": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"url": "https://jobs.smartrecruiters.com/Medfar/744000168807229-sales-development-representative-"
+},
 "medfar|sp\u00e9cialiste soutien \u00e0 la facturation|QC": {
 "first": "2026-12-15",
 "last": "2026-12-23",
@@ -7679,6 +7724,11 @@
 "last": "2026-12-22",
 "url": "https://profoundmedical.bamboohr.com/careers/336"
 },
+"profound medical|manufacturing engineer|ON": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"url": "https://profoundmedical.bamboohr.com/careers/381"
+},
 "promise robotics|journeyman carpenter|AB": {
 "first": "2026-12-12",
 "last": "2026-12-12",
@@ -8197,7 +8247,7 @@
 "rexel|coordinateur trice des op\u00e9rations rouyn noranda|QC": {
 "first": "2026-12-12",
 "last": "2026-12-23",
-"url": "https://jobs.smartrecruiters.com/REXEL1/744000128513910-coordinateur-trice-des-operations-rouyn-noranda-"
+"url": "https://jobs.smartrecruiters.com/REXEL1/744000168803869-coordinateur-trice-des-operations-rouyn-noranda-"
 },
 "rexel|counter sales associate|NS": {
 "first": "2026-12-12",
@@ -8252,7 +8302,7 @@
 "rexel|inside sales representative|ON": {
 "first": "2026-12-12",
 "last": "2026-12-23",
-"url": "https://jobs.smartrecruiters.com/REXEL1/744000138145645-inside-sales-representative"
+"url": "https://jobs.smartrecruiters.com/REXEL1/744000154446915-inside-sales-representative"
 },
 "rexel|outside sales representative|ON": {
 "first": "2026-12-12",
@@ -8297,7 +8347,7 @@
 "rexel|repr\u00e9sentant des ventes internes|QC": {
 "first": "2026-12-12",
 "last": "2026-12-23",
-"url": "https://jobs.smartrecruiters.com/REXEL1/744000136040180-representant-des-ventes-internes"
+"url": "https://jobs.smartrecruiters.com/REXEL1/744000168604243-representant-des-ventes-internes"
 },
 "rexel|web project coordinator|ON": {
 "first": "2026-12-12",
@@ -8313,6 +8363,11 @@
 "first": "2026-12-12",
 "last": "2026-12-23",
 "url": "https://job-boards.greenhouse.io/riversidenaturalfoodsltd/jobs/5485567008"
+},
+"riverside natural foods|customer service specialist|ON": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"url": "https://job-boards.greenhouse.io/riversidenaturalfoodsltd/jobs/5517265008"
 },
 "riverside natural foods|food technologist|ON": {
 "first": "2026-12-16",
@@ -8649,6 +8704,11 @@
 "last": "2026-12-23",
 "url": "https://jobs.smartrecruiters.com/Sia/744000163905799-accounts-payable-specialist"
 },
+"sia partners|associate consultant forward deployed business analyst financial services|ON": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"url": "https://jobs.smartrecruiters.com/Sia/744000168812120-associate-consultant-forward-deployed-business-analyst-financial-services-"
+},
 "sia partners|conseiller \u00e8re en gestion du changement|QC": {
 "first": "2026-12-12",
 "last": "2026-12-23",
@@ -8663,6 +8723,11 @@
 "first": "2026-12-12",
 "last": "2026-12-23",
 "url": "https://jobs.smartrecruiters.com/Sia/744000143864457-consultant-capital-markets-post-trade-operations"
+},
+"sia partners|consultant forward deployed business analyst financial services|ON": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"url": "https://jobs.smartrecruiters.com/Sia/744000168813429-consultant-forward-deployed-business-analyst-financial-services-"
 },
 "sierra|software engineer agent retail|ON": {
 "first": "2026-12-12",
@@ -10222,7 +10287,7 @@
 "uap|customer service clerk|ON": {
 "first": "2026-12-17",
 "last": "2026-12-23",
-"url": "https://jobs.smartrecruiters.com/UAPInc/744000167742329--customer-service-clerk"
+"url": "https://jobs.smartrecruiters.com/UAPInc/744000168800289--customer-service-clerk"
 },
 "uap|dispatcher|ON": {
 "first": "2026-12-12",
@@ -10464,6 +10529,11 @@
 "last": "2026-12-12",
 "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000158770985-bilingual-french-english-patient-observation-technician"
 },
+"university health network|cancer care boutique and wig specialist|ON": {
+"first": "2026-12-23",
+"last": "2026-12-23",
+"url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000168797550-cancer-care-boutique-and-wig-specialist"
+},
 "university health network|casual environmental services aide associate cleaner talent pool|ON": {
 "first": "2026-12-12",
 "last": "2026-12-12",
@@ -10597,7 +10667,7 @@
 "university health network|occupational physiotherapist assistant|ON": {
 "first": "2026-12-17",
 "last": "2026-12-23",
-"url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000168789309-occupational-physiotherapist-assistant"
+"url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000168806549-occupational-physiotherapist-assistant"
 },
 "university health network|occupational therapist|ON": {
 "first": "2026-12-12",
@@ -11472,7 +11542,7 @@
 "wpp media|associate activation|ON": {
 "first": "2026-12-18",
 "last": "2026-12-23",
-"url": "https://job-boards.greenhouse.io/wppmedia/jobs/5501059008"
+"url": "https://job-boards.greenhouse.io/wppmedia/jobs/5501057008"
 },
 "wpp media|associate buy enablement|ON": {
 "first": "2026-12-16",
