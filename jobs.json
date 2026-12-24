@@ -86,9 +86,9 @@
    182000
   ],
   "Development|all": [
-   110000,
-   35,
-   71000,
+   105000,
+   36,
+   55000,
    210000
   ],
   "Other|ON": [
@@ -140,9 +140,9 @@
    82000
   ],
   "Development|Canada-wide": [
-   124000,
-   8,
-   77000,
+   122000,
+   9,
+   55000,
    210000
   ],
   "Risk and compliance|ON": [
@@ -19209,7 +19209,7 @@
    "reposted": false
   },
   {
-   "id": "bam-quiktrakcontractor-2cad33d7",
+   "id": "bam-quiktrakcontractor-767f8d43",
    "source": "auto",
    "title": "Field Inspector",
    "company": "Quiktrak",
@@ -19228,46 +19228,19 @@
    "pay_max": null,
    "pay_unit": "",
    "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Driver's licence.",
-   "url": "https://quiktrakcontractor.bamboohr.com/careers/5351",
-   "skills": [],
-   "posted": "2026-12-09",
-   "checked": "2026-12-24",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "bam-quiktrakcontractor-edce3dcd",
-   "source": "auto",
-   "title": "Field Inspector",
-   "company": "Quiktrak",
-   "city": "Canada",
-   "reach": "",
-   "province": "MB",
-   "work": "remote",
-   "role": "Lab and science",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [
-    "Driver's licence"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Driver's licence.",
-   "url": "https://quiktrakcontractor.bamboohr.com/careers/5365",
+   "url": "https://quiktrakcontractor.bamboohr.com/careers/5376",
    "skills": [],
    "posted": "2026-12-11",
    "checked": "2026-12-24",
-   "first_seen": "2026-12-12",
+   "first_seen": "2026-12-24",
    "reposted": false
   },
   {
-   "id": "bam-quiktrakcontractor-c05d7a51",
+   "id": "bam-quiktrakcontractor-8eaf13c3",
    "source": "auto",
    "title": "Field Inspector",
    "company": "Quiktrak",
-   "city": "Saskatoon",
+   "city": "Regina",
    "reach": "",
    "province": "SK",
    "work": "remote",
@@ -19282,19 +19255,19 @@
    "pay_max": null,
    "pay_unit": "",
    "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Driver's licence.",
-   "url": "https://quiktrakcontractor.bamboohr.com/careers/5370",
+   "url": "https://quiktrakcontractor.bamboohr.com/careers/5409",
    "skills": [],
    "posted": "2026-12-11",
    "checked": "2026-12-24",
-   "first_seen": "2026-12-12",
+   "first_seen": "2026-12-24",
    "reposted": false
   },
   {
-   "id": "bam-quiktrakcontractor-1385bb2f",
+   "id": "bam-quiktrakcontractor-8e6512b0",
    "source": "auto",
    "title": "Field Inspector",
    "company": "Quiktrak",
-   "city": "Surrey",
+   "city": "Victoria",
    "reach": "",
    "province": "BC",
    "work": "remote",
@@ -19309,38 +19282,11 @@
    "pay_max": null,
    "pay_unit": "",
    "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Driver's licence.",
-   "url": "https://quiktrakcontractor.bamboohr.com/careers/5372",
+   "url": "https://quiktrakcontractor.bamboohr.com/careers/5413",
    "skills": [],
    "posted": "2026-12-11",
    "checked": "2026-12-24",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "bam-quiktrakcontractor-8014b903",
-   "source": "auto",
-   "title": "Field Inspector",
-   "company": "Quiktrak",
-   "city": "Canada",
-   "reach": "",
-   "province": "Canada-wide",
-   "work": "remote",
-   "role": "Lab and science",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [
-    "Driver's licence"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Driver's licence.",
-   "url": "https://quiktrakcontractor.bamboohr.com/careers/5373",
-   "skills": [],
-   "posted": "2026-12-11",
-   "checked": "2026-12-24",
-   "first_seen": "2026-12-12",
+   "first_seen": "2026-12-24",
    "reposted": false
   },
   {
@@ -19476,6 +19422,60 @@
    "posted": "2026-12-17",
    "checked": "2026-12-24",
    "first_seen": "2026-12-17",
+   "reposted": false
+  },
+  {
+   "id": "bam-quiktrakcontractor-171a067a",
+   "source": "auto",
+   "title": "Field Inspector",
+   "company": "Quiktrak",
+   "city": "Canada",
+   "reach": "",
+   "province": "MB",
+   "work": "remote",
+   "role": "Lab and science",
+   "ad_says": "No level in title",
+   "true_years": null,
+   "blockers": [
+    "Driver's licence"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Driver's licence.",
+   "url": "https://quiktrakcontractor.bamboohr.com/careers/5527",
+   "skills": [],
+   "posted": "2026-12-24",
+   "checked": "2026-12-24",
+   "first_seen": "2026-12-24",
+   "reposted": false
+  },
+  {
+   "id": "bam-quiktrakcontractor-61fcfede",
+   "source": "auto",
+   "title": "Field Inspector",
+   "company": "Quiktrak",
+   "city": "Canada",
+   "reach": "",
+   "province": "Canada-wide",
+   "work": "remote",
+   "role": "Lab and science",
+   "ad_says": "No level in title",
+   "true_years": null,
+   "blockers": [
+    "Driver's licence"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Driver's licence.",
+   "url": "https://quiktrakcontractor.bamboohr.com/careers/5535",
+   "skills": [],
+   "posted": "2026-12-24",
+   "checked": "2026-12-24",
+   "first_seen": "2026-12-24",
    "reposted": false
   },
   {
@@ -21260,33 +21260,6 @@
    "posted": "2026-12-23",
    "checked": "2026-12-24",
    "first_seen": "2026-12-23",
-   "reposted": false
-  },
-  {
-   "id": "sma-UniversityHealthNetwork-ff3facdd",
-   "source": "auto",
-   "title": "Physician Assistant (General Surgery, Acute Care Service)",
-   "company": "University Health Network",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Healthcare",
-   "ad_says": "Listed as entry level",
-   "true_years": null,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000168913599-physician-assistant-general-surgery-acute-care-service-",
-   "skills": [],
-   "posted": "2026-12-24",
-   "checked": "2026-12-24",
-   "first_seen": "2026-12-24",
    "reposted": false
   },
   {
@@ -24828,6 +24801,34 @@
    "reposted": false
   },
   {
+   "id": "sma-UniversityHealthNetwork-9d3f7379",
+   "source": "auto",
+   "title": "Physician Assistant (General Surgery, Acute Care Service)",
+   "company": "University Health Network",
+   "city": "Toronto",
+   "reach": "",
+   "province": "ON",
+   "work": "on-site",
+   "role": "Healthcare",
+   "ad_says": "Listed as entry level",
+   "true_years": null,
+   "blockers": [
+    "Shift work",
+    "On-site every day"
+   ],
+   "eligibility": "unstated",
+   "pay_min": 52.21,
+   "pay_max": 65.26,
+   "pay_unit": "hour",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Shift work, On-site every day.",
+   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000168915439-physician-assistant-general-surgery-acute-care-service-",
+   "skills": [],
+   "posted": "2026-12-24",
+   "checked": "2026-12-24",
+   "first_seen": "2026-12-24",
+   "reposted": false
+  },
+  {
    "id": "sma-UniversityHealthNetwork-6a038e04",
    "source": "auto",
    "title": "Registered Practical Nurse",
@@ -27608,33 +27609,6 @@
    "reposted": false
   },
   {
-   "id": "ash-flipper-b36746e7",
-   "source": "auto",
-   "title": "Legal Counsel",
-   "company": "Flipper",
-   "city": "Remote",
-   "reach": "Worldwide",
-   "province": "Canada-wide",
-   "work": "remote",
-   "role": "Legal",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count.",
-   "url": "https://jobs.ashbyhq.com/flipper/64a1c86d-e161-46cd-8228-b7db0f44c035",
-   "skills": [
-    "Linux"
-   ],
-   "posted": "2026-08-31",
-   "checked": "2026-12-24",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "lev-flynncompanies-90b577e9",
    "source": "auto",
    "title": "Accounts Payable Administrator - PCard Program",
@@ -28613,6 +28587,34 @@
    "posted": "2026-11-03",
    "checked": "2026-12-24",
    "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "ash-neofinancial-2d6ecbd5",
+   "source": "auto",
+   "title": "Underwriter, Mortgages",
+   "company": "Neo Financial",
+   "city": "Remote",
+   "reach": "",
+   "province": "Canada-wide",
+   "work": "remote",
+   "role": "Finance",
+   "ad_says": "No level in title",
+   "true_years": 2,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for 2 years. Co-op terms and real projects may count.",
+   "url": "https://jobs.ashbyhq.com/neofinancial/eeb0722c-981e-4b2a-a602-1bf2d0488ffd",
+   "skills": [
+    "Salesforce",
+    "CRM"
+   ],
+   "posted": "2026-12-24",
+   "checked": "2026-12-24",
+   "first_seen": "2026-12-24",
    "reposted": false
   },
   {
@@ -31141,9 +31143,9 @@
    "true_years": 2,
    "blockers": [],
    "eligibility": "open",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
+   "pay_min": 50000,
+   "pay_max": 60000,
+   "pay_unit": "year",
    "fits": "Says entry level but asks for 2 years. Co-op terms and real projects may count.",
    "url": "https://mark43.com/list-job/8303515?gh_jid=8303515",
    "skills": [
@@ -37622,37 +37624,6 @@
    "posted": "2026-12-22",
    "checked": "2026-12-24",
    "first_seen": "2026-12-22",
-   "reposted": false
-  },
-  {
-   "id": "sma-Medfar-82781451",
-   "source": "auto",
-   "title": "Sales Development Representative",
-   "company": "Medfar",
-   "city": "Ottawa",
-   "reach": "",
-   "province": "ON",
-   "work": "remote",
-   "role": "Sales",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [
-    "Driver's licence",
-    "Sales quota"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: Driver's licence, Sales quota.",
-   "url": "https://jobs.smartrecruiters.com/Medfar/744000168807229-sales-development-representative-",
-   "skills": [
-    "Salesforce",
-    "B2B"
-   ],
-   "posted": "2026-12-23",
-   "checked": "2026-12-24",
-   "first_seen": "2026-12-23",
    "reposted": false
   },
   {
