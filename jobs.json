@@ -50,8 +50,8 @@
    125000
   ],
   "Finance|all": [
-   62000,
-   13,
+   61000,
+   12,
    52000,
    125000
   ],
@@ -14541,31 +14541,6 @@
     "ITIL"
    ],
    "posted": "2026-05-21",
-   "checked": "2026-12-25",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "gre-pulse-d5178876",
-   "source": "auto",
-   "title": "Locum Biomedical Scientist - Biochemistry - Surrey",
-   "company": "pulse",
-   "city": "Surrey",
-   "reach": "",
-   "province": "BC",
-   "work": "",
-   "role": "Lab and science",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
-   "url": "https://job-boards.greenhouse.io/pulse/jobs/8014298003",
-   "skills": [],
-   "posted": "2026-10-06",
    "checked": "2026-12-25",
    "first_seen": "2026-12-12",
    "reposted": false
@@ -36732,37 +36707,6 @@
    "posted": "2026-10-20",
    "checked": "2026-12-25",
    "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "gre-purposemed-0b51ed2a",
-   "source": "auto",
-   "title": "Accountant",
-   "company": "purposemed",
-   "city": "Remote",
-   "reach": "",
-   "province": "Canada-wide",
-   "work": "remote",
-   "role": "Finance",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [
-    "Professional licence"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 73000,
-   "pay_max": 84000,
-   "pay_unit": "year",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: Professional licence.",
-   "url": "https://www.purposemed.com/careers/open?gh_jid=4765154005",
-   "skills": [
-    "Excel",
-    "QuickBooks",
-    "GAAP"
-   ],
-   "posted": "2026-12-16",
-   "checked": "2026-12-25",
-   "first_seen": "2026-12-17",
    "reposted": false
   },
   {
