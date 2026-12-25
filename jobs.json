@@ -5148,16 +5148,16 @@
    "reposted": false
   },
   {
-   "id": "sma-HaltonHealthcare1-842d5f02",
+   "id": "sma-HaltonHealthcare1-2360924b",
    "source": "auto",
    "title": "Registered Nurse - ICU",
    "company": "Halton Healthcare",
-   "city": "Oakville",
+   "city": "Milton",
    "reach": "",
    "province": "ON",
    "work": "on-site",
    "role": "Healthcare",
-   "ad_says": "Listed as entry level",
+   "ad_says": "No level in title",
    "true_years": 1,
    "blockers": [
     "On-site every day"
@@ -5167,11 +5167,11 @@
    "pay_max": 58.98,
    "pay_unit": "hour",
    "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017514736-registered-nurse-icu",
+   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017514486-registered-nurse-icu",
    "skills": [],
    "posted": "2026-12-17",
    "checked": "2026-12-25",
-   "first_seen": "2026-12-23",
+   "first_seen": "2026-12-25",
    "reposted": false
   },
   {
@@ -8571,34 +8571,6 @@
    "posted": "2026-12-22",
    "checked": "2026-12-25",
    "first_seen": "2026-12-23",
-   "reposted": false
-  },
-  {
-   "id": "sma-HaltonHealthcare1-7936af86",
-   "source": "auto",
-   "title": "Registered Nurse — Program Based Float Pool - Critical Care",
-   "company": "Halton Healthcare",
-   "city": "Oakville",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Healthcare",
-   "ad_says": "Listed as entry level",
-   "true_years": 1,
-   "blockers": [
-    "Professional licence",
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 41.15,
-   "pay_max": 58.98,
-   "pay_unit": "hour",
-   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Professional licence, On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017514776-registered-nurse-program-based-float-pool-critical-care",
-   "skills": [],
-   "posted": "2026-12-17",
-   "checked": "2026-12-25",
-   "first_seen": "2026-12-17",
    "reposted": false
   },
   {
@@ -17386,7 +17358,7 @@
    "reposted": false
   },
   {
-   "id": "sma-HaltonHealthcare1-6c1d5cbe",
+   "id": "sma-HaltonHealthcare1-93b0498b",
    "source": "auto",
    "title": "Registered Nurse",
    "company": "Halton Healthcare",
@@ -17405,11 +17377,11 @@
    "pay_max": 58.98,
    "pay_unit": "hour",
    "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017517026-registered-nurse",
+   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017622006-registered-nurse",
    "skills": [],
-   "posted": "2026-12-17",
+   "posted": "2026-12-24",
    "checked": "2026-12-25",
-   "first_seen": "2026-12-18",
+   "first_seen": "2026-12-25",
    "reposted": false
   },
   {
@@ -21094,38 +21066,6 @@
    "reposted": false
   },
   {
-   "id": "sma-UniversityHealthNetwork-27e59f2e",
-   "source": "auto",
-   "title": "Clinical Research Coordinator I",
-   "company": "University Health Network",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Healthcare",
-   "ad_says": "Entry-level title",
-   "true_years": null,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 38.31,
-   "pay_max": 47.9,
-   "pay_unit": "hour",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000166456389-clinical-research-coordinator-i-",
-   "skills": [
-    "Excel",
-    "PowerPoint",
-    "Outlook",
-    "GCP"
-   ],
-   "posted": "2026-12-10",
-   "checked": "2026-12-25",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "sma-UniversityHealthNetwork-e9638e0f",
    "source": "auto",
    "title": "Dental Assistant",
@@ -21206,33 +21146,6 @@
    "posted": "2026-10-02",
    "checked": "2026-12-25",
    "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "sma-UniversityHealthNetwork-aa8369a9",
-   "source": "auto",
-   "title": "Occupational/Physiotherapist Assistant",
-   "company": "University Health Network",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Healthcare",
-   "ad_says": "Listed as entry level",
-   "true_years": null,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 34.59,
-   "pay_max": 35.11,
-   "pay_unit": "hour",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000168806549-occupational-physiotherapist-assistant",
-   "skills": [],
-   "posted": "2026-12-23",
-   "checked": "2026-12-25",
-   "first_seen": "2026-12-23",
    "reposted": false
   },
   {
@@ -23200,34 +23113,6 @@
    "reposted": false
   },
   {
-   "id": "sma-HaltonHealthcare1-02844d39",
-   "source": "auto",
-   "title": "Renal Assistant",
-   "company": "Halton Healthcare",
-   "city": "Oakville",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "People and admin",
-   "ad_says": "Listed as entry level",
-   "true_years": null,
-   "blockers": [
-    "Shift work",
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Shift work, On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017514586-renal-assistant",
-   "skills": [],
-   "posted": "2026-12-17",
-   "checked": "2026-12-25",
-   "first_seen": "2026-12-17",
-   "reposted": false
-  },
-  {
    "id": "lev-hypersonica-prod-e243e9d6",
    "source": "auto",
    "title": "Executive Assistant",
@@ -24885,7 +24770,7 @@
    "reposted": false
   },
   {
-   "id": "sma-UniversityHealthNetwork-c7b456c3",
+   "id": "sma-UniversityHealthNetwork-98a5ebf0",
    "source": "auto",
    "title": "Registered Practical Nurse - Progressive and Geriatric Rehabilitation Unit",
    "company": "University Health Network",
@@ -24905,11 +24790,11 @@
    "pay_max": 39.8,
    "pay_unit": "hour",
    "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Professional licence, On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000167709209-registered-practical-nurse-progressive-and-geriatric-rehabilitation-unit",
+   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000167704662-registered-practical-nurse-progressive-and-geriatric-rehabilitation-unit",
    "skills": [],
    "posted": "2026-12-17",
    "checked": "2026-12-25",
-   "first_seen": "2026-12-23",
+   "first_seen": "2026-12-25",
    "reposted": false
   },
   {
@@ -25369,64 +25254,6 @@
    "posted": "2026-08-26",
    "checked": "2026-12-25",
    "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "sma-HaltonHealthcare1-6c4b3d3d",
-   "source": "auto",
-   "title": "Registered Practical Nurse - Home Dialysis Assistance Program",
-   "company": "Halton Healthcare",
-   "city": "Oakville",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Healthcare",
-   "ad_says": "Listed as entry level",
-   "true_years": null,
-   "blockers": [
-    "Driver's licence",
-    "Professional licence",
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 36.81,
-   "pay_max": 39.8,
-   "pay_unit": "hour",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Driver's licence, Professional licence, On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017513701-registered-practical-nurse-home-dialysis-assistance-program",
-   "skills": [],
-   "posted": "2026-12-17",
-   "checked": "2026-12-25",
-   "first_seen": "2026-12-17",
-   "reposted": false
-  },
-  {
-   "id": "sma-HaltonHealthcare1-93bb1a0e",
-   "source": "auto",
-   "title": "Registered Practical Nurse - Independent Dialysis",
-   "company": "Halton Healthcare",
-   "city": "Oakville",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Healthcare",
-   "ad_says": "Listed as entry level",
-   "true_years": null,
-   "blockers": [
-    "Driver's licence",
-    "Professional licence",
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 36.81,
-   "pay_max": 39.8,
-   "pay_unit": "hour",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Driver's licence, Professional licence, On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017514526-registered-practical-nurse-independent-dialysis",
-   "skills": [],
-   "posted": "2026-12-17",
-   "checked": "2026-12-25",
-   "first_seen": "2026-12-17",
    "reposted": false
   },
   {
@@ -33975,7 +33802,7 @@
    "reposted": false
   },
   {
-   "id": "sma-HaltonHealthcare1-c4bc8613",
+   "id": "sma-HaltonHealthcare1-b57dd5b8",
    "source": "auto",
    "title": "Occupational Therapist",
    "company": "Halton Healthcare",
@@ -33994,38 +33821,11 @@
    "pay_max": null,
    "pay_unit": "",
    "fits": "Says entry level but asks for 2 years. Co-op terms and real projects may count. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017513956-occupational-therapist",
+   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017592176-occupational-therapist",
    "skills": [],
-   "posted": "2026-12-17",
+   "posted": "2026-12-22",
    "checked": "2026-12-25",
-   "first_seen": "2026-12-17",
-   "reposted": false
-  },
-  {
-   "id": "sma-HaltonHealthcare1-91a9345a",
-   "source": "auto",
-   "title": "Registered Nurse - Birthing Suite",
-   "company": "Halton Healthcare",
-   "city": "Oakville",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Healthcare",
-   "ad_says": "Listed as entry level",
-   "true_years": 2,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 41.15,
-   "pay_max": 58.98,
-   "pay_unit": "hour",
-   "fits": "Says entry level but asks for 2 years. Co-op terms and real projects may count. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/HaltonHealthcare1/3743990017514226-registered-nurse-birthing-suite",
-   "skills": [],
-   "posted": "2026-12-17",
-   "checked": "2026-12-25",
-   "first_seen": "2026-12-17",
+   "first_seen": "2026-12-25",
    "reposted": false
   },
   {
