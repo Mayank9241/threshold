@@ -9438,7 +9438,7 @@
    "reposted": false
   },
   {
-   "id": "gre-chargepoint-f22eab80",
+   "id": "gre-chargepoint-8531d78e",
    "source": "auto",
    "title": "Metro Field Engineer",
    "company": "ChargePoint",
@@ -9455,11 +9455,11 @@
     "Shift work"
    ],
    "eligibility": "unstated",
-   "pay_min": 37.31,
-   "pay_max": 50.47,
+   "pay_min": 29.71,
+   "pay_max": 40.19,
    "pay_unit": "hour",
    "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Driver's licence, Sales quota, Shift work.",
-   "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970008002",
+   "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970029002",
    "skills": [
     "Salesforce",
     "Zendesk",
@@ -9470,7 +9470,7 @@
    "posted": "2026-12-02",
    "checked": "2026-12-27",
    "first_seen": "2026-12-27",
-   "reposted": false
+   "reposted": true
   },
   {
    "id": "sma-EgisGroup-3c5e8009",
@@ -12018,35 +12018,6 @@
    "reposted": false
   },
   {
-   "id": "gre-mediabrands-81d51001",
-   "source": "auto",
-   "title": "Media Experts - Buyer, Investments",
-   "company": "Mediabrands",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "hybrid",
-   "role": "Operations",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": 45000,
-   "pay_max": 50000,
-   "pay_unit": "year",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
-   "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5159868007",
-   "skills": [
-    "Excel",
-    "PowerPoint",
-    "Word"
-   ],
-   "posted": "2026-06-10",
-   "checked": "2026-12-27",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "gre-mediabrands-807f2f0c",
    "source": "auto",
    "title": "Media Experts - Buyer, Investments",
@@ -12065,6 +12036,35 @@
    "pay_unit": "year",
    "fits": "The ad gives no years of experience. Read the duties to judge the level.",
    "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5148325007",
+   "skills": [
+    "Excel",
+    "PowerPoint",
+    "Word"
+   ],
+   "posted": "2026-06-10",
+   "checked": "2026-12-27",
+   "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "gre-mediabrands-81d51001",
+   "source": "auto",
+   "title": "Media Experts - Buyer, Investments",
+   "company": "Mediabrands",
+   "city": "Toronto",
+   "reach": "",
+   "province": "ON",
+   "work": "hybrid",
+   "role": "Operations",
+   "ad_says": "No level in title",
+   "true_years": null,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": 45000,
+   "pay_max": 50000,
+   "pay_unit": "year",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
+   "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5159868007",
    "skills": [
     "Excel",
     "PowerPoint",
@@ -15542,11 +15542,11 @@
    "reposted": false
   },
   {
-   "id": "gre-bestversionmedia-e878f640",
+   "id": "gre-bestversionmedia-3ba7003c",
    "source": "auto",
    "title": "Advertising Sales Representative",
    "company": "Best Version Media",
-   "city": "Calgary",
+   "city": "Edmonton",
    "reach": "",
    "province": "AB",
    "work": "",
@@ -15561,12 +15561,12 @@
    "pay_max": null,
    "pay_unit": "",
    "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Sales quota.",
-   "url": "https://job-boards.greenhouse.io/bestversionmedia/jobs/4373942009",
+   "url": "https://job-boards.greenhouse.io/bestversionmedia/jobs/4374023009",
    "skills": [],
    "posted": "2026-08-18",
    "checked": "2026-12-27",
    "first_seen": "2026-12-27",
-   "reposted": false
+   "reposted": true
   },
   {
    "id": "gre-bestversionmedia-23d526e3",
@@ -22449,11 +22449,11 @@
    "reposted": false
   },
   {
-   "id": "gre-bestversionmedia-8ec836fa",
+   "id": "gre-bestversionmedia-d33d1d46",
    "source": "auto",
    "title": "Media Sales Representative",
    "company": "Best Version Media",
-   "city": "Newmarket",
+   "city": "Mississauga",
    "reach": "",
    "province": "ON",
    "work": "",
@@ -22469,12 +22469,12 @@
    "pay_max": null,
    "pay_unit": "",
    "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Driver's licence, Sales quota.",
-   "url": "https://job-boards.greenhouse.io/bestversionmedia/jobs/4366729009",
+   "url": "https://job-boards.greenhouse.io/bestversionmedia/jobs/4366726009",
    "skills": [],
    "posted": "2026-08-12",
    "checked": "2026-12-27",
    "first_seen": "2026-12-27",
-   "reposted": false
+   "reposted": true
   },
   {
    "id": "gre-bestversionmedia-f51c86ff",
