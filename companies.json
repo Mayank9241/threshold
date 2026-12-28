@@ -1566,5 +1566,10 @@
   {"ats": "ashby", "slug": "revel", "name": "Revel"},
   {"ats": "bamboohr", "slug": "rocscience", "name": "Rocscience"},
   {"ats": "bamboohr", "slug": "tggaccounting", "name": "TGG Accounting"},
-  {"ats": "smartrecruiters", "slug": "Veolia", "name": "Veolia"}
+  {"ats": "smartrecruiters", "slug": "Veolia", "name": "Veolia"},
+  {"ats": "bamboohr", "slug": "marsdd", "name": "MaRS Discovery District"},
+  {"ats": "lever", "slug": "mindy", "name": "Mindy Support"},
+  {"ats": "bamboohr", "slug": "rallyassets", "name": "Rally Assets"},
+  {"ats": "ashby", "slug": "sophos", "name": "Sophos"},
+  {"ats": "smartrecruiters", "slug": "techo-bloc", "name": "Techo-Bloc"}
 ]
