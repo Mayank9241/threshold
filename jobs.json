@@ -56,16 +56,16 @@
    125000
   ],
   "Operations|ON": [
-   67000,
-   18,
+   71000,
+   19,
    48000,
-   105000
+   125000
   ],
   "Operations|all": [
    62000,
-   35,
+   36,
    45000,
-   105000
+   125000
   ],
   "Consulting and research|ON": [
    86000,
@@ -7615,36 +7615,6 @@
    "reposted": false
   },
   {
-   "id": "gre-toast-a12d6d58",
-   "source": "auto",
-   "title": "Hotel Franchise Account Executive",
-   "company": "toast",
-   "city": "Vancouver",
-   "reach": "",
-   "province": "BC",
-   "work": "hybrid",
-   "role": "Sales",
-   "ad_says": "No level in title",
-   "true_years": 1,
-   "blockers": [
-    "Sales quota"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
-   "url": "https://careers.toasttab.com/jobs?gh_jid=8500814",
-   "skills": [
-    "Salesforce",
-    "CRM"
-   ],
-   "posted": "2026-12-18",
-   "checked": "2026-12-28",
-   "first_seen": "2026-12-26",
-   "reposted": false
-  },
-  {
    "id": "gre-toast-316e2cb2",
    "source": "auto",
    "title": "Hotel Franchise Account Executive",
@@ -7665,6 +7635,36 @@
    "pay_unit": "",
    "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8500880",
+   "skills": [
+    "Salesforce",
+    "CRM"
+   ],
+   "posted": "2026-12-18",
+   "checked": "2026-12-28",
+   "first_seen": "2026-12-26",
+   "reposted": false
+  },
+  {
+   "id": "gre-toast-a12d6d58",
+   "source": "auto",
+   "title": "Hotel Franchise Account Executive",
+   "company": "toast",
+   "city": "Vancouver",
+   "reach": "",
+   "province": "BC",
+   "work": "hybrid",
+   "role": "Sales",
+   "ad_says": "No level in title",
+   "true_years": 1,
+   "blockers": [
+    "Sales quota"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8500814",
    "skills": [
     "Salesforce",
     "CRM"
@@ -9405,7 +9405,7 @@
    "reposted": false
   },
   {
-   "id": "gre-chargepoint-8531d78e",
+   "id": "gre-chargepoint-f22eab80",
    "source": "auto",
    "title": "Metro Field Engineer",
    "company": "ChargePoint",
@@ -9422,11 +9422,11 @@
     "Shift work"
    ],
    "eligibility": "unstated",
-   "pay_min": 29.71,
-   "pay_max": 40.19,
+   "pay_min": 37.31,
+   "pay_max": 50.47,
    "pay_unit": "hour",
    "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Driver's licence, Sales quota, Shift work.",
-   "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970029002",
+   "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970008002",
    "skills": [
     "Salesforce",
     "Zendesk",
@@ -9436,8 +9436,8 @@
    ],
    "posted": "2026-12-02",
    "checked": "2026-12-28",
-   "first_seen": "2026-12-27",
-   "reposted": true
+   "first_seen": "2026-12-28",
+   "reposted": false
   },
   {
    "id": "sma-EgisGroup-3c5e8009",
@@ -11985,35 +11985,6 @@
    "reposted": false
   },
   {
-   "id": "gre-mediabrands-807f2f0c",
-   "source": "auto",
-   "title": "Media Experts - Buyer, Investments",
-   "company": "Mediabrands",
-   "city": "Montréal",
-   "reach": "",
-   "province": "QC",
-   "work": "hybrid",
-   "role": "Operations",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": 45000,
-   "pay_max": 50000,
-   "pay_unit": "year",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
-   "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5148325007",
-   "skills": [
-    "Excel",
-    "PowerPoint",
-    "Word"
-   ],
-   "posted": "2026-06-10",
-   "checked": "2026-12-28",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "gre-mediabrands-81d51001",
    "source": "auto",
    "title": "Media Experts - Buyer, Investments",
@@ -12032,6 +12003,35 @@
    "pay_unit": "year",
    "fits": "The ad gives no years of experience. Read the duties to judge the level.",
    "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5159868007",
+   "skills": [
+    "Excel",
+    "PowerPoint",
+    "Word"
+   ],
+   "posted": "2026-06-10",
+   "checked": "2026-12-28",
+   "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "gre-mediabrands-807f2f0c",
+   "source": "auto",
+   "title": "Media Experts - Buyer, Investments",
+   "company": "Mediabrands",
+   "city": "Montréal",
+   "reach": "",
+   "province": "QC",
+   "work": "hybrid",
+   "role": "Operations",
+   "ad_says": "No level in title",
+   "true_years": null,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": 45000,
+   "pay_max": 50000,
+   "pay_unit": "year",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
+   "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5148325007",
    "skills": [
     "Excel",
     "PowerPoint",
@@ -15509,11 +15509,11 @@
    "reposted": false
   },
   {
-   "id": "gre-bestversionmedia-3ba7003c",
+   "id": "gre-bestversionmedia-e878f640",
    "source": "auto",
    "title": "Advertising Sales Representative",
    "company": "Best Version Media",
-   "city": "Edmonton",
+   "city": "Calgary",
    "reach": "",
    "province": "AB",
    "work": "",
@@ -15528,12 +15528,12 @@
    "pay_max": null,
    "pay_unit": "",
    "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Sales quota.",
-   "url": "https://job-boards.greenhouse.io/bestversionmedia/jobs/4374023009",
+   "url": "https://job-boards.greenhouse.io/bestversionmedia/jobs/4373942009",
    "skills": [],
    "posted": "2026-08-18",
    "checked": "2026-12-28",
-   "first_seen": "2026-12-27",
-   "reposted": true
+   "first_seen": "2026-12-28",
+   "reposted": false
   },
   {
    "id": "gre-bestversionmedia-23d526e3",
@@ -22416,11 +22416,11 @@
    "reposted": false
   },
   {
-   "id": "gre-bestversionmedia-d33d1d46",
+   "id": "gre-bestversionmedia-8ec836fa",
    "source": "auto",
    "title": "Media Sales Representative",
    "company": "Best Version Media",
-   "city": "Mississauga",
+   "city": "Newmarket",
    "reach": "",
    "province": "ON",
    "work": "",
@@ -22436,12 +22436,12 @@
    "pay_max": null,
    "pay_unit": "",
    "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Driver's licence, Sales quota.",
-   "url": "https://job-boards.greenhouse.io/bestversionmedia/jobs/4366726009",
+   "url": "https://job-boards.greenhouse.io/bestversionmedia/jobs/4366729009",
    "skills": [],
    "posted": "2026-08-12",
    "checked": "2026-12-28",
-   "first_seen": "2026-12-27",
-   "reposted": true
+   "first_seen": "2026-12-28",
+   "reposted": false
   },
   {
    "id": "gre-bestversionmedia-f51c86ff",
@@ -26823,6 +26823,34 @@
    "posted": "2026-09-02",
    "checked": "2026-12-28",
    "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "ash-dedale-intelligence-f9c2bc28",
+   "source": "auto",
+   "title": "[Toronto] Investment & Strategy Associate",
+   "company": "Dedale Intelligence",
+   "city": "Toronto",
+   "reach": "",
+   "province": "ON",
+   "work": "",
+   "role": "Operations",
+   "ad_says": "Entry-level title",
+   "true_years": 2,
+   "blockers": [],
+   "eligibility": "open",
+   "pay_min": 110000,
+   "pay_max": 140000,
+   "pay_unit": "year",
+   "fits": "Says entry level but asks for 2 years. Co-op terms and real projects may count.",
+   "url": "https://jobs.ashbyhq.com/dedale-intelligence/387d4fb3-eb91-4a76-b3db-5d065554ace4",
+   "skills": [
+    "Excel",
+    "B2B"
+   ],
+   "posted": "2026-12-28",
+   "checked": "2026-12-28",
+   "first_seen": "2026-12-28",
    "reposted": false
   },
   {
@@ -32618,33 +32646,6 @@
    "reposted": false
   },
   {
-   "id": "sma-CityOfMission-0521cde5",
-   "source": "auto",
-   "title": "Administrative Clerks - RCMP (Auxiliary) (2026-50)",
-   "company": "City of Mission",
-   "city": "Mission",
-   "reach": "",
-   "province": "BC",
-   "work": "on-site",
-   "role": "Finance",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/CityOfMission/744000165849478-administrative-clerks-rcmp-auxiliary-2026-50-",
-   "skills": [],
-   "posted": "2026-12-07",
-   "checked": "2026-12-28",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "bam-clearwaygroup-f670af23",
    "source": "auto",
    "title": "Administrator, Division Services",
@@ -38416,7 +38417,7 @@
    "reposted": false
   },
   {
-   "id": "ash-alan-dc2e17c2",
+   "id": "ash-alan-b8ad074e",
    "source": "auto",
    "title": "Account Executive - Canada 🇨🇦",
    "company": "Alan",
@@ -38437,14 +38438,14 @@
    "pay_max": null,
    "pay_unit": "",
    "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: Sales quota, Professional licence, On-site every day.",
-   "url": "https://jobs.ashbyhq.com/alan/e360b57d-3577-4e43-8c05-e51a81cd18bf",
+   "url": "https://jobs.ashbyhq.com/alan/9f54bf65-8b29-4a31-bd67-804f82082815",
    "skills": [
     "B2B"
    ],
-   "posted": "2026-12-18",
+   "posted": "2026-12-28",
    "checked": "2026-12-28",
-   "first_seen": "2026-12-18",
-   "reposted": false
+   "first_seen": "2026-12-28",
+   "reposted": true
   },
   {
    "id": "bam-allrock-06bcdc07",
