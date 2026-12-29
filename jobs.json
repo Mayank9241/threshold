@@ -9,7 +9,7 @@
   ],
   "Customer support|all": [
    60000,
-   17,
+   16,
    40000,
    230000
   ],
@@ -25,15 +25,9 @@
    46000,
    250000
   ],
-  "Engineering|BC": [
-   109000,
-   3,
-   68000,
-   109000
-  ],
   "Engineering|all": [
-   85000,
-   10,
+   80000,
+   9,
    58000,
    110000
   ],
@@ -50,8 +44,8 @@
    125000
   ],
   "Finance|all": [
-   62000,
-   13,
+   61000,
+   12,
    52000,
    125000
   ],
@@ -63,7 +57,7 @@
   ],
   "Operations|all": [
    62000,
-   35,
+   36,
    45000,
    125000
   ],
@@ -121,12 +115,6 @@
    51000,
    225000
   ],
-  "Customer support|ON": [
-   65000,
-   10,
-   51000,
-   230000
-  ],
   "Development|QC": [
    81000,
    3,
@@ -152,8 +140,8 @@
    125000
   ],
   "Risk and compliance|all": [
-   81000,
-   7,
+   78000,
+   6,
    58000,
    125000
   ],
@@ -191,7 +179,7 @@
    76000,
    4,
    58000,
-   120000
+   111000
   ],
   "Lab and science|all": [
    81000,
@@ -204,6 +192,12 @@
    14,
    52000,
    195000
+  ],
+  "Operations|QC": [
+   64000,
+   4,
+   48000,
+   69000
   ],
   "Customer success|ON": [
    64000,
@@ -247,11 +241,11 @@
    95000,
    181000
   ],
-  "Operations|QC": [
-   69000,
-   3,
-   48000,
-   69000
+  "Customer support|ON": [
+   70000,
+   9,
+   51000,
+   230000
   ],
   "Data|ON": [
    105000,
@@ -1613,36 +1607,6 @@
    "reposted": false
   },
   {
-   "id": "ash-loopio-0a93388b",
-   "source": "auto",
-   "title": "Customer Support Specialist I",
-   "company": "Loopio",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "remote",
-   "role": "Customer support",
-   "ad_says": "Entry-level title",
-   "true_years": 1,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": 55000,
-   "pay_max": 60000,
-   "pay_unit": "year",
-   "fits": "Asks for about a year. Co-op, part-time or related work should count.",
-   "url": "https://jobs.ashbyhq.com/loopio/960fc9e3-a884-4261-b8d8-39ffde817693",
-   "skills": [
-    "Slack",
-    "Jira",
-    "Zendesk",
-    "SaaS"
-   ],
-   "posted": "2026-12-15",
-   "checked": "2026-12-29",
-   "first_seen": "2026-12-16",
-   "reposted": false
-  },
-  {
    "id": "gre-lyft-80f6bd2c",
    "source": "auto",
    "title": "Android Software Developer, Lyft Urban Solutions",
@@ -2933,31 +2897,6 @@
    "reposted": false
   },
   {
-   "id": "ash-wealthsimple-22b4df09",
-   "source": "auto",
-   "title": "Specialist, Counterparty Credit Risk",
-   "company": "Wealthsimple",
-   "city": "Remote",
-   "reach": "",
-   "province": "Canada-wide",
-   "work": "remote",
-   "role": "Risk and compliance",
-   "ad_says": "No level in title",
-   "true_years": 1,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": 73600,
-   "pay_max": 92000,
-   "pay_unit": "year",
-   "fits": "Asks for about a year. Co-op, part-time or related work should count.",
-   "url": "https://jobs.ashbyhq.com/wealthsimple/ed9628aa-3401-4f07-a329-0ca425258da1",
-   "skills": [],
-   "posted": "2026-10-29",
-   "checked": "2026-12-29",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "lev-getwingapp-f2a59abb",
    "source": "auto",
    "title": "GTM Associate",
@@ -3393,34 +3332,6 @@
    "posted": "2026-11-24",
    "checked": "2026-12-29",
    "first_seen": "2026-12-17",
-   "reposted": false
-  },
-  {
-   "id": "gre-moneymart-995f2e3d",
-   "source": "auto",
-   "title": "Financial Service Representative",
-   "company": "moneymart",
-   "city": "Halifax",
-   "reach": "",
-   "province": "NS",
-   "work": "",
-   "role": "Finance",
-   "ad_says": "No level in title",
-   "true_years": 1,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for about a year. Co-op, part-time or related work should count.",
-   "url": "https://job-boards.greenhouse.io/moneymart/jobs/5503923008",
-   "skills": [
-    "First Aid",
-    "CPR"
-   ],
-   "posted": "2026-12-07",
-   "checked": "2026-12-29",
-   "first_seen": "2026-12-12",
    "reposted": false
   },
   {
@@ -4287,6 +4198,35 @@
    "reposted": false
   },
   {
+   "id": "ash-datatonic-96dafed4",
+   "source": "auto",
+   "title": "People Operations Coordinator",
+   "company": "Datatonic",
+   "city": "Montreal",
+   "reach": "",
+   "province": "QC",
+   "work": "remote",
+   "role": "Operations",
+   "ad_says": "No level in title",
+   "true_years": 1,
+   "blockers": [
+    "French required"
+   ],
+   "eligibility": "unstated",
+   "pay_min": 55000,
+   "pay_max": 65000,
+   "pay_unit": "year",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: French required.",
+   "url": "https://jobs.ashbyhq.com/datatonic/6869934f-b701-44d8-afef-eae16d38724d",
+   "skills": [
+    "Slack"
+   ],
+   "posted": "2026-12-29",
+   "checked": "2026-12-29",
+   "first_seen": "2026-12-29",
+   "reposted": false
+  },
+  {
    "id": "gre-doordashcanada-6ed58bda",
    "source": "auto",
    "title": "Associate, Sales Compliance",
@@ -4442,33 +4382,6 @@
    "posted": "2026-12-16",
    "checked": "2026-12-29",
    "first_seen": "2026-12-17",
-   "reposted": false
-  },
-  {
-   "id": "lev-evr-66f4002e",
-   "source": "auto",
-   "title": "Engineer In Training, Short Range",
-   "company": "Elk Valley Resources",
-   "city": "Elkford",
-   "reach": "",
-   "province": "BC",
-   "work": "on-site",
-   "role": "Engineering",
-   "ad_says": "No level in title",
-   "true_years": 1,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 91300,
-   "pay_max": 126800,
-   "pay_unit": "year",
-   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: On-site every day.",
-   "url": "https://jobs.lever.co/evr/88a5fa23-56f1-44ea-9308-e49a8ce0434c",
-   "skills": [],
-   "posted": "2026-08-31",
-   "checked": "2026-12-29",
-   "first_seen": "2026-12-14",
    "reposted": false
   },
   {
@@ -8337,8 +8250,8 @@
     "On-site every day"
    ],
    "eligibility": "unstated",
-   "pay_min": 110000,
-   "pay_max": 130000,
+   "pay_min": 93100,
+   "pay_max": 129300,
    "pay_unit": "year",
    "fits": "No experience asked for. Check before you apply: Driver's licence, On-site every day.",
    "url": "https://jobs.lever.co/evr/5f8c6cba-b921-4640-9ec3-c377f90ec60e",
@@ -10135,6 +10048,33 @@
    "reposted": false
   },
   {
+   "id": "sma-CEDA1-7bb91aaf",
+   "source": "auto",
+   "title": "HSE IT Specialist",
+   "company": "CEDA",
+   "city": "Calgary",
+   "reach": "",
+   "province": "AB",
+   "work": "hybrid",
+   "role": "IT support",
+   "ad_says": "Listed as entry level",
+   "true_years": null,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
+   "url": "https://jobs.smartrecruiters.com/CEDA1/744000169254939-hse-it-specialist",
+   "skills": [
+    "SharePoint"
+   ],
+   "posted": "2026-12-29",
+   "checked": "2026-12-29",
+   "first_seen": "2026-12-29",
+   "reposted": false
+  },
+  {
    "id": "gre-canonical-9eafc4d3",
    "source": "auto",
    "title": "Graduate Sales Development Representative - Canada (Remote)",
@@ -10716,6 +10656,31 @@
    "reposted": false
   },
   {
+   "id": "gre-erc8585757pathlight53t353-529edae7",
+   "source": "auto",
+   "title": "Program Coordinator",
+   "company": "ERC Pathlight",
+   "city": "Canada",
+   "reach": "",
+   "province": "Canada-wide",
+   "work": "",
+   "role": "Operations",
+   "ad_says": "No level in title",
+   "true_years": null,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
+   "url": "https://job-boards.greenhouse.io/erc8585757pathlight53t353/jobs/4571533009",
+   "skills": [],
+   "posted": "2026-12-29",
+   "checked": "2026-12-29",
+   "first_seen": "2026-12-29",
+   "reposted": false
+  },
+  {
    "id": "lev-electricmind-1b2d3ff4",
    "source": "auto",
    "title": "AI SDLC  Trainer/Coach",
@@ -10761,35 +10726,6 @@
    "url": "https://jobs.ashbyhq.com/ElevenLabs/e2bc0a9f-15b5-49a1-a796-2dc9b2f5b7ac",
    "skills": [],
    "posted": "2026-08-20",
-   "checked": "2026-12-29",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "gre-emplifi-8b85c3df",
-   "source": "auto",
-   "title": "Business Development Representative - North America",
-   "company": "Emplifi",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "remote",
-   "role": "Sales",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
-   "url": "https://job-boards.greenhouse.io/emplifi/jobs/8206810003",
-   "skills": [
-    "CRM",
-    "B2B",
-    "Agile"
-   ],
-   "posted": "2026-11-18",
    "checked": "2026-12-29",
    "first_seen": "2026-12-12",
    "reposted": false
@@ -11333,31 +11269,6 @@
    "posted": "2026-11-10",
    "checked": "2026-12-29",
    "first_seen": "2026-12-22",
-   "reposted": false
-  },
-  {
-   "id": "gre-homesalive-080bc511",
-   "source": "auto",
-   "title": "Customer Service Representative (Full Time)",
-   "company": "Homes Alive Pets",
-   "city": "Kelowna",
-   "reach": "",
-   "province": "BC",
-   "work": "",
-   "role": "Customer support",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
-   "url": "https://www.homesalive.ca/jobs?gh_jid=8202898003",
-   "skills": [],
-   "posted": "2026-11-17",
-   "checked": "2026-12-29",
-   "first_seen": "2026-12-12",
    "reposted": false
   },
   {
@@ -12017,35 +11928,6 @@
    "reposted": false
   },
   {
-   "id": "gre-mediabrands-81d51001",
-   "source": "auto",
-   "title": "Media Experts - Buyer, Investments",
-   "company": "Mediabrands",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "hybrid",
-   "role": "Operations",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": 45000,
-   "pay_max": 50000,
-   "pay_unit": "year",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
-   "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5159868007",
-   "skills": [
-    "Excel",
-    "PowerPoint",
-    "Word"
-   ],
-   "posted": "2026-06-10",
-   "checked": "2026-12-29",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "gre-mediabrands-807f2f0c",
    "source": "auto",
    "title": "Media Experts - Buyer, Investments",
@@ -12064,6 +11946,35 @@
    "pay_unit": "year",
    "fits": "The ad gives no years of experience. Read the duties to judge the level.",
    "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5148325007",
+   "skills": [
+    "Excel",
+    "PowerPoint",
+    "Word"
+   ],
+   "posted": "2026-06-10",
+   "checked": "2026-12-29",
+   "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "gre-mediabrands-81d51001",
+   "source": "auto",
+   "title": "Media Experts - Buyer, Investments",
+   "company": "Mediabrands",
+   "city": "Toronto",
+   "reach": "",
+   "province": "ON",
+   "work": "hybrid",
+   "role": "Operations",
+   "ad_says": "No level in title",
+   "true_years": null,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": 45000,
+   "pay_max": 50000,
+   "pay_unit": "year",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
+   "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5159868007",
    "skills": [
     "Excel",
     "PowerPoint",
@@ -16189,35 +16100,6 @@
    "reposted": false
   },
   {
-   "id": "bam-charter-9fc9473e",
-   "source": "auto",
-   "title": "Junior Network Analyst",
-   "company": "Charter",
-   "city": "Victoria",
-   "reach": "",
-   "province": "BC",
-   "work": "on-site",
-   "role": "IT support",
-   "ad_says": "Entry-level title",
-   "true_years": null,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://charter.bamboohr.com/careers/241",
-   "skills": [
-    "Excel"
-   ],
-   "posted": "2026-12-22",
-   "checked": "2026-12-29",
-   "first_seen": "2026-12-22",
-   "reposted": false
-  },
-  {
    "id": "gre-clariness-b8197a18",
    "source": "auto",
    "title": "Freelance - Medical Customer Service Representative - Canada (French & English)",
@@ -19852,36 +19734,6 @@
    "reposted": false
   },
   {
-   "id": "lev-sait-d5f99285",
-   "source": "auto",
-   "title": "Building Patrol Officer",
-   "company": "Sait",
-   "city": "Calgary",
-   "reach": "",
-   "province": "AB",
-   "work": "on-site",
-   "role": "People and admin",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.lever.co/sait/92aa9ce6-6719-4dab-9f80-9c42209306d8",
-   "skills": [
-    "First Aid",
-    "CPR"
-   ],
-   "posted": "2026-12-14",
-   "checked": "2026-12-29",
-   "first_seen": "2026-12-15",
-   "reposted": false
-  },
-  {
    "id": "bam-seabirdisland-dae1e30b",
    "source": "auto",
    "title": "On-Call Education Assistant",
@@ -20585,6 +20437,38 @@
    "posted": "2026-12-21",
    "checked": "2026-12-29",
    "first_seen": "2026-12-26",
+   "reposted": false
+  },
+  {
+   "id": "sma-Sutherland-415a7525",
+   "source": "auto",
+   "title": "Bilingual (FR/EN) Customer Service Support| Healthcare | Work-At-Home",
+   "company": "Sutherland",
+   "city": "Edmundston",
+   "reach": "",
+   "province": "NB",
+   "work": "remote",
+   "role": "Customer support",
+   "ad_says": "No level in title",
+   "true_years": null,
+   "blockers": [
+    "French required"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: French required.",
+   "url": "https://jobs.smartrecruiters.com/Sutherland/744000169239590-bilingual-fr-en-customer-service-support-healthcare-work-at-home",
+   "skills": [
+    "Excel",
+    "PowerPoint",
+    "Word",
+    "Outlook"
+   ],
+   "posted": "2026-12-29",
+   "checked": "2026-12-29",
+   "first_seen": "2026-12-29",
    "reposted": false
   },
   {
@@ -25570,6 +25454,35 @@
    "reposted": false
   },
   {
+   "id": "lev-trailappliances-0b0963c8",
+   "source": "auto",
+   "title": "Sales Representative Cloverdale - unlimited earning potential (1226)",
+   "company": "Trail Appliances Ltd.",
+   "city": "Surrey",
+   "reach": "",
+   "province": "BC",
+   "work": "on-site",
+   "role": "Sales",
+   "ad_says": "No level in title",
+   "true_years": null,
+   "blockers": [
+    "Sales quota",
+    "Shift work",
+    "On-site every day"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Sales quota, Shift work, On-site every day.",
+   "url": "https://jobs.lever.co/trailappliances/b8af9708-8cb7-4871-a7fc-e5fc672f3033",
+   "skills": [],
+   "posted": "2026-12-29",
+   "checked": "2026-12-29",
+   "first_seen": "2026-12-29",
+   "reposted": false
+  },
+  {
    "id": "gre-2k-0a5aad78",
    "source": "auto",
    "title": "Game Designer (Live Content)",
@@ -27353,34 +27266,6 @@
    "reposted": false
   },
   {
-   "id": "bam-elasticpath-06f8192c",
-   "source": "auto",
-   "title": "Financial Accountant",
-   "company": "Elasticpath",
-   "city": "Vancouver",
-   "reach": "",
-   "province": "Canada-wide",
-   "work": "remote",
-   "role": "Finance",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": 65000,
-   "pay_max": 90000,
-   "pay_unit": "year",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count.",
-   "url": "https://elasticpath.bamboohr.com/careers/9",
-   "skills": [
-    "NetSuite",
-    "GAAP"
-   ],
-   "posted": "2026-10-28",
-   "checked": "2026-12-29",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "lev-electricmind-015cc901",
    "source": "auto",
    "title": "Business Systems Analyst",
@@ -27662,31 +27547,6 @@
    "reposted": false
   },
   {
-   "id": "lev-flynncompanies-90b577e9",
-   "source": "auto",
-   "title": "Accounts Payable Administrator - PCard Program",
-   "company": "Flynn Group of Companies",
-   "city": "Mississauga",
-   "reach": "",
-   "province": "ON",
-   "work": "hybrid",
-   "role": "Finance",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count.",
-   "url": "https://jobs.lever.co/flynncompanies/1a95133e-e1d1-4624-a5e3-990278cad450",
-   "skills": [],
-   "posted": "2026-12-07",
-   "checked": "2026-12-29",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "sma-GDMSI-b183c84d",
    "source": "auto",
    "title": "Systems Engineer, Land C5ISR - Tactical Communications",
@@ -27740,31 +27600,6 @@
    "posted": "2026-12-16",
    "checked": "2026-12-29",
    "first_seen": "2026-12-28",
-   "reposted": false
-  },
-  {
-   "id": "lev-gettyimages-f9c3f908",
-   "source": "auto",
-   "title": "Creator Engagement Specialist",
-   "company": "Getty Images",
-   "city": "Calgary",
-   "reach": "",
-   "province": "AB",
-   "work": "hybrid",
-   "role": "Other",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count.",
-   "url": "https://jobs.lever.co/gettyimages/c6206147-0f7b-4bf8-9237-dce0b90a03ae",
-   "skills": [],
-   "posted": "2026-12-09",
-   "checked": "2026-12-29",
-   "first_seen": "2026-12-12",
    "reposted": false
   },
   {
@@ -31955,6 +31790,36 @@
    "reposted": false
   },
   {
+   "id": "lev-alliedreit-8e989460",
+   "source": "auto",
+   "title": "Analyst, Service Desk",
+   "company": "Allied",
+   "city": "Toronto",
+   "reach": "",
+   "province": "ON",
+   "work": "on-site",
+   "role": "Customer support",
+   "ad_says": "No level in title",
+   "true_years": 2,
+   "blockers": [
+    "On-site every day"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: On-site every day.",
+   "url": "https://jobs.lever.co/alliedreit/7c6d4792-87ab-44b9-bb45-7a9681a74d5c",
+   "skills": [
+    "Microsoft 365",
+    "Azure"
+   ],
+   "posted": "2026-12-29",
+   "checked": "2026-12-29",
+   "first_seen": "2026-12-29",
+   "reposted": false
+  },
+  {
    "id": "bam-allrock-8642f14f",
    "source": "auto",
    "title": "Estimator",
@@ -34769,35 +34634,6 @@
    "reposted": false
   },
   {
-   "id": "gre-gomotive-34d33c50",
-   "source": "auto",
-   "title": "Mid Market  Account Executive- Quebec",
-   "company": "Motive",
-   "city": "Remote",
-   "reach": "",
-   "province": "Canada-wide",
-   "work": "remote",
-   "role": "Sales",
-   "ad_says": "No level in title",
-   "true_years": 2,
-   "blockers": [
-    "Sales quota"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: Sales quota.",
-   "url": "https://job-boards.greenhouse.io/gomotive/jobs/8864587002",
-   "skills": [
-    "SaaS"
-   ],
-   "posted": "2026-10-16",
-   "checked": "2026-12-29",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "ash-nascent-72949ee8",
    "source": "auto",
    "title": "Software Engineer, Data Acquisition",
@@ -36534,33 +36370,6 @@
    "reposted": false
   },
   {
-   "id": "sma-UniversityHealthNetwork-54bfcf66",
-   "source": "auto",
-   "title": "Social Worker - Neurovascular Stroke Unit",
-   "company": "University Health Network",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Other",
-   "ad_says": "Listed as entry level",
-   "true_years": 2,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": 44.45,
-   "pay_max": 55.57,
-   "pay_unit": "hour",
-   "fits": "Says entry level but asks for 2 years. Co-op terms and real projects may count. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000167298338-social-worker-neurovascular-stroke-unit",
-   "skills": [],
-   "posted": "2026-12-15",
-   "checked": "2026-12-29",
-   "first_seen": "2026-12-16",
-   "reposted": false
-  },
-  {
    "id": "sma-Veolia-134de539",
    "source": "auto",
    "title": "Coordinateur/trice Logistique",
@@ -36931,37 +36740,6 @@
    "posted": "2026-12-18",
    "checked": "2026-12-29",
    "first_seen": "2026-12-21",
-   "reposted": false
-  },
-  {
-   "id": "gre-zoominfo-e4c00c0e",
-   "source": "auto",
-   "title": "Research Specialist I",
-   "company": "Zoominfo",
-   "city": "Vancouver",
-   "reach": "",
-   "province": "BC",
-   "work": "hybrid",
-   "role": "Consulting and research",
-   "ad_says": "Entry-level title",
-   "true_years": 2,
-   "blockers": [
-    "Sales quota"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Says entry level but asks for 2 years. Co-op terms and real projects may count. Check before you apply: Sales quota.",
-   "url": "https://www.zoominfo.com/careers?gh_jid=8906825002",
-   "skills": [
-    "Excel",
-    "Google Sheets",
-    "B2B"
-   ],
-   "posted": "2026-11-03",
-   "checked": "2026-12-29",
-   "first_seen": "2026-12-12",
    "reposted": false
   },
   {
