@@ -13,6 +13,18 @@
    40000,
    230000
   ],
+  "Development|ON": [
+   106000,
+   18,
+   71000,
+   182000
+  ],
+  "Development|all": [
+   100000,
+   37,
+   55000,
+   210000
+  ],
   "Sales|ON": [
    88000,
    33,
@@ -57,7 +69,7 @@
   ],
   "Operations|all": [
    62000,
-   35,
+   36,
    45000,
    125000
   ],
@@ -79,18 +91,6 @@
    48000,
    69000
   ],
-  "Development|ON": [
-   112000,
-   17,
-   71000,
-   182000
-  ],
-  "Development|all": [
-   105000,
-   36,
-   55000,
-   210000
-  ],
   "Other|ON": [
    62000,
    11,
@@ -110,10 +110,10 @@
    65000
   ],
   "Marketing|all": [
-   60000,
-   5,
+   62000,
+   6,
    55000,
-   70000
+   75000
   ],
   "Sales|BC": [
    85000,
@@ -158,8 +158,8 @@
    154000
   ],
   "Data|all": [
-   105000,
-   11,
+   112000,
+   10,
    70000,
    154000
   ],
@@ -168,6 +168,12 @@
    5,
    78000,
    140000
+  ],
+  "Operations|Canada-wide": [
+   45000,
+   9,
+   45000,
+   65000
   ],
   "Design|all": [
    94000,
@@ -241,15 +247,9 @@
    51000,
    230000
   ],
-  "Operations|Canada-wide": [
-   45000,
-   8,
-   45000,
-   45000
-  ],
   "Data|ON": [
-   105000,
-   4,
+   130000,
+   3,
    70000,
    131000
   ],
@@ -364,6 +364,42 @@
    "posted": "2026-09-24",
    "checked": "2026-12-30",
    "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "lev-achievers-0d495272",
+   "source": "auto",
+   "title": "Junior Software Engineer",
+   "company": "Achievers",
+   "city": "Toronto",
+   "reach": "",
+   "province": "ON",
+   "work": "hybrid",
+   "role": "Development",
+   "ad_says": "Entry-level title",
+   "true_years": 0,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": 85000,
+   "pay_max": 107000,
+   "pay_unit": "year",
+   "fits": "No experience asked for.",
+   "url": "https://jobs.lever.co/achievers/fce30ae7-2bfc-4853-862b-fe6ab337feed",
+   "skills": [
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "GraphQL",
+    "APIs",
+    "GCP",
+    "Docker",
+    "Kubernetes",
+    "Git"
+   ],
+   "posted": "2026-12-21",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
    "reposted": false
   },
   {
@@ -2676,6 +2712,34 @@
    "reposted": false
   },
   {
+   "id": "gre-thejewishfederationsofnorthamerica-399f282a",
+   "source": "auto",
+   "title": "Project Coordinator, Philanthropy",
+   "company": "The Jewish Federations of North America",
+   "city": "Remote",
+   "reach": "North America",
+   "province": "Canada-wide",
+   "work": "remote",
+   "role": "Operations",
+   "ad_says": "No level in title",
+   "true_years": 1,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": 60000,
+   "pay_max": 70000,
+   "pay_unit": "year",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count.",
+   "url": "https://job-boards.greenhouse.io/thejewishfederationsofnorthamerica/jobs/5507615008",
+   "skills": [
+    "Salesforce",
+    "Canva"
+   ],
+   "posted": "2026-12-10",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "reposted": false
+  },
+  {
    "id": "lev-thinkingbox-0c196de3",
    "source": "auto",
    "title": "Junior Designer - Thinkingbox",
@@ -3387,6 +3451,36 @@
    "posted": "2026-12-07",
    "checked": "2026-12-30",
    "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "gre-tigera-1237dd4e",
+   "source": "auto",
+   "title": "Field & Event Marketing Specialist",
+   "company": "tigera",
+   "city": "Vancouver",
+   "reach": "",
+   "province": "BC",
+   "work": "hybrid",
+   "role": "Marketing",
+   "ad_says": "No level in title",
+   "true_years": 0,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": 70000,
+   "pay_max": 80000,
+   "pay_unit": "year",
+   "fits": "No experience asked for.",
+   "url": "https://boards.greenhouse.io/tigera/jobs/4762339005?gh_jid=4762339005",
+   "skills": [
+    "Salesforce",
+    "Kubernetes",
+    "CRM",
+    "B2B"
+   ],
+   "posted": "2026-12-09",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
    "reposted": false
   },
   {
@@ -4873,7 +4967,7 @@
     "SolidWorks",
     "Lean"
    ],
-   "posted": "2026-11-27",
+   "posted": "2026-12-30",
    "checked": "2026-12-30",
    "first_seen": "2026-12-12",
    "reposted": false
@@ -6804,6 +6898,151 @@
    "reposted": false
   },
   {
+   "id": "gre-tailscale-09ee95c1",
+   "source": "auto",
+   "title": "Customer Account Executive",
+   "company": "Tailscale",
+   "city": "Toronto",
+   "reach": "",
+   "province": "ON",
+   "work": "hybrid",
+   "role": "Sales",
+   "ad_says": "No level in title",
+   "true_years": 0,
+   "blockers": [
+    "Sales quota"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "No experience asked for. Check before you apply: Sales quota.",
+   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4724118005",
+   "skills": [],
+   "posted": "2026-09-15",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "reposted": false
+  },
+  {
+   "id": "gre-tailscale-dd830638",
+   "source": "auto",
+   "title": "Customer Account Executive",
+   "company": "Tailscale",
+   "city": "Vancouver",
+   "reach": "",
+   "province": "BC",
+   "work": "hybrid",
+   "role": "Sales",
+   "ad_says": "No level in title",
+   "true_years": 0,
+   "blockers": [
+    "Sales quota"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "No experience asked for. Check before you apply: Sales quota.",
+   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4740468005",
+   "skills": [],
+   "posted": "2026-10-05",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "reposted": false
+  },
+  {
+   "id": "gre-tailscale-39fc4631",
+   "source": "auto",
+   "title": "Partner Development Specialist",
+   "company": "Tailscale",
+   "city": "Remote",
+   "reach": "",
+   "province": "Canada-wide",
+   "work": "remote",
+   "role": "Other",
+   "ad_says": "No level in title",
+   "true_years": 1,
+   "blockers": [
+    "Sales quota"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
+   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4764869005",
+   "skills": [
+    "Salesforce",
+    "SaaS",
+    "B2B"
+   ],
+   "posted": "2026-12-15",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "reposted": false
+  },
+  {
+   "id": "gre-tailscale-f8526816",
+   "source": "auto",
+   "title": "Sales Development Representative (Outbound)",
+   "company": "Tailscale",
+   "city": "Vancouver",
+   "reach": "",
+   "province": "BC",
+   "work": "hybrid",
+   "role": "Sales",
+   "ad_says": "No level in title",
+   "true_years": 1,
+   "blockers": [
+    "Sales quota"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
+   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4717966005",
+   "skills": [
+    "Salesforce",
+    "SaaS"
+   ],
+   "posted": "2026-07-23",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "reposted": false
+  },
+  {
+   "id": "gre-tailscale-5ef19958",
+   "source": "auto",
+   "title": "Sales Development Representative (Outbound)",
+   "company": "Tailscale",
+   "city": "Toronto",
+   "reach": "",
+   "province": "ON",
+   "work": "hybrid",
+   "role": "Sales",
+   "ad_says": "No level in title",
+   "true_years": 1,
+   "blockers": [
+    "Sales quota"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
+   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4765282005",
+   "skills": [
+    "Salesforce",
+    "SaaS"
+   ],
+   "posted": "2026-12-16",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "reposted": false
+  },
+  {
    "id": "bam-tantalussystems-03f9d95f",
    "source": "auto",
    "title": "Analytics Engineer",
@@ -7384,6 +7623,126 @@
    "posted": "2026-08-07",
    "checked": "2026-12-30",
    "first_seen": "2026-12-20",
+   "reposted": false
+  },
+  {
+   "id": "gre-toast-316e2cb2",
+   "source": "auto",
+   "title": "Hotel Franchise Account Executive",
+   "company": "toast",
+   "city": "Toronto",
+   "reach": "",
+   "province": "ON",
+   "work": "hybrid",
+   "role": "Sales",
+   "ad_says": "No level in title",
+   "true_years": 1,
+   "blockers": [
+    "Sales quota"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8500880",
+   "skills": [
+    "Salesforce",
+    "CRM"
+   ],
+   "posted": "2026-12-18",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "reposted": false
+  },
+  {
+   "id": "gre-toast-a12d6d58",
+   "source": "auto",
+   "title": "Hotel Franchise Account Executive",
+   "company": "toast",
+   "city": "Vancouver",
+   "reach": "",
+   "province": "BC",
+   "work": "hybrid",
+   "role": "Sales",
+   "ad_says": "No level in title",
+   "true_years": 1,
+   "blockers": [
+    "Sales quota"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8500814",
+   "skills": [
+    "Salesforce",
+    "CRM"
+   ],
+   "posted": "2026-12-18",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "reposted": false
+  },
+  {
+   "id": "gre-toast-b06a29c7",
+   "source": "auto",
+   "title": "Territory Account Executive- North Edmonton",
+   "company": "toast",
+   "city": "Edmonton",
+   "reach": "",
+   "province": "AB",
+   "work": "hybrid",
+   "role": "Sales",
+   "ad_says": "No level in title",
+   "true_years": 1,
+   "blockers": [
+    "Sales quota"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8464148",
+   "skills": [
+    "Salesforce",
+    "CRM"
+   ],
+   "posted": "2026-12-08",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "reposted": false
+  },
+  {
+   "id": "gre-toast-417ec108",
+   "source": "auto",
+   "title": "Territory Account Executive- Northeast Downtown Calgary",
+   "company": "toast",
+   "city": "Calgary",
+   "reach": "",
+   "province": "AB",
+   "work": "hybrid",
+   "role": "Sales",
+   "ad_says": "No level in title",
+   "true_years": 1,
+   "blockers": [
+    "Sales quota"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8464145",
+   "skills": [
+    "Salesforce",
+    "CRM"
+   ],
+   "posted": "2026-12-08",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
    "reposted": false
   },
   {
@@ -8767,34 +9126,6 @@
    "reposted": false
   },
   {
-   "id": "bam-whca-540873c8",
-   "source": "auto",
-   "title": "Registered Nurse (Job Share) - OBS/Surgical Inpatient (GMCH) #2026-277",
-   "company": "Whca",
-   "city": "Fergus",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Healthcare",
-   "ad_says": "No level in title",
-   "true_years": 1,
-   "blockers": [
-    "Professional licence",
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Professional licence, On-site every day.",
-   "url": "https://whca.bamboohr.com/careers/2106",
-   "skills": [],
-   "posted": "2026-12-21",
-   "checked": "2026-12-30",
-   "first_seen": "2026-12-21",
-   "reposted": false
-  },
-  {
    "id": "bam-whca-4e328ab6",
    "source": "auto",
    "title": "Registered Nurse - OBS/Surgical Inpatient (GMCH) #2026-278",
@@ -9184,34 +9515,6 @@
    "posted": "2026-05-13",
    "checked": "2026-12-30",
    "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "ash-absorblms-b974f059",
-   "source": "auto",
-   "title": "Salesforce Administrator",
-   "company": "Absorb",
-   "city": "Calgary",
-   "reach": "",
-   "province": "AB",
-   "work": "remote",
-   "role": "Sales",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
-   "url": "https://jobs.ashbyhq.com/absorblms/29c51aef-93c6-40fe-ad0d-20614226c779",
-   "skills": [
-    "Salesforce",
-    "LMS"
-   ],
-   "posted": "2026-12-21",
-   "checked": "2026-12-30",
-   "first_seen": "2026-12-22",
    "reposted": false
   },
   {
@@ -12659,6 +12962,64 @@
    "reposted": false
   },
   {
+   "id": "gre-squarepointcapital-9c220f85",
+   "source": "auto",
+   "title": "Graduate Quant Developer",
+   "company": "Squarepoint Capital",
+   "city": "Montreal",
+   "reach": "",
+   "province": "QC",
+   "work": "",
+   "role": "Development",
+   "ad_says": "Entry-level title",
+   "true_years": null,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
+   "url": "https://www.squarepoint-capital.com/open-opportunities?id=7918610&gh_jid=7918610",
+   "skills": [
+    "Python",
+    "C++",
+    "Linux"
+   ],
+   "posted": "2026-05-12",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "reposted": false
+  },
+  {
+   "id": "gre-squarepointcapital-2e9dc6d4",
+   "source": "auto",
+   "title": "Trading Infrastructure Specialist – Graduate Program",
+   "company": "Squarepoint Capital",
+   "city": "Montreal",
+   "reach": "",
+   "province": "QC",
+   "work": "",
+   "role": "Other",
+   "ad_says": "Entry-level title",
+   "true_years": null,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
+   "url": "https://www.squarepoint-capital.com/open-opportunities?id=7757021&gh_jid=7757021",
+   "skills": [
+    "Python",
+    "Kubernetes",
+    "Linux"
+   ],
+   "posted": "2026-05-05",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "reposted": false
+  },
+  {
    "id": "gre-stripe-18a783dc",
    "source": "auto",
    "title": "Customer Support Specialist, Clerky",
@@ -12932,6 +13293,34 @@
    "posted": "2026-03-14",
    "checked": "2026-12-30",
    "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "gre-thanx-a54fc372",
+   "source": "auto",
+   "title": "Merchant Operations Specialist",
+   "company": "Thanx",
+   "city": "Remote",
+   "reach": "North America",
+   "province": "Canada-wide",
+   "work": "remote",
+   "role": "Operations",
+   "ad_says": "No level in title",
+   "true_years": null,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": 22.0,
+   "pay_max": 25.0,
+   "pay_unit": "hour",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
+   "url": "https://job-boards.greenhouse.io/thanx/jobs/8055433003",
+   "skills": [
+    "SQL",
+    "APIs"
+   ],
+   "posted": "2026-10-29",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
    "reposted": false
   },
   {
@@ -14031,6 +14420,56 @@
    "posted": "2026-12-03",
    "checked": "2026-12-30",
    "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "gre-specialty1-de642700",
+   "source": "auto",
+   "title": "Dental Assistant",
+   "company": "specialty1",
+   "city": "Kingston",
+   "reach": "",
+   "province": "ON",
+   "work": "",
+   "role": "People and admin",
+   "ad_says": "No level in title",
+   "true_years": null,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
+   "url": "https://job-boards.greenhouse.io/specialty1/jobs/4730340006",
+   "skills": [],
+   "posted": "2026-11-18",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "reposted": false
+  },
+  {
+   "id": "gre-stronghouse-6a78ad5f",
+   "source": "auto",
+   "title": "Roofing Sales Professional",
+   "company": "stronghouse",
+   "city": "Waterloo",
+   "reach": "",
+   "province": "ON",
+   "work": "",
+   "role": "Sales",
+   "ad_says": "No level in title",
+   "true_years": null,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
+   "url": "https://job-boards.greenhouse.io/stronghouse/jobs/4326518009",
+   "skills": [],
+   "posted": "2026-07-21",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
    "reposted": false
   },
   {
@@ -19814,6 +20253,33 @@
    "reposted": false
   },
   {
+   "id": "gre-stackadapt-0f1638fd",
+   "source": "auto",
+   "title": "RVP, Client Services - Central US",
+   "company": "StackAdapt",
+   "city": "Canada",
+   "reach": "",
+   "province": "Canada-wide",
+   "work": "remote",
+   "role": "Customer support",
+   "ad_says": "No level in title",
+   "true_years": null,
+   "blockers": [
+    "Sales quota"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Sales quota.",
+   "url": "https://job-boards.greenhouse.io/stackadapt/jobs/4560829009",
+   "skills": [],
+   "posted": "2026-12-21",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "reposted": false
+  },
+  {
    "id": "sma-Sutherland-415a7525",
    "source": "auto",
    "title": "Bilingual (FR/EN) Customer Service Support| Healthcare | Work-At-Home",
@@ -20603,7 +21069,7 @@
    "reposted": false
   },
   {
-   "id": "sma-UniversityHealthNetwork-49dd5710",
+   "id": "sma-UniversityHealthNetwork-672c7697",
    "source": "auto",
    "title": "Physiotherapist",
    "company": "University Health Network",
@@ -20618,15 +21084,15 @@
     "On-site every day"
    ],
    "eligibility": "unstated",
-   "pay_min": 44.47,
+   "pay_min": 44.45,
    "pay_max": 55.57,
    "pay_unit": "hour",
    "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000167737259-physiotherapist",
+   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000169406759-physiotherapist",
    "skills": [],
-   "posted": "2026-12-17",
+   "posted": "2026-12-30",
    "checked": "2026-12-30",
-   "first_seen": "2026-12-17",
+   "first_seen": "2026-12-30",
    "reposted": false
   },
   {
@@ -23984,6 +24450,34 @@
    "reposted": false
   },
   {
+   "id": "lev-trailappliances-f883db47",
+   "source": "auto",
+   "title": "Office Administrator (Full-time one year contract) - Victoria (0127)",
+   "company": "Trail Appliances Ltd.",
+   "city": "2360 Millstream Rd.",
+   "reach": "",
+   "province": "BC",
+   "work": "on-site",
+   "role": "People and admin",
+   "ad_says": "No level in title",
+   "true_years": null,
+   "blockers": [
+    "Shift work",
+    "On-site every day"
+   ],
+   "eligibility": "unstated",
+   "pay_min": 23.75,
+   "pay_max": 23.75,
+   "pay_unit": "hour",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Shift work, On-site every day.",
+   "url": "https://jobs.lever.co/trailappliances/9d99a5db-b6d9-4594-a740-c325140188e4",
+   "skills": [],
+   "posted": "2026-12-30",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "reposted": false
+  },
+  {
    "id": "bam-trp-b0b18bbe",
    "source": "auto",
    "title": "BIM Coordinator",
@@ -26546,39 +27040,6 @@
     "B2B"
    ],
    "posted": "2026-10-27",
-   "checked": "2026-12-30",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "ash-docebo-a5d12e99",
-   "source": "auto",
-   "title": "Data Engineer I",
-   "company": "Docebo",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "remote",
-   "role": "Data",
-   "ad_says": "Entry-level title",
-   "true_years": 2,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": 68600,
-   "pay_max": 91500,
-   "pay_unit": "year",
-   "fits": "Says entry level but asks for 2 years. Co-op terms and real projects may count.",
-   "url": "https://jobs.ashbyhq.com/docebo/b9a3b29d-cf7f-4760-aa21-5795c0f32bb1",
-   "skills": [
-    "SQL",
-    "Python",
-    "Snowflake",
-    "dbt",
-    "Databricks",
-    "Git",
-    "SaaS"
-   ],
-   "posted": "2026-09-15",
    "checked": "2026-12-30",
    "first_seen": "2026-12-12",
    "reposted": false
@@ -29504,6 +29965,37 @@
    "reposted": false
   },
   {
+   "id": "gre-squarepointcapital-b6e74f8d",
+   "source": "auto",
+   "title": "Software Developer - Market Data Integration",
+   "company": "Squarepoint Capital",
+   "city": "Montreal",
+   "reach": "",
+   "province": "QC",
+   "work": "",
+   "role": "Data",
+   "ad_says": "No level in title",
+   "true_years": 2,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for 2 years. Co-op terms and real projects may count.",
+   "url": "https://www.squarepoint-capital.com/open-opportunities?id=6715949&gh_jid=6715949",
+   "skills": [
+    "Jira",
+    "Confluence",
+    "Python",
+    "C++",
+    "Linux"
+   ],
+   "posted": "2026-07-23",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "reposted": false
+  },
+  {
    "id": "gre-stripe-3aa125f4",
    "source": "auto",
    "title": "Android Engineer, Terminal - CA",
@@ -32112,6 +32604,33 @@
    "reposted": false
   },
   {
+   "id": "gre-carta-2f5e3004",
+   "source": "auto",
+   "title": "Compliance Associate (KYC as a Service)",
+   "company": "Carta",
+   "city": "Hamilton",
+   "reach": "",
+   "province": "ON",
+   "work": "",
+   "role": "Risk and compliance",
+   "ad_says": "Entry-level title",
+   "true_years": 2,
+   "blockers": [
+    "Sales quota"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Says entry level but asks for 2 years. Co-op terms and real projects may count. Check before you apply: Sales quota.",
+   "url": "https://job-boards.greenhouse.io/carta/jobs/8230252003",
+   "skills": [],
+   "posted": "2026-12-14",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "reposted": false
+  },
+  {
    "id": "gre-caylent-06a9c0dc",
    "source": "auto",
    "title": "Forward Deployed Engineer",
@@ -33039,6 +33558,36 @@
    "reposted": false
   },
   {
+   "id": "lev-fullscript-94f93be8",
+   "source": "auto",
+   "title": "Practice Growth Specialist",
+   "company": "Fullscript",
+   "city": "Toronto",
+   "reach": "",
+   "province": "Canada-wide",
+   "work": "remote",
+   "role": "Marketing",
+   "ad_says": "No level in title",
+   "true_years": 2,
+   "blockers": [
+    "Sales quota"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: Sales quota.",
+   "url": "https://jobs.lever.co/fullscript/292db724-c0d5-4cad-b155-bbb295bfa26d",
+   "skills": [
+    "Salesforce",
+    "CRM"
+   ],
+   "posted": "2026-12-30",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "reposted": false
+  },
+  {
    "id": "gre-gurussolutions-a19101a2",
    "source": "auto",
    "title": "Customer Experience Specialist",
@@ -33948,6 +34497,35 @@
    "posted": "2026-09-18",
    "checked": "2026-12-30",
    "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "bam-opalrt-3faeef20",
+   "source": "auto",
+   "title": "Coordonnateur(trice) Ressources Humaines / HR Coordinator",
+   "company": "Opalrt",
+   "city": "Montreal",
+   "reach": "",
+   "province": "QC",
+   "work": "hybrid",
+   "role": "Operations",
+   "ad_says": "No level in title",
+   "true_years": 2,
+   "blockers": [
+    "French required"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: French required.",
+   "url": "https://opalrt.bamboohr.com/careers/797",
+   "skills": [
+    "LMS"
+   ],
+   "posted": "2026-11-27",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
    "reposted": false
   },
   {
@@ -35438,6 +36016,38 @@
    "reposted": false
   },
   {
+   "id": "gre-stackadapt-0896545c",
+   "source": "auto",
+   "title": "Quality Engineer",
+   "company": "StackAdapt",
+   "city": "Vancouver",
+   "reach": "",
+   "province": "Canada-wide",
+   "work": "remote",
+   "role": "Development",
+   "ad_says": "No level in title",
+   "true_years": 2,
+   "blockers": [
+    "Sales quota"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: Sales quota.",
+   "url": "https://job-boards.greenhouse.io/stackadapt/jobs/4178654009",
+   "skills": [
+    "SQL",
+    "Python",
+    "Java",
+    "APIs"
+   ],
+   "posted": "2026-03-10",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "reposted": false
+  },
+  {
    "id": "ash-surveymonkey-67047209",
    "source": "auto",
    "title": "New Business Account Executive",
@@ -35532,6 +36142,33 @@
    "reposted": false
   },
   {
+   "id": "gre-thiess-8dceb7c1",
+   "source": "auto",
+   "title": "Drill and Blast Engineer",
+   "company": "Thiess",
+   "city": "Sudbury",
+   "reach": "",
+   "province": "ON",
+   "work": "on-site",
+   "role": "Development",
+   "ad_says": "No level in title",
+   "true_years": 2,
+   "blockers": [
+    "On-site every day"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: On-site every day.",
+   "url": "https://job-boards.greenhouse.io/thiess/jobs/5369861008",
+   "skills": [],
+   "posted": "2026-07-29",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "reposted": false
+  },
+  {
    "id": "lev-trailappliances-3111d162",
    "source": "auto",
    "title": "Sales Support Agent - Delta (1226)",
@@ -35590,6 +36227,33 @@
    "posted": "2026-09-04",
    "checked": "2026-12-30",
    "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "sma-UniversityHealthNetwork-539658a5",
+   "source": "auto",
+   "title": "Social Worker",
+   "company": "University Health Network",
+   "city": "Toronto",
+   "reach": "",
+   "province": "ON",
+   "work": "on-site",
+   "role": "Other",
+   "ad_says": "Listed as entry level",
+   "true_years": 2,
+   "blockers": [
+    "On-site every day"
+   ],
+   "eligibility": "unstated",
+   "pay_min": 44.45,
+   "pay_max": 55.57,
+   "pay_unit": "hour",
+   "fits": "Says entry level but asks for 2 years. Co-op terms and real projects may count. Check before you apply: On-site every day.",
+   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000169406789-social-worker",
+   "skills": [],
+   "posted": "2026-12-30",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
    "reposted": false
   },
   {
@@ -36081,6 +36745,65 @@
    "posted": "2026-12-16",
    "checked": "2026-12-30",
    "first_seen": "2026-12-25",
+   "reposted": false
+  },
+  {
+   "id": "gre-toast-48527c62",
+   "source": "auto",
+   "title": "Software Engineer, Embedded Finance",
+   "company": "toast",
+   "city": "Remote",
+   "reach": "",
+   "province": "Canada-wide",
+   "work": "remote",
+   "role": "Development",
+   "ad_says": "No level in title",
+   "true_years": 2,
+   "blockers": [
+    "Sales quota"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: Sales quota.",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8379498",
+   "skills": [
+    "Java",
+    "Kotlin",
+    "GraphQL",
+    "APIs"
+   ],
+   "posted": "2026-11-30",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
+   "reposted": false
+  },
+  {
+   "id": "gre-townsquaremedia-8c01937b",
+   "source": "auto",
+   "title": "Multi-Media Account Executive",
+   "company": "townsquaremedia",
+   "city": "Waterloo",
+   "reach": "",
+   "province": "ON",
+   "work": "",
+   "role": "Sales",
+   "ad_says": "No level in title",
+   "true_years": 2,
+   "blockers": [
+    "Driver's licence"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: Driver's licence.",
+   "url": "https://careers.townsquaremedia.com/job-details/?gh_jid=8501759",
+   "skills": [],
+   "posted": "2026-12-18",
+   "checked": "2026-12-30",
+   "first_seen": "2026-12-30",
    "reposted": false
   },
   {
