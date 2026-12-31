@@ -74,16 +74,16 @@
    125000
   ],
   "Consulting and research|ON": [
-   86000,
-   8,
+   98000,
+   9,
    65000,
-   131000
+   145000
   ],
   "Consulting and research|all": [
-   86000,
-   8,
+   98000,
+   9,
    65000,
-   131000
+   145000
   ],
   "Operations|QC": [
    59000,
@@ -228,6 +228,12 @@
    10,
    46000,
    148000
+  ],
+  "Healthcare|all": [
+   83000,
+   3,
+   76000,
+   90000
   ],
   "Lab and science|ON": [
    95000,
@@ -2958,96 +2964,6 @@
    "reposted": false
   },
   {
-   "id": "lev-getwingapp-f2a59abb",
-   "source": "auto",
-   "title": "GTM Associate",
-   "company": "Wing Assistant",
-   "city": "Montreal",
-   "reach": "",
-   "province": "QC",
-   "work": "remote",
-   "role": "Marketing",
-   "ad_says": "Entry-level title",
-   "true_years": 1,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for about a year. Co-op, part-time or related work should count.",
-   "url": "https://jobs.lever.co/getwingapp/3c5303ea-d07e-4e9f-a5c3-4ff0b018e264",
-   "skills": [
-    "Salesforce",
-    "HubSpot",
-    "CRM",
-    "B2B"
-   ],
-   "posted": "2026-07-04",
-   "checked": "2026-12-31",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "lev-getwingapp-a49fa87f",
-   "source": "auto",
-   "title": "GTM Sales",
-   "company": "Wing Assistant",
-   "city": "Vancouver",
-   "reach": "",
-   "province": "BC",
-   "work": "remote",
-   "role": "Sales",
-   "ad_says": "No level in title",
-   "true_years": 1,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for about a year. Co-op, part-time or related work should count.",
-   "url": "https://jobs.lever.co/getwingapp/8adc08c1-e9c0-4227-a999-6fe3abd799fa",
-   "skills": [
-    "Salesforce",
-    "HubSpot",
-    "CRM",
-    "B2B"
-   ],
-   "posted": "2026-07-04",
-   "checked": "2026-12-31",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "lev-getwingapp-2b35bf63",
-   "source": "auto",
-   "title": "GTM Sales",
-   "company": "Wing Assistant",
-   "city": "Calgary",
-   "reach": "",
-   "province": "AB",
-   "work": "remote",
-   "role": "Sales",
-   "ad_says": "No level in title",
-   "true_years": 1,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for about a year. Co-op, part-time or related work should count.",
-   "url": "https://jobs.lever.co/getwingapp/d785ab04-e402-4012-8169-c05aca5091ef",
-   "skills": [
-    "Salesforce",
-    "HubSpot",
-    "CRM",
-    "B2B"
-   ],
-   "posted": "2026-07-04",
-   "checked": "2026-12-31",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "lev-xsolla-8bc85c8e",
    "source": "auto",
    "title": "Junior Frontend Developer, Custom Webshop Development",
@@ -4254,6 +4170,35 @@
    "posted": "2026-11-10",
    "checked": "2026-12-31",
    "first_seen": "2026-12-28",
+   "reposted": false
+  },
+  {
+   "id": "ash-EliseAI-0e86373a",
+   "source": "auto",
+   "title": "Associate Deployment Strategist, Future Platforms | Housing",
+   "company": "EliseAI",
+   "city": "Toronto",
+   "reach": "",
+   "province": "ON",
+   "work": "on-site",
+   "role": "Consulting and research",
+   "ad_says": "Entry-level title",
+   "true_years": 1,
+   "blockers": [
+    "On-site every day"
+   ],
+   "eligibility": "unstated",
+   "pay_min": 120000,
+   "pay_max": 170000,
+   "pay_unit": "year",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: On-site every day.",
+   "url": "https://jobs.ashbyhq.com/EliseAI/97c0cc28-b7f7-4416-a907-1ce7fcf5ff39",
+   "skills": [
+    "ERP"
+   ],
+   "posted": "2026-11-23",
+   "checked": "2026-12-31",
+   "first_seen": "2026-12-31",
    "reposted": false
   },
   {
@@ -7126,7 +7071,7 @@
    "reposted": false
   },
   {
-   "id": "sma-UniversityHealthNetwork-da201530",
+   "id": "sma-UniversityHealthNetwork-74a1a0c8",
    "source": "auto",
    "title": "Clinical Research Analyst",
    "company": "University Health Network",
@@ -7141,19 +7086,18 @@
     "On-site every day"
    ],
    "eligibility": "unstated",
-   "pay_min": 34.57,
-   "pay_max": 43.2,
-   "pay_unit": "hour",
+   "pay_min": 67412,
+   "pay_max": 84240,
+   "pay_unit": "year",
    "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000164828069-clinical-research-analyst-",
+   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000168900879-clinical-research-analyst",
    "skills": [
-    "Excel",
-    "Outlook"
+    "GCP"
    ],
-   "posted": "2026-12-02",
+   "posted": "2026-12-24",
    "checked": "2026-12-31",
-   "first_seen": "2026-12-12",
-   "reposted": false
+   "first_seen": "2026-12-31",
+   "reposted": true
   },
   {
    "id": "sma-UniversityHealthNetwork-d91c8295",
@@ -7267,7 +7211,7 @@
    "reposted": false
   },
   {
-   "id": "sma-UniversityHealthNetwork-222a1bef",
+   "id": "sma-UniversityHealthNetwork-f1aae30c",
    "source": "auto",
    "title": "Registered Respiratory Therapist",
    "company": "University Health Network",
@@ -7276,7 +7220,7 @@
    "province": "ON",
    "work": "on-site",
    "role": "Healthcare",
-   "ad_says": "No level in title",
+   "ad_says": "Listed as entry level",
    "true_years": 1,
    "blockers": [
     "On-site every day"
@@ -7286,12 +7230,12 @@
    "pay_max": 52.73,
    "pay_unit": "hour",
    "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: On-site every day.",
-   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000165078139-registered-respiratory-therapist",
+   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000167905472-registered-respiratory-therapist",
    "skills": [],
-   "posted": "2026-12-03",
+   "posted": "2026-12-18",
    "checked": "2026-12-31",
-   "first_seen": "2026-12-18",
-   "reposted": false
+   "first_seen": "2026-12-31",
+   "reposted": true
   },
   {
    "id": "gre-velora-9a1aba19",
@@ -9742,36 +9686,6 @@
    "url": "https://jobs.lever.co/arcteryx.com/5d25d44a-459c-4d8c-aba7-76e18a6d0e0b",
    "skills": [],
    "posted": "2026-11-20",
-   "checked": "2026-12-31",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "ash-ashby-9824ea56",
-   "source": "auto",
-   "title": "Product Support Specialist - Americas",
-   "company": "Ashby",
-   "city": "Remote",
-   "reach": "",
-   "province": "Canada-wide",
-   "work": "remote",
-   "role": "Customer support",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
-   "url": "https://jobs.ashbyhq.com/Ashby/b64e1498-04ae-4747-8930-a42d4ce6c047",
-   "skills": [
-    "Notion",
-    "Snowflake",
-    "SaaS",
-    "B2B"
-   ],
-   "posted": "2026-02-20",
    "checked": "2026-12-31",
    "first_seen": "2026-12-12",
    "reposted": false
@@ -20392,168 +20306,6 @@
    "reposted": false
   },
   {
-   "id": "lev-tsmg-4f394352",
-   "source": "auto",
-   "title": "Motion Capture Participant - Robotics Project",
-   "company": "TSMG",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Operations",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.lever.co/tsmg/5421e8b9-dedb-4ee8-ab54-f504606a7e53",
-   "skills": [],
-   "posted": "2026-03-19",
-   "checked": "2026-12-31",
-   "first_seen": "2026-12-15",
-   "reposted": false
-  },
-  {
-   "id": "lev-tsmg-6f4e581d",
-   "source": "auto",
-   "title": "Point of Contact (PoC) – Community Outreach & Participant Coordinator",
-   "company": "TSMG",
-   "city": "Hamilton",
-   "reach": "",
-   "province": "ON",
-   "work": "on-site",
-   "role": "Operations",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.lever.co/tsmg/27e65e40-8d28-48ee-8f3b-13f1f204ef89",
-   "skills": [],
-   "posted": "2026-07-20",
-   "checked": "2026-12-31",
-   "first_seen": "2026-12-15",
-   "reposted": false
-  },
-  {
-   "id": "lev-tsmg-14045231",
-   "source": "auto",
-   "title": "Point of Contact (PoC) – Community Outreach & Participant Coordinator",
-   "company": "TSMG",
-   "city": "Calgary",
-   "reach": "",
-   "province": "AB",
-   "work": "on-site",
-   "role": "Operations",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.lever.co/tsmg/3b20fe8e-da01-4a11-9619-0c7ed959a3a1",
-   "skills": [],
-   "posted": "2026-07-20",
-   "checked": "2026-12-31",
-   "first_seen": "2026-12-15",
-   "reposted": false
-  },
-  {
-   "id": "lev-tsmg-9a8e0bf5",
-   "source": "auto",
-   "title": "Point of Contact (PoC) – Community Outreach & Participant Coordinator",
-   "company": "TSMG",
-   "city": "Vancouver",
-   "reach": "",
-   "province": "BC",
-   "work": "on-site",
-   "role": "Operations",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.lever.co/tsmg/47223540-861d-40b4-98f2-3de0c5a19c53",
-   "skills": [],
-   "posted": "2026-07-20",
-   "checked": "2026-12-31",
-   "first_seen": "2026-12-15",
-   "reposted": false
-  },
-  {
-   "id": "lev-tsmg-7e038511",
-   "source": "auto",
-   "title": "Point of Contact (PoC) – Community Outreach & Participant Coordinator",
-   "company": "TSMG",
-   "city": "Montreal",
-   "reach": "",
-   "province": "QC",
-   "work": "on-site",
-   "role": "Operations",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.lever.co/tsmg/a23fac14-f520-43a0-90ed-df2e0a165680",
-   "skills": [],
-   "posted": "2026-07-20",
-   "checked": "2026-12-31",
-   "first_seen": "2026-12-15",
-   "reposted": false
-  },
-  {
-   "id": "lev-tsmg-6871aafe",
-   "source": "auto",
-   "title": "Point of Contact (PoC) – Community Outreach & Participant Coordinator",
-   "company": "TSMG",
-   "city": "Winnipeg",
-   "reach": "",
-   "province": "MB",
-   "work": "on-site",
-   "role": "Operations",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [
-    "On-site every day"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: On-site every day.",
-   "url": "https://jobs.lever.co/tsmg/eb28b71d-c7e7-403d-a40e-0f473e28dc78",
-   "skills": [],
-   "posted": "2026-07-20",
-   "checked": "2026-12-31",
-   "first_seen": "2026-12-15",
-   "reposted": false
-  },
-  {
    "id": "sma-techo-bloc-4cc212fd",
    "source": "auto",
    "title": "Coordonnateur(trice) au marchandisage",
@@ -21708,66 +21460,6 @@
    "url": "https://whca.bamboohr.com/careers/1993",
    "skills": [],
    "posted": "2026-07-29",
-   "checked": "2026-12-31",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "lev-getwingapp-fe22d47a",
-   "source": "auto",
-   "title": "Sales Enablement Trainer",
-   "company": "Wing Assistant",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "remote",
-   "role": "Learning and training",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [
-    "Sales quota"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Sales quota.",
-   "url": "https://jobs.lever.co/getwingapp/43fbd901-d42b-4077-8b0f-999421a5b64e",
-   "skills": [
-    "CRM",
-    "B2B"
-   ],
-   "posted": "2026-06-23",
-   "checked": "2026-12-31",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
-   "id": "lev-getwingapp-67cf1a72",
-   "source": "auto",
-   "title": "Sales Enablement Trainer",
-   "company": "Wing Assistant",
-   "city": "Canada",
-   "reach": "",
-   "province": "Canada-wide",
-   "work": "remote",
-   "role": "Learning and training",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [
-    "Sales quota"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Sales quota.",
-   "url": "https://jobs.lever.co/getwingapp/d93b5073-38ff-4e15-95ea-6464a5497b05",
-   "skills": [
-    "CRM",
-    "B2B"
-   ],
-   "posted": "2026-06-23",
    "checked": "2026-12-31",
    "first_seen": "2026-12-12",
    "reposted": false
