@@ -9081,7 +9081,7 @@
 },
 "smcp north america (us, canada)|retail operations associate maje toronto premium outlets|ON": {
 "first": "2026-12-21",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://job-boards.greenhouse.io/smcp/jobs/8993219002"
 },
 "smiths detection group|engineering process technician|QC": {
@@ -9121,7 +9121,7 @@
 },
 "snap! mobile, inc.|independent sales representative|BC": {
 "first": "2026-12-12",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://job-boards.greenhouse.io/snapmobileinc/jobs/4680631006"
 },
 "snowflake|account executive commercial acquisition|Canada-wide": {
@@ -9596,12 +9596,12 @@
 },
 "spacex_global|ai tutor biology temporary|Canada-wide": {
 "first": "2026-12-31",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966674002"
 },
 "spacex_global|ai tutor medicine temporary|Canada-wide": {
 "first": "2026-12-31",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966543002"
 },
 "spark power|application support analyst|ON": {
@@ -9636,7 +9636,7 @@
 },
 "specialty1|dental assistant|ON": {
 "first": "2026-12-12",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://job-boards.greenhouse.io/specialty1/jobs/4730340006"
 },
 "spectrum health care|client services coordinator pt evening weekend|ON": {
@@ -9776,17 +9776,17 @@
 },
 "squarepoint capital|graduate quant developer|QC": {
 "first": "2026-12-12",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://www.squarepoint-capital.com/open-opportunities?id=7918610&gh_jid=7918610"
 },
 "squarepoint capital|software developer market data integration|QC": {
 "first": "2026-12-12",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://www.squarepoint-capital.com/open-opportunities?id=6715949&gh_jid=6715949"
 },
 "squarepoint capital|trading infrastructure specialist graduate program|QC": {
 "first": "2026-12-12",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://www.squarepoint-capital.com/open-opportunities?id=7757021&gh_jid=7757021"
 },
 "ssi|personal assistant|BC": {
@@ -9801,12 +9801,12 @@
 },
 "stackadapt|quality engineer|Canada-wide": {
 "first": "2026-12-12",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://job-boards.greenhouse.io/stackadapt/jobs/4178654009"
 },
 "stackadapt|rvp client services central us|Canada-wide": {
 "first": "2026-12-22",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://job-boards.greenhouse.io/stackadapt/jobs/4560829009"
 },
 "stripe|android engineer terminal ca|ON": {
@@ -9861,7 +9861,7 @@
 },
 "stronghouse|roofing sales professional|ON": {
 "first": "2026-12-12",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://job-boards.greenhouse.io/stronghouse/jobs/4326518009"
 },
 "sunsource|shop technician|ON": {
@@ -9976,18 +9976,28 @@
 },
 "tailscale|partner development specialist|Canada-wide": {
 "first": "2026-12-16",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://job-boards.greenhouse.io/tailscale/jobs/4764869005"
 },
 "tailscale|sales development representative outbound|BC": {
 "first": "2026-12-16",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://job-boards.greenhouse.io/tailscale/jobs/4717966005"
 },
 "tailscale|sales development representative outbound|ON": {
 "first": "2026-12-17",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://job-boards.greenhouse.io/tailscale/jobs/4765282005"
+},
+"tailscale|smb account executive|BC": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"url": "https://job-boards.greenhouse.io/tailscale/jobs/4740468005"
+},
+"tailscale|smb account executive|ON": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"url": "https://job-boards.greenhouse.io/tailscale/jobs/4724118005"
 },
 "tailscale|talent acquisition coordinator contract|Canada-wide": {
 "first": "2026-12-12",
@@ -10131,7 +10141,7 @@
 },
 "thanx|merchant operations specialist|Canada-wide": {
 "first": "2026-12-12",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://job-boards.greenhouse.io/thanx/jobs/8055433003"
 },
 "the brattle group|associate mba economics finance|ON": {
@@ -10146,7 +10156,7 @@
 },
 "the jewish federations of north america|project coordinator philanthropy|Canada-wide": {
 "first": "2026-12-12",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://job-boards.greenhouse.io/thejewishfederationsofnorthamerica/jobs/5507615008"
 },
 "the voleon group|software engineer finops automation engineering|Canada-wide": {
@@ -10171,7 +10181,7 @@
 },
 "thiess|drill and blast engineer|ON": {
 "first": "2026-12-12",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://job-boards.greenhouse.io/thiess/jobs/5369861008"
 },
 "think academy international education|math teacher business operations specialist|ON": {
@@ -10211,13 +10221,23 @@
 },
 "tigera|field event marketing specialist|BC": {
 "first": "2026-12-22",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://boards.greenhouse.io/tigera/jobs/4762339005?gh_jid=4762339005"
 },
 "tilt finance|recruiter americas|Canada-wide": {
 "first": "2026-12-17",
 "last": "2027-01-01",
 "url": "https://jobs.ashbyhq.com/tilthq/19a7abc8-58cf-4867-85de-e7119d4a0d72"
+},
+"toast|account executive hotels resorts|BC": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8500814"
+},
+"toast|account executive hotels resorts|ON": {
+"first": "2027-01-01",
+"last": "2027-01-01",
+"url": "https://careers.toasttab.com/jobs?gh_jid=8500880"
 },
 "toast|hotel franchise account executive|BC": {
 "first": "2026-12-18",
@@ -10231,17 +10251,17 @@
 },
 "toast|software engineer embedded finance|Canada-wide": {
 "first": "2026-12-12",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8379498"
 },
 "toast|territory account executive north edmonton|AB": {
 "first": "2026-12-12",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8464148"
 },
 "toast|territory account executive northeast downtown calgary|AB": {
 "first": "2026-12-12",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://careers.toasttab.com/jobs?gh_jid=8464145"
 },
 "tom james company|outside sales professional vancouver|BC": {
@@ -10266,7 +10286,7 @@
 },
 "townsquaremedia|multi media account executive|ON": {
 "first": "2026-12-12",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://careers.townsquaremedia.com/job-details/?gh_jid=8501759"
 },
 "tradeify|trader support specialist latam|Canada-wide": {
@@ -10756,7 +10776,7 @@
 },
 "udacity|sap authorized trainer united states canada|Canada-wide": {
 "first": "2026-12-12",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://job-boards.greenhouse.io/udacity/jobs/8878231002"
 },
 "uipath|sales engineer financials|ON": {
@@ -11176,7 +11196,7 @@
 },
 "upshop|data scientist|ON": {
 "first": "2026-12-12",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://job-boards.greenhouse.io/upshop/jobs/5262131007"
 },
 "valiantys|sales development representative|Canada-wide": {
@@ -11186,7 +11206,7 @@
 },
 "valtech|jr ai native experience designer|Canada-wide": {
 "first": "2026-12-12",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://job-boards.eu.greenhouse.io/valtech/jobs/5020038101"
 },
 "veeda ai|office coordinator|ON": {
@@ -11211,17 +11231,17 @@
 },
 "velora|accounting implementation specialist|Canada-wide": {
 "first": "2026-12-12",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://job-boards.greenhouse.io/velora/jobs/4519456009"
 },
 "velora|associate account executive scaled|Canada-wide": {
 "first": "2026-12-18",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://job-boards.greenhouse.io/velora/jobs/4560618009"
 },
 "velora|software engineer|Canada-wide": {
 "first": "2026-12-12",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://job-boards.greenhouse.io/velora/jobs/4507723009"
 },
 "venn|account executive smb|ON": {
@@ -11331,17 +11351,17 @@
 },
 "veterinaryemergencygroupst|emergency veterinary assistant leaside on|ON": {
 "first": "2026-12-12",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6231875004?gh_jid=6231875004"
 },
 "veterinaryemergencygroupst|emergency veterinary assistant locum whitby on|ON": {
 "first": "2026-12-12",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6270968004?gh_jid=6270968004"
 },
 "veterinaryemergencygroupst|locum customer experience coordinator etobicoke on|ON": {
 "first": "2026-12-14",
-"last": "2026-12-31",
+"last": "2027-01-01",
 "url": "https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6301820004?gh_jid=6301820004"
 },
 "videotron|agent e de ventes carrefour de l estrie|QC": {
