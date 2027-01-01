@@ -50,14 +50,14 @@
    148000
   ],
   "Finance|ON": [
-   61000,
-   8,
+   65000,
+   10,
    52000,
    125000
   ],
   "Finance|all": [
-   61000,
-   12,
+   65000,
+   14,
    52000,
    125000
   ],
@@ -4288,7 +4288,7 @@
    "reposted": false
   },
   {
-   "id": "ash-EliseAI-835a9657",
+   "id": "ash-EliseAI-9c72da73",
    "source": "auto",
    "title": "Customer Success Specialist | Housing",
    "company": "EliseAI",
@@ -4307,20 +4307,20 @@
    "pay_max": 95000,
    "pay_unit": "year",
    "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: On-site every day.",
-   "url": "https://jobs.ashbyhq.com/EliseAI/20f406ef-5ab3-4df4-8ba6-99afeb6fa079",
+   "url": "https://jobs.ashbyhq.com/EliseAI/2fbe0df2-77cc-46ac-a639-1dada0b7627a",
    "skills": [
     "Salesforce",
     "Zendesk",
     "SaaS",
     "B2B"
    ],
-   "posted": "2026-12-03",
+   "posted": "2027-01-01",
    "checked": "2027-01-01",
-   "first_seen": "2026-12-12",
-   "reposted": false
+   "first_seen": "2027-01-01",
+   "reposted": true
   },
   {
-   "id": "ash-EliseAI-5c75ba19",
+   "id": "ash-EliseAI-aa850761",
    "source": "auto",
    "title": "Implementation Specialist | Housing",
    "company": "EliseAI",
@@ -4339,17 +4339,17 @@
    "pay_max": 95000,
    "pay_unit": "year",
    "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: On-site every day.",
-   "url": "https://jobs.ashbyhq.com/EliseAI/1f59c180-e4e0-4c35-a5e8-37eff6fa4910",
+   "url": "https://jobs.ashbyhq.com/EliseAI/fbf773e6-f063-4432-812a-ea566a019f0e",
    "skills": [
     "Salesforce",
     "Zendesk",
     "SaaS",
     "B2B"
    ],
-   "posted": "2026-12-08",
+   "posted": "2027-01-01",
    "checked": "2027-01-01",
-   "first_seen": "2026-12-12",
-   "reposted": false
+   "first_seen": "2027-01-01",
+   "reposted": true
   },
   {
    "id": "ash-EliseAI-d767e80f",
@@ -5295,6 +5295,35 @@
    "posted": "2026-07-20",
    "checked": "2027-01-01",
    "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "rec-huaweicanada-0057a95b",
+   "source": "auto",
+   "title": "Accounts Payable Specialist",
+   "company": "Huawei",
+   "city": "Markham",
+   "reach": "",
+   "province": "ON",
+   "work": "on-site",
+   "role": "Finance",
+   "ad_says": "Listed as entry level",
+   "true_years": 1,
+   "blockers": [
+    "On-site every day"
+   ],
+   "eligibility": "unstated",
+   "pay_min": 48000,
+   "pay_max": 94000,
+   "pay_unit": "year",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: On-site every day.",
+   "url": "https://huaweicanada.recruitee.com/o/accounts-payable-specialist",
+   "skills": [
+    "Excel"
+   ],
+   "posted": "2027-01-01",
+   "checked": "2027-01-01",
+   "first_seen": "2027-01-01",
    "reposted": false
   },
   {
@@ -7626,36 +7655,6 @@
    "reposted": false
   },
   {
-   "id": "gre-toast-316e2cb2",
-   "source": "auto",
-   "title": "Account Executive - Hotels & Resorts",
-   "company": "toast",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "hybrid",
-   "role": "Sales",
-   "ad_says": "No level in title",
-   "true_years": 1,
-   "blockers": [
-    "Sales quota"
-   ],
-   "eligibility": "unstated",
-   "pay_min": null,
-   "pay_max": null,
-   "pay_unit": "",
-   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
-   "url": "https://careers.toasttab.com/jobs?gh_jid=8500880",
-   "skills": [
-    "Salesforce",
-    "CRM"
-   ],
-   "posted": "2026-12-18",
-   "checked": "2027-01-01",
-   "first_seen": "2027-01-01",
-   "reposted": false
-  },
-  {
    "id": "gre-toast-a12d6d58",
    "source": "auto",
    "title": "Account Executive - Hotels & Resorts",
@@ -7676,6 +7675,36 @@
    "pay_unit": "",
    "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
    "url": "https://careers.toasttab.com/jobs?gh_jid=8500814",
+   "skills": [
+    "Salesforce",
+    "CRM"
+   ],
+   "posted": "2026-12-18",
+   "checked": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "reposted": false
+  },
+  {
+   "id": "gre-toast-316e2cb2",
+   "source": "auto",
+   "title": "Account Executive - Hotels & Resorts",
+   "company": "toast",
+   "city": "Toronto",
+   "reach": "",
+   "province": "ON",
+   "work": "hybrid",
+   "role": "Sales",
+   "ad_says": "No level in title",
+   "true_years": 1,
+   "blockers": [
+    "Sales quota"
+   ],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Sales quota.",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8500880",
    "skills": [
     "Salesforce",
     "CRM"
@@ -9354,7 +9383,7 @@
    "reposted": false
   },
   {
-   "id": "gre-chargepoint-8531d78e",
+   "id": "gre-chargepoint-f22eab80",
    "source": "auto",
    "title": "Metro Field Engineer",
    "company": "ChargePoint",
@@ -9371,11 +9400,11 @@
     "Shift work"
    ],
    "eligibility": "unstated",
-   "pay_min": 29.71,
-   "pay_max": 40.19,
+   "pay_min": 37.31,
+   "pay_max": 50.47,
    "pay_unit": "hour",
    "fits": "Asks for about a year. Co-op, part-time or related work should count. Check before you apply: Driver's licence, Sales quota, Shift work.",
-   "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970029002",
+   "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970008002",
    "skills": [
     "Salesforce",
     "Zendesk",
@@ -9386,7 +9415,7 @@
    "posted": "2026-12-02",
    "checked": "2027-01-01",
    "first_seen": "2027-01-01",
-   "reposted": true
+   "reposted": false
   },
   {
    "id": "sma-EgisGroup-3c5e8009",
@@ -11924,35 +11953,6 @@
    "reposted": false
   },
   {
-   "id": "gre-mediabrands-81d51001",
-   "source": "auto",
-   "title": "Media Experts - Buyer, Investments",
-   "company": "Mediabrands",
-   "city": "Toronto",
-   "reach": "",
-   "province": "ON",
-   "work": "hybrid",
-   "role": "Operations",
-   "ad_says": "No level in title",
-   "true_years": null,
-   "blockers": [],
-   "eligibility": "unstated",
-   "pay_min": 45000,
-   "pay_max": 50000,
-   "pay_unit": "year",
-   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
-   "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5159868007",
-   "skills": [
-    "Excel",
-    "PowerPoint",
-    "Word"
-   ],
-   "posted": "2026-06-10",
-   "checked": "2027-01-01",
-   "first_seen": "2026-12-12",
-   "reposted": false
-  },
-  {
    "id": "gre-mediabrands-807f2f0c",
    "source": "auto",
    "title": "Media Experts - Buyer, Investments",
@@ -11971,6 +11971,35 @@
    "pay_unit": "year",
    "fits": "The ad gives no years of experience. Read the duties to judge the level.",
    "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5148325007",
+   "skills": [
+    "Excel",
+    "PowerPoint",
+    "Word"
+   ],
+   "posted": "2026-06-10",
+   "checked": "2027-01-01",
+   "first_seen": "2026-12-12",
+   "reposted": false
+  },
+  {
+   "id": "gre-mediabrands-81d51001",
+   "source": "auto",
+   "title": "Media Experts - Buyer, Investments",
+   "company": "Mediabrands",
+   "city": "Toronto",
+   "reach": "",
+   "province": "ON",
+   "work": "hybrid",
+   "role": "Operations",
+   "ad_says": "No level in title",
+   "true_years": null,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": 45000,
+   "pay_max": 50000,
+   "pay_unit": "year",
+   "fits": "The ad gives no years of experience. Read the duties to judge the level.",
+   "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5159868007",
    "skills": [
     "Excel",
     "PowerPoint",
@@ -22431,11 +22460,11 @@
    "reposted": false
   },
   {
-   "id": "gre-bestversionmedia-d33d1d46",
+   "id": "gre-bestversionmedia-8ec836fa",
    "source": "auto",
    "title": "Media Sales Representative",
    "company": "Best Version Media",
-   "city": "Mississauga",
+   "city": "Newmarket",
    "reach": "",
    "province": "ON",
    "work": "",
@@ -22451,12 +22480,12 @@
    "pay_max": null,
    "pay_unit": "",
    "fits": "The ad gives no years of experience. Read the duties to judge the level. Check before you apply: Driver's licence, Sales quota.",
-   "url": "https://job-boards.greenhouse.io/bestversionmedia/jobs/4366726009",
+   "url": "https://job-boards.greenhouse.io/bestversionmedia/jobs/4366729009",
    "skills": [],
    "posted": "2026-08-12",
    "checked": "2027-01-01",
    "first_seen": "2027-01-01",
-   "reposted": true
+   "reposted": false
   },
   {
    "id": "gre-bestversionmedia-f51c86ff",
@@ -34456,6 +34485,35 @@
    "posted": "2026-11-27",
    "checked": "2027-01-01",
    "first_seen": "2026-12-30",
+   "reposted": false
+  },
+  {
+   "id": "bam-orlamining-5c854392",
+   "source": "auto",
+   "title": "Payroll Specialist",
+   "company": "Orlamining",
+   "city": "Thunder Bay",
+   "reach": "",
+   "province": "ON",
+   "work": "on-site",
+   "role": "Finance",
+   "ad_says": "No level in title",
+   "true_years": 2,
+   "blockers": [
+    "On-site every day"
+   ],
+   "eligibility": "unstated",
+   "pay_min": 78000,
+   "pay_max": 88000,
+   "pay_unit": "year",
+   "fits": "Asks for 2 years. Co-op terms and real projects may count. Check before you apply: On-site every day.",
+   "url": "https://orlamining.bamboohr.com/careers/555",
+   "skills": [
+    "SAP"
+   ],
+   "posted": "2027-01-01",
+   "checked": "2027-01-01",
+   "first_seen": "2027-01-01",
    "reposted": false
   },
   {
