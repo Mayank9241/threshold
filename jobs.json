@@ -29507,6 +29507,34 @@
    "reposted": false
   },
   {
+   "id": "gre-samsara-297e75c1",
+   "source": "auto",
+   "title": "Scaled Implementation Consultant, Canada",
+   "company": "Samsara",
+   "city": "Toronto",
+   "reach": "",
+   "province": "ON",
+   "work": "remote",
+   "role": "Implementation and onboarding",
+   "ad_says": "No level in title",
+   "true_years": 2,
+   "blockers": [],
+   "eligibility": "unstated",
+   "pay_min": null,
+   "pay_max": null,
+   "pay_unit": "",
+   "fits": "Asks for 2 years. Co-op terms and real projects may count.",
+   "url": "https://www.samsara.com/company/careers/roles/8498922?gh_jid=8498922",
+   "skills": [
+    "SaaS",
+    "B2B"
+   ],
+   "posted": "2026-12-17",
+   "checked": "2027-01-02",
+   "first_seen": "2027-01-02",
+   "reposted": false
+  },
+  {
    "id": "ash-sentry-cbf4a1a5",
    "source": "auto",
    "title": "Security Engineer, Application Security",
